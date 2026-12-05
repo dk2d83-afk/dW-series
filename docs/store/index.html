@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>dW_Calendar+ — 일정은 끌어다 옮기고, 달력은 꽉 차게</title>
-<meta name="description" content="dW_Calendar+는 일정을 달력 위에서 끌어다 옮기는 안드로이드 달력 앱입니다. 줄임표 없이 꽉 차는 달력, 메모·구글 할 일 양방향 연동, 감성 테마와 한글 글씨체, 음력·날씨·위젯·백업까지. 기본 기능은 무료로, 개인정보는 서버에 저장하지 않습니다. 만든 사람 도희아빠.">
+<meta name="description" content="“일정 좀 한눈에 보이고, 끌어다 놓으면 끝나는 달력 없나?” 그 한마디에서 시작한 안드로이드 달력 앱 dW_Calendar+. 줄임표 없이 꽉 차는 달력, 메모·구글 할 일 양방향 연동, 감성 테마와 한글 글씨체, 음력·날씨·위젯·백업까지. 기본 기능은 무료로, 개인정보는 서버에 저장하지 않습니다. 만든 사람 도희아빠.">
 <meta name="theme-color" content="#16264a">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://dk2d83-afk.github.io/dW-series/store/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="dW_Calendar+">
 <meta property="og:title" content="dW_Calendar+ — 일정은 끌어다 옮기고, 달력은 꽉 차게">
-<meta property="og:description" content="끌어다 놓으면 그날로 옮겨지는 달력. 메모·구글 할 일 연동, 감성 테마, 음력·날씨·위젯·백업. 기본 기능은 무료로.">
+<meta property="og:description" content="“일정 좀 한눈에 보이고, 끌어다 놓으면 끝나는 달력 없나?” 그 한마디에서 시작했습니다. 끌어다 놓으면 그날로 옮겨지는 달력, 메모·구글 할 일 연동, 감성 테마, 음력·날씨·위젯·백업. 기본 기능은 무료로.">
 <meta property="og:url" content="https://dk2d83-afk.github.io/dW-series/store/">
 <meta property="og:image" content="https://dk2d83-afk.github.io/dW-series/store/feature.png">
 <meta property="og:image:width" content="1024">
@@ -110,7 +110,11 @@ nav.top .play.mini{margin-left:4px}
 h1.app{font-size:clamp(40px,7vw,66px);line-height:1;margin:0 0 14px}
 h1.app b{color:var(--gold)}
 .tagline{font-size:clamp(21px,3.2vw,30px);font-weight:700;line-height:1.32;margin:0 0 16px;letter-spacing:-.4px}
-.lead{color:#c9d4ea;font-size:clamp(15px,1.6vw,17px);margin:0 0 26px;max-width:33em}
+.lead{color:#c9d4ea;font-size:clamp(15px,1.6vw,17px);margin:0 0 5px;max-width:33em;text-wrap:pretty}
+.lead:last-of-type{margin-bottom:26px}
+.lead-quote{margin:0 0 14px;padding:0 0 0 clamp(14px,2vw,18px);border-left:3px solid var(--gold);max-width:30em;
+  font-size:clamp(16px,1.9vw,19px);font-weight:700;line-height:1.5;letter-spacing:-.3px;color:#fff}
+.lead-quote p{margin:0}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 20px}
 .play-note{margin:0;font-size:13.5px;color:#a9b7d4;display:flex;align-items:center;gap:7px}
 .play-note::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 auto}
@@ -265,7 +269,9 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
       </ul>
       <h1 class="app display">dW_Calendar<b>+</b></h1>
       <p class="tagline">일정은 끌어다 옮기고,<br>달력은 꽉 차게.</p>
-      <p class="lead">일정 하나 옮기려고 일정을 열고, 날짜를 고르고, 저장하시나요? dW_Calendar+에서는 달력 위에서 끌어다 놓기만 하면 그날로 옮겨집니다. 구글 캘린더와 구글 할 일이 그대로 이어집니다.</p>
+      <blockquote class="lead-quote"><p>“일정 좀 한눈에 보이고,<br>끌어다 놓으면 끝나는 달력 없나?”</p></blockquote>
+      <p class="lead">그 한마디 때문에 밤새우다 본업보다 달력에 진심이 된 도희아빠입니다.</p>
+      <p class="lead">제가 쓰려고 만든 만큼, 군더더기 없이 딱 필요한 것만 담았습니다.</p>
 
       <div class="cta">
         <button class="play" type="button" data-play>
@@ -276,6 +282,7 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
       </div>
 
       <ul class="hero-meta">
+        <li>구글 캘린더·할 일 연동</li>
         <li>Android 8.0 이상</li>
         <li><a class="hero-link" href="privacy.html">개인정보처리방침</a></li>
       </ul>
