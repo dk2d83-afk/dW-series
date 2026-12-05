@@ -97,9 +97,9 @@ function renderGrid() {
       if (b.openL) cls.push('cont-l');
       if (b.openR) cls.push('cont-r');
       if (b.startCol === b.endCol) cls.push('single');
-      const label = b.e.allDay || b.e.start.getHours() === 0 && b.e.start.getMinutes() === 0 && b.openL
-        ? b.e.title
-        : (b.e.allDay ? b.e.title : `${hhmm(b.e.start)} ${b.e.title}`);
+      const narrowBar = narrow && b.startCol === b.endCol && b.e.allDay === false;
+      const label = b.e.allDay ? b.e.title
+        : (narrowBar ? b.e.title : `${hhmm(b.e.start)} ${b.e.title}`);
       return `<div class="${cls.join(' ')}" style="left:calc(${left}% + 1px);width:calc(${width}% - 3px);top:${top}px;`
         + `background:${b.e.done ? '#8a8f98' : b.e.baseColor}" data-ev="${esc(b.e.id)}" data-cal="${esc(b.e.calId)}" `
         + `title="${esc(b.e.title)}">${esc(label)}</div>`;
