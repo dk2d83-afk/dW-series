@@ -148,11 +148,12 @@ footer a{color:#c9d2e6}
       <div>
         <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 · WINDOWS</span>
         <h2>윈도우 프로그램 <span class="count">6</span></h2>
-        <p class="sec-sub">설치판 또는 zip 으로 바로 실행 · 광고 없음 · 윈도우 10/11</p>
+        <p class="sec-sub">설치판 또는 zip 으로 바로 실행 · 광고 없음 · 윈도우 10/11 · 최신판은 구글 드라이브 배포</p>
       </div>
       <a class="jump" href="#android"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 보기 →</a>
     </div>
     <div class="list" id="listPc"></div>
+    <p class="folderline">설치판과 zip 은 <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">구글 드라이브 › 임시 › #개발</a> 폴더에 그대로 있습니다. (새 버전 확인용 dW_update · 설치 현황 dW_users 포함)</p>
   </div></section>
 
   <section class="band" style="padding-top:0"><div class="wrap">
@@ -217,13 +218,13 @@ footer a{color:#c9d2e6}
         <li>프로그램은 개인정보를 모으거나 제작자에게 보내지 않습니다.</li>
         <li>새 버전 확인 때 버전 파일만 읽습니다.</li>
         <li>dW_trans: 번역할 글자·그림은 고른 번역 서비스(Google 번역 · DeepL · Google Gemini)로 전송됩니다. 키 없는 구글 번역은 비공식 방식이라 테스트용입니다.</li>
-        <li>dW_pdf: 처음 실행 때 PDF 엔진을 한 번 내려받습니다.</li>
+        <li>dW_hwPDF: 처음 실행 때 PDF 엔진을 한 번 내려받습니다.</li>
         <li>dW_Eartube: 영상·재생 목록은 유튜브에서 직접 받아오고, 설정은 기기에만 저장됩니다.</li>
         <li>dW_slim: 사진·동영상은 기기 안에서만 처리하고 밖으로 보내지 않습니다.</li>
         <li>dW_Calendar+: 구글 캘린더 연동은 본인 계정의 스크립트 주소로 하며, 일정은 구글 계정에만 저장됩니다.</li>
       </ul></div>
       <div><b>사용한 공개 소프트웨어</b><ul>
-        <li>PDFium (Google, BSD 3-Clause · Apache 2.0) — dW_pdf</li>
+        <li>PDFium (Google, BSD 3-Clause · Apache 2.0) — dW_hwPDF</li>
         <li>7-Zip (Igor Pavlov, GNU LGPL + unRAR 제한) — dW_zip</li>
         <li>unalz (zlib) · unegg · libazo (MIT) 참고 — dW_zip 알집 풀기</li>
         <li>NSIS (zlib) — 설치판</li>
@@ -234,25 +235,32 @@ footer a{color:#c9d2e6}
   </div></section>
 </main>
 
-<footer class="band"><div class="wrap">dW 시리즈 · PC + 안드로이드 · 제작자 도희아빠 · <a href="https://github.com/dk2d83-afk/dW-series/releases">전체 릴리스 목록</a></div></footer>
+<footer class="band"><div class="wrap">dW 시리즈 · PC + 안드로이드 · 제작자 도희아빠 · <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">전체 파일 보기</a></div></footer>
 
 <script>
 {
-  const REL = "https://github.com/dk2d83-afk/dW-series/releases/download/";
-  // PC 프로그램 — 버전을 올리면 ver / upd 만 바꾸면 됨 (릴리스 태그: dW_이름-vX.Y.Z)
+  // PC 프로그램 파일은 구글 드라이브 '임시 > #개발' 의 최신 배포본 (공개 읽기)
+  const DRIVE = id => "https://drive.usercontent.google.com/download?id=" + id + "&export=download&confirm=t";
+  // 버전을 올릴 때는 ver 과 drive 의 파일 ID 만 바꾸면 됨
   const pcApps = [
-    { id: "dW_capture", ver: "1.12.0", desc: "화면 캡처 + 간단 페인트 편집",
-      feats: ["Ctrl+Shift+C로 영역 드래그 캡처, 멀티 모니터 지원", "펜·형광펜·화살표·사각형 등으로 바로 표시", "캡처한 크기에 맞춘 편집 창, 트레이 상주"] },
-    { id: "dW_pdf", ver: "1.13.0", desc: "PDF 뷰어 · 편집 · 합치기 · 나누기",
-      feats: ["원래 글자를 클릭해 바로 고치는 글자편집", "텍스트·형광펜·도형, 이미지 복사·붙여넣기·옮기기", "가벼운 설치판(0.3MB), PDF 엔진은 처음 한 번만 자동으로 받음"] },
-    { id: "dW_trans", ver: "1.8.1", desc: "화면 긁어 즉시 번역 · 선택 글자 번역",
-      feats: ["F8로 화면을 긁으면 글자를 읽어 바로 번역", "선택한 글자는 F9로 번역", "제미나이 · DeepL(본인 API 키) · 구글 번역(키 없음, 테스트용)"] },
-    { id: "dW_image_edit", ver: "1.3", desc: "여러 장 이미지 일괄 편집기",
-      feats: ["회전·크기·밝기/대비·형식을 한 번에 일괄 변환", "결과 미리보기, 스마트폰 사진 회전 자동 보정", "용도별 설정 저장 · 불러오기"] },
-    { id: "dW_viewer", ver: "1.4", desc: "가벼운 이미지 뷰어",
-      feats: ["폴더 안 사진을 번호 순서로 넘겨 보기", "확대·회전·전체 화면, GIF 재생", "복사·저장·삭제를 단축키로"] },
-    { id: "dW_zip", ver: "1.7.0", desc: "압축 프로그램",
-      feats: ["zip·7z·rar 등 열기/풀기, zip·7z·tar 압축", "알집 alz·egg 직접 풀기", "여기에 풀기 · 폴더 만들어 풀기, 암호 찾기"] }
+    { id: "dW_capture", ver: "1.19.2", desc: "화면 캡처 + 간단 페인트 편집",
+      drive: { setup: "1e_FfTe3LkSzj-HexulZDeN91XpqoSHFy", zip: "1NGa6gQ_0-as-SNsOtUDY-bNQeSLev1y7" },
+      feats: ["Ctrl+Shift+C로 영역을 긁어 캡처, 멀티 모니터 지원", "펜·형광펜·직선·화살표·모자이크, Ctrl+Z 30단계", "캡처를 제미나이 창에 붙여 넣는 [AI 묻기], 자동 복사"] },
+    { id: "dW_hwPDF", ver: "2.5.2", desc: "PDF·한글(HWP/HWPX) 뷰어 · 편집 · 합치기 · 나누기 (옛 이름 dW_pdf)",
+      drive: { setup: "1UA-HDy3Y0cAuImjSN6OCoVfWzFOJHE9f", zip: "1bFY2wOg_V7dqX8XSD7ES8u1YRfQrTAn0" },
+      feats: ["PDF는 원래 글자를 클릭해 바로 고치고, 그림은 붙여넣고 옮기기", "HWP·HWPX를 열어 보고, 글자를 고쳐 HWPX·PDF로 저장", "페이지 합치기·나누기·회전·순서 바꾸기, 설치판 0.3MB(PDF 엔진은 첫 실행 때 자동)"] },
+    { id: "dW_trans", ver: "1.19.2", desc: "화면 긁어 즉시 번역 · 선택 글자 번역",
+      drive: { setup: "1LN1X53i75VCtsCuOlxrInrtT8jbQw5SK", zip: "1gbZp8_8DHOw8q6sSNCN1dHW8_D-76evo" },
+      feats: ["F8로 화면을 긁으면 바로 번역, F9로 고른 글자 번역", "구글·제미나이·DeepL·Groq 엔진을 골라 쓰기", "일본어 한자 읽는법 표시, 번역 창에서 엔진 바로 바꾸기"] },
+    { id: "dW_image_edit", ver: "1.6.4", desc: "여러 장 이미지 일괄 편집기",
+      drive: { setup: "1Q6_oycQjCsJahnj9i-YzuWek57RMUQzC", zip: "1Vazq43gNeKyLE6tCXmgGBnGs2Z_Va6Ax" },
+      feats: ["회전·크기·밝기/대비·형식을 한 번에 일괄 변환", "결과 미리보기, 스마트폰 사진 EXIF 회전 자동 보정", "용도별 설정 저장·불러오기(프리셋)"] },
+    { id: "dW_viewer", ver: "1.7.2", desc: "가벼운 이미지 뷰어",
+      drive: { setup: "1kMRXAC4mxWYVhit2m7xPQKhdGpOD_Pmd", zip: "1USYoW9Wz6q4OBXWSjn2JW95Yx_OwMmh8" },
+      feats: ["폴더 안 사진을 번호 순서로 넘겨 보기, GIF 재생", "확대·회전·전체 화면, 스마트폰 사진 EXIF 회전 보정", "exe 하나로 동작, 그림 파일 연결·우클릭 메뉴"] },
+    { id: "dW_zip", ver: "1.10.4", desc: "압축 프로그램",
+      drive: { setup: "1OatxFkAWRtk4frlydZqoV1PPWax_FHRb", zip: "1RYpdrSpQDGAipA3CvEFKK8RrQta_g21i" },
+      feats: ["zip·7z·rar·tar 등 풀기, zip·7z·tar 압축", "알집 alz·egg 직접 풀기, 암호 걸린 압축 열기", "여기에 풀기·폴더 만들어 풀기, 암호 찾기, 우클릭 메뉴"] }
   ];
 
   // 안드로이드 앱 — file 은 docs/apk 안의 실제 APK 파일, size 는 표시용
@@ -286,7 +294,6 @@ footer a{color:#c9d2e6}
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const base = a => REL + a.id + "-v" + a.ver + "/";
   const pcIcon = a => `<img src="icons/${a.id}.png" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
   const apkHref = a => "apk/" + encodeURIComponent(a.file);
 
@@ -304,9 +311,9 @@ footer a{color:#c9d2e6}
           ${a.hist && a.hist.length ? `<details class="hist"><summary>업데이트 내역 전체 보기 (${a.hist.length}건)</summary><ol>${a.hist.map(h => { const i = h.indexOf('\n'); return `<li><b>${esc(i < 0 ? h : h.slice(0, i))}</b><pre>${esc(i < 0 ? '' : h.slice(i + 1))}</pre></li>`; }).join('')}</ol></details>` : ''}
         </div>
         <div class="act">
-          <a class="dl setup" href="${base(a)}${a.id}_setup_v${a.ver}.exe">설치판 받기</a>
-          <a class="dl" href="${base(a)}${a.id}_v${a.ver}.zip">zip(설치 없이)</a>
-          <div class="note">GitHub</div>
+          <a class="dl setup" href="${DRIVE(a.drive.setup)}">설치판 받기</a>
+          <a class="dl" href="${DRIVE(a.drive.zip)}">zip(설치 없이)</a>
+          <div class="note">Google 드라이브 · ${esc(a.id)}_v${esc(a.ver)}</div>
         </div>
       </article>`).join('');
   };
