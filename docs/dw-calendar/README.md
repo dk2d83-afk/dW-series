@@ -1,10 +1,12 @@
 # dW_Calendar 웹 (v1.0.0)
 
-제작자 **신동우(도희아빠)**
+제작자 **도희아빠**
 
 브라우저 주소만 열면 바로 쓰는 `dW_Calendar` 웹버전입니다. 안드로이드 앱(dW_Calendar / dW_Calendar+)과 같은 구글 계정의 캘린더·할 일을 그대로 읽고 씁니다.
 
-- 주소: <https://dk2d83-afk.github.io/dW-series/dw-calendar/>
+- 앱: <https://dk2d83-afk.github.io/dW-series/dw-calendar/>
+- 앱 소개: <https://dk2d83-afk.github.io/dW-series/dw-calendar/about.html>
+- 개인정보처리방침: <https://dk2d83-afk.github.io/dW-series/dw-calendar/privacy.html>
 - 설치 없음 · 서버 없음 · 정적 파일만 (GitHub Pages)
 
 ## 기능
@@ -24,6 +26,7 @@
 | 파일 | 역할 |
 |---|---|
 | `index.html` | 화면 뼈대 |
+| `about.html` / `privacy.html` | 앱 소개 · 개인정보처리방침 |
 | `app.css` | 테마·레이아웃 (모바일/태블릿/PC 반응형) |
 | `app.js` | 설정 · 상태 · 구글 로그인 · API |
 | `views.js` | 월간 달력 · 날짜 상세 · 일정 편집 |
@@ -45,4 +48,5 @@
 
 - 완료 표시는 구글 캘린더의 **색상 8(그래파이트)** 로 저장합니다. 안드로이드 앱과 같은 규칙이라 서로 그대로 보입니다.
 - 반복 일정은 `RRULE`로 읽고, 새 일정에 매일/매주/매월/매년 반복을 걸 수 있습니다.
-- 테스트 게시 상태의 OAuth 앱이라 **등록된 테스트 사용자(동우 님 계정)** 만 로그인됩니다.
+- OAuth 동의 화면이 아직 **테스트** 게시 상태이면 Google Cloud Console에 등록한 테스트 사용자만 로그인됩니다. 앱을 게시(검증)하면 구글 계정이 있는 누구나 로그인할 수 있습니다.
+- 문의: <dk2d83@gmail.com>
