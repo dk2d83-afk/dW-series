@@ -95,7 +95,7 @@ footer a{color:#c9d2e6}
 .apknote{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.45}
 .folderline{margin:22px 0 0;text-align:center;font-size:14px;color:var(--sub)}
 .folderline a{color:light-dark(#2f6bff,#8ab4ff)}
-@media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px}.card .act{grid-column:1/-1}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
+@media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px;align-self:start}.card .act{grid-column:1/-1}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
 .i{width:18px;height:18px;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .i.lg{width:26px;height:26px}
 .sg-head span,.kicker,.jump,.seriesbar a{display:inline-flex;align-items:center;gap:8px}
@@ -347,12 +347,22 @@ footer a{color:#c9d2e6}
     navPc.classList.toggle('is-on', id === 'pc');
     navAnd.classList.toggle('is-on', id === 'android');
   };
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) mark(e.target.id === 'pc' ? 'pc' : 'android'); });
-  }, {rootMargin: '-20% 0px -65% 0px'});
-  io.observe(secPc); io.observe(secAnd);
-  navPc.addEventListener('click', () => mark('pc'));
-  navAnd.addEventListener('click', () => mark('android'));
+  // 지금 화면에 걸쳐 있는 시리즈를 전환 바에 표시
+  let ticking = false;
+  const spy = () => {
+    ticking = false;
+    const line = window.innerHeight * 0.35;
+    let cur = null;
+    if (secPc.getBoundingClientRect().top <= line) cur = 'pc';
+    if (secAnd.getBoundingClientRect().top <= line) cur = 'android';
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = 'android';
+    mark(cur);
+  };
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(spy); } };
+  window.addEventListener('scroll', onScroll, {passive: true});
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', spy);
+  spy();
 }
 </script>
 </body>
