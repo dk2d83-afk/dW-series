@@ -374,6 +374,25 @@ footer a{color:#c9d2e6}
   window.addEventListener('resize', onScroll);
   window.addEventListener('load', spy);
   spy();
+
+  // 비밀 문: 맨 위 제목 'dW 시리즈'를 1.5초 안에 세 번 누르면 최신 dW_users 설치판이 내려받아집니다.
+  // 겉으로는 그냥 글자라 커서도 포인터로 바꾸지 않습니다. 최신 배포본은 구글 드라이브 '임시 > #개발'.
+  const SECRET_USERS = { ver: "1.4.2", setup: "1pA9IUkrvvHlJ0M1ZKH8XYar52SqaVbIz" };
+  (() => {
+    const title = document.querySelector('header .hero h1');
+    if (!title) return;
+    title.style.cursor = 'text';
+    let hits = [];
+    title.addEventListener('click', () => {
+      const now = Date.now();
+      hits = hits.filter(t => now - t <= 1500);
+      hits.push(now);
+      if (hits.length >= 3) {
+        hits = [];
+        window.location.href = DRIVE(SECRET_USERS.setup);
+      }
+    });
+  })();
 }
 </script>
 </body>
