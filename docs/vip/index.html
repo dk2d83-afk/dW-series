@@ -315,20 +315,20 @@ footer a{color:#c9d2e6}
       feats: ["알림바·빠른 설정 원터치 회전",
               "폰 흔들어 회전 · 강도 조절 · 플로팅 점",
               "세로↔가로 · 3단계 · 4방향 · 광고 없음"] },
-    { name: "dW_Mirror", slug: "mirror", icon: "dW_Mirror", ver: "1.0.15", file: "dW_Mirror_v1.0.15.apk", size: "0.16MB",
+    { name: "dW_Mirror", slug: "mirror", icon: "dW_Mirror", ver: "1.0.16", file: "dW_Mirror_v1.0.16.apk", size: "0.18MB",
       desc: "폰 화면을 다른 기기·PC로 보여 주고 조종하는 화면 공유·원격 조종",
       feats: ["공유·조종 한 화면 · 4자리 보안 번호",
               "같은 와이파이는 직통, 밖에서는 중계",
               "PC 거쳐 보기·조종 · 파일·클립보드 전송"],
-      extra: { href: DRIVE("1OzRccNSTDhGR-QVZHkIWWZSpLfsJ5Pzq"), label: "Windows(.exe) 받기" } }
+      extra: { href: DRIVE("1qv1d2XBTw9Gav68ATi0pa7DUMJaZwzJu"), label: "Windows(.exe) 받기" } }
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const pcIcon = a => `<img src="../icons/${a.id}.png?v=3" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
+  const pcIcon = a => `<img src="../icons/${a.id}.png?v=4" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
   const apkHref = a => "../apk/" + encodeURIComponent(a.file);
 
   const pcShelf = () => pcApps.map(a => `<a href="#${a.id}"><span class="ic">${pcIcon(a)}${a.upd ? '<span class="tag">UPDATE</span>' : ''}</span><span>${esc(a.id)}</span></a>`).join('');
-  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="../icons/${a.icon}.png?v=3" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
+  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="../icons/${a.icon}.png?v=4" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
 
   const renderPc = () => {
     document.getElementById('listPc').innerHTML = pcApps.map(a => `
@@ -351,7 +351,7 @@ footer a{color:#c9d2e6}
   const renderAnd = () => {
     document.getElementById('listAndroid').innerHTML = androidApps.map(a => `
       <article class="card" id="a-${a.slug}">
-        <img src="../icons/${a.icon}.png?v=3" alt="${esc(a.name)} 아이콘" width="128" height="128">
+        <img src="../icons/${a.icon}.png?v=4" alt="${esc(a.name)} 아이콘" width="128" height="128">
         <div><h3>${esc(a.name)}<span class="ver">v${esc(a.ver)}</span><span class="chip">APK</span></h3>
           <p>${esc(a.desc)}</p>
           <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
