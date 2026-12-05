@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>dW 시리즈 프로그램 - 광고 없는 윈도우·안드로이드 무료 도구</title>
-<meta name="description" content="광고 없이 필요한 기능만 담은 무료 도구 모음 - 윈도우용(화면 캡처, PDF 편집, 번역, 이미지 편집·뷰어, 압축, 업데이트 관리)과 안드로이드 앱(유튜브 뮤직 플레이어, 캘린더, 동영상 다운로더, 사진·동영상 용량 줄이기). 제작자 도희아빠">
+<title>dW 시리즈 — 도희아빠가 만든 PC·안드로이드 프로그램</title>
+<meta name="description" content="도희아빠가 직접 만든 PC·안드로이드 프로그램 모음입니다. 안드로이드 달력 앱 dW_Calendar+ 소개와 개인정보처리방침, 사진·동영상 용량 줄이기 dW_slim, 화면 캡처·PDF·압축·이미지 뷰어·번역 등 윈도우 프로그램을 안내합니다.">
+<link rel="canonical" href="https://dk2d83-afk.github.io/dW-series/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="dW 시리즈 — 도희아빠가 만든 PC·안드로이드 프로그램">
+<meta property="og:description" content="안드로이드 달력 앱 dW_Calendar+와 사진·동영상 용량 줄이기 dW_slim, 그리고 윈도우 프로그램들을 소개합니다.">
+<meta property="og:url" content="https://dk2d83-afk.github.io/dW-series/">
 <link rel="icon" href="icons/dW_capture.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
@@ -103,25 +108,32 @@ footer a{color:#c9d2e6}
 .kicker{display:flex}
 @media(max-width:420px){.seriesbar .wrap{gap:6px}.seriesbar a{font-size:12.5px;padding:0 8px;gap:5px}.shelf{gap:6px}.shelf a{font-size:11px;letter-spacing:-.2px}}
 @media(prefers-reduced-motion:reduce){.shelf img{transition:none}html{scroll-behavior:auto}}
+.by a{color:#c9d2e6;text-decoration:underline}
+.badges li.main b{font-weight:800}
+.terms a{color:light-dark(#2f6bff,#8ab4ff)}
 </style>
 </head>
 <body>
+
 <header class="band">
   <div class="wrap hero">
     <div>
-      <h1><span>d</span><b>W</b> 시리즈 프로그램</h1>
-      <p class="lead">캡처, PDF, 압축, 달력에 음악까지… 남의 프로그램 쓰다 성에 안 차서 <span class="nb">다 직접</span> 만들었습니다.<br>덕분에 퇴근 후가 더 바빠진 도희아빠입니다.<br>써 보시다 “이거 좀 불편한데?” 싶으면 언제든 말씀해 주세요, 바로 고쳐 옵니다!</p>
-      <ul class="badges"><li class="main">광고 없음</li><li>무료</li><li>회원가입 없음</li><li>Windows + Android</li></ul>
-      <div class="by">제작자 도희아빠</div>
+      <h1><span>d</span><b>W</b> 시리즈</h1>
+      <p class="lead">PC와 안드로이드에서 쓰는 작은 프로그램을 직접 만들어 씁니다.<br>필요한 기능만 담아, 가볍게 쓰는 도구들입니다.</p>
+      <ul class="badges"><li class="main">안드로이드 달력 앱 <b>dW_Calendar+</b></li><li>Windows</li><li>Android</li></ul>
+      <div class="by">만든 사람 도희아빠 · <a href="dw-calendar/about.html">앱 소개</a> · <a href="dw-calendar/privacy.html">개인정보처리방침</a></div>
     </div>
     <div class="shelfbox">
       <div>
-        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 (Windows)</span><a href="#pc">전체 보기</a></div>
+        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 프로그램 (Windows)</span><a href="#pc">전체 보기</a></div>
         <nav class="shelf" id="shelfPc" aria-label="PC 프로그램 바로가기"></nav>
       </div>
       <div>
-        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 (Android)</span><a href="#android">전체 보기</a></div>
-        <nav class="shelf" id="shelfAndroid" aria-label="안드로이드 앱 바로가기"></nav>
+        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 (Android)</span><a href="#android">전체 보기</a></div>
+        <nav class="shelf" id="shelfAndroid" aria-label="안드로이드 앱 바로가기">
+          <a href="#a-calendar"><span class="ic"><img src="icons/dW_Calendar.png?v=2" alt="dW_Calendar+ 아이콘" width="128" height="128"></span><span>dW_Calendar+</span></a>
+          <a href="#a-slim"><span class="ic"><img src="icons/dW_slim.png?v=2" alt="dW_slim 아이콘" width="128" height="128"></span><span>dW_slim</span></a>
+        </nav>
       </div>
     </div>
   </div>
@@ -129,33 +141,33 @@ footer a{color:#c9d2e6}
 
 <nav class="seriesbar" aria-label="시리즈 바로가기">
   <div class="wrap">
-    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 시리즈</b> <span>Windows · 7개</span></a>
-    <a href="#android" id="navAndroid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><b>안드로이드 시리즈</b> <span>Android · 4개</span></a>
+    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 프로그램</b> <span>Windows · 7개</span></a>
+    <a href="#android" id="navAndroid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><b>안드로이드 앱</b> <span>Android · 2개</span></a>
   </div>
 </nav>
 
 <main>
   <section class="band noad"><div class="wrap">
-    <h2>광고 없는 프로그램</h2>
+    <h2>만들 때 지키는 것</h2>
     <ul>
-      <li><b>광고·팝업 0개</b>실행해도, 쓰는 중에도, 끌 때도 광고 창이 뜨지 않습니다.</li>
-      <li><b>끼워팔기 없음</b>다른 프로그램을 몰래 같이 설치하지 않습니다.</li>
-      <li><b>새 버전 알림</b>실행하면 최신 버전인지 확인해, 새 버전이 있으면 알려 드립니다.</li>
+      <li><b>필요한 기능만</b>쓰면서 불편했던 것만 골라 담았습니다. 쓰지 않는 기능으로 무겁게 만들지 않습니다.</li>
+      <li><b>가볍게</b>설치 파일과 실행 파일을 작게 유지하는 쪽을 먼저 봅니다. 필요한 부분은 처음 실행할 때만 받아 옵니다.</li>
+      <li><b>직접 묻고 고칩니다</b>불편한 점은 메일로 알려 주시면 확인해서 고친 뒤 다시 올립니다.</li>
     </ul>
   </div></section>
 
   <section class="band sec" id="pc"><div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 · WINDOWS</span>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 프로그램 · WINDOWS</span>
         <h2>윈도우 프로그램 <span class="count">7</span></h2>
-        <p class="sec-sub">설치판 또는 zip 으로 바로 실행 · 광고 없음 · 윈도우 10/11 · 최신판은 구글 드라이브 배포</p>
+        <p class="sec-sub">설치판 또는 zip 으로 실행 · 윈도우 10/11 · 최신판은 구글 드라이브에서 배포합니다</p>
       </div>
       <a class="jump" href="#android"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 보기 →</a>
     </div>
     <div class="list" id="listPc"></div>
-    <p class="folderline">설치판과 zip 은 <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">구글 드라이브 › 임시 › #개발</a> 폴더에 그대로 있습니다. (새 버전 확인용 dW_update · 설치 현황 dW_users 포함)</p>
-    <p class="folderline" style="margin-top:6px">설치판(.exe)은 구글 드라이브가 '바이러스 검사 경고' 창을 한 번 띄웁니다. [무시하고 다운로드]를 누르면 받아지고, zip 은 경고 없이 바로 받아집니다.</p>
+    <p class="folderline">설치판과 zip 은 <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">구글 드라이브 › 임시 › #개발</a> 폴더에 그대로 있습니다. (새 버전 확인용 dW_update 포함)</p>
+    <p class="folderline" style="margin-top:6px">설치판(.exe)을 받을 때 구글 드라이브가 '바이러스 검사 경고' 창을 한 번 띄울 수 있습니다. [무시하고 다운로드]를 누르면 받아지고, zip 은 경고 없이 바로 받아집니다.</p>
   </div></section>
 
   <section class="band" style="padding-top:0"><div class="wrap">
@@ -164,80 +176,107 @@ footer a{color:#c9d2e6}
       <div><b>1. 설치판 (추천)</b>[설치판 받기] → 실행 → [다음] 몇 번이면 끝. 관리자 권한 없이 내 사용자 폴더에 설치되고 시작 메뉴 [dW 시리즈] 에 바로가기가 생깁니다.</div>
       <div><b>2. zip (설치 없이)</b>zip 을 폴더째 풀고 dW_이름.exe 를 더블클릭합니다. 같이 들어 있는 파일이 있어야 동작하는 프로그램이 있습니다.</div>
       <div><b>3. 윈도우 경고가 뜨면</b>서명되지 않은 개인 프로그램이라 'Windows의 PC 보호' 창이 뜰 수 있습니다. [추가 정보] → [실행] 을 누르세요.</div>
-      <div><b>4. 업데이트</b>새 버전 알림이 뜨거나 [업데이트 확인] 메뉴를 누르면 이 페이지로 옵니다. 설치판을 다시 실행하면 덮어써서 업데이트됩니다.</div>
+      <div><b>4. 업데이트</b>새 버전 알림이 뜨거나 dW_update 의 [업데이트 확인] 을 누르면 목록이 갱신됩니다. 설치판을 다시 실행하면 덮어써서 업데이트됩니다.</div>
     </div>
   </div></section>
 
   <section class="band sec android" id="android"><div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 · ANDROID</span>
-        <h2>안드로이드 앱 <span class="count">4</span></h2>
-        <p class="sec-sub">APK 파일로 받아 설치 · 광고 없음 · 새 버전은 앱에서 자동 확인</p>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 · ANDROID</span>
+        <h2>안드로이드 앱 <span class="count">2</span></h2>
+        <p class="sec-sub">dW_Calendar+ 는 Google Play 정식 출시를 준비하고 있습니다. 아래에서 앱 소개와 개인정보처리방침을 먼저 보실 수 있습니다.</p>
       </div>
       <a class="jump" href="#pc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC 프로그램 보기 →</a>
     </div>
-    <div class="list" id="listAndroid"></div>
-    <p class="folderline">APK 와 소스는 <a href="https://drive.google.com/drive/folders/1-DR-5wwemiMFRmv9PBPU3pZe1jOrq25l" target="_blank" rel="noopener">구글 드라이브 › 임시 › #개발 › 안드</a> 폴더에도 있습니다.</p>
-  </div></section>
+    <div class="list">
+      <article class="card" id="a-calendar">
+        <img src="icons/dW_Calendar.png?v=2" alt="dW_Calendar+ 아이콘" width="128" height="128">
+        <div>
+          <h3>dW_Calendar+<span class="chip">Google Play 준비 중</span></h3>
+          <p>일정을 끌어다 옮기는 블록형 달력</p>
+          <ul class="feat">
+            <li>일정을 꾹 눌러 다른 날짜 칸으로 끌어다 놓으면 그 날짜로 바로 옮겨집니다.</li>
+            <li>일정이 많아도 접히지 않고 주(행) 높이가 늘어나 그 주의 일정이 전부 보입니다.</li>
+            <li>메모와 구글 할 일을 한 화면에서 보고, 양방향으로 주고받습니다.</li>
+            <li>음력·공휴일·날씨·홈 화면 위젯·백업, 매일 봐도 질리지 않는 움직이는 배경 테마.</li>
+            <li>일정과 메모는 기기와 본인 구글 계정에만 저장되며, 개발자 서버로 보내지 않습니다.</li>
+          </ul>
+        </div>
+        <div class="act">
+          <a class="dl" href="dw-calendar/about.html">앱 소개 보기</a>
+          <a class="dl ghost" href="dw-calendar/privacy.html">개인정보처리방침</a>
+          <div class="note">Android · Google Play 출시 준비 중</div>
+        </div>
+      </article>
 
-  <section class="band sec android" id="android-howto" style="border-bottom:0"><div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 · ANDROID</span>
-        <h2>안드로이드 앱 설치 방법</h2>
-        <p class="sec-sub">스토어를 거치지 않는 APK 파일이라, 처음 한 번만 '출처 허용'을 해 주면 됩니다.</p>
-      </div>
+      <article class="card" id="a-slim">
+        <img src="icons/dW_slim.png?v=2" alt="dW_slim 아이콘" width="128" height="128">
+        <div>
+          <h3>dW_slim<span class="chip">Android</span></h3>
+          <p>사진·동영상 용량 줄이기</p>
+          <ul class="feat">
+            <li>사진은 GPS·촬영 정보(EXIF)를 그대로 보존합니다.</li>
+            <li>동영상은 해상도와 압축 강도를 골라 줄입니다.</li>
+            <li>옵션별 예상 용량과 절감률을 먼저 보여 줍니다.</li>
+            <li>화면을 꺼도 백그라운드에서 끝까지 압축합니다.</li>
+            <li>사진과 동영상은 기기 안에서만 처리하고 밖으로 보내지 않습니다.</li>
+          </ul>
+        </div>
+        <div class="act">
+          <a class="dl setup" href="https://drive.google.com/drive/folders/1-DR-5wwemiMFRmv9PBPU3pZe1jOrq25l" target="_blank" rel="noopener">드라이브에서 받기</a>
+          <div class="note">APK · Google 드라이브 배포 · 안드로이드</div>
+        </div>
+      </article>
     </div>
-    <div class="steps">
-      <div><b>1. APK 받기</b>위 앱 카드의 [APK 다운로드] 를 누르면 폰에 파일이 내려받아집니다. 알림을 눌러도 되고, [내 파일 › 다운로드] 에서 찾아도 됩니다.</div>
-      <div><b>2. 출처 허용</b>[설정 › 앱 › 특수 접근 › 출처를 알 수 없는 앱] 에서 파일을 연 앱(크롬·내 파일 등)을 허용합니다. 기기마다 메뉴 이름이 조금 다릅니다.</div>
-      <div><b>3. 설치</b>내려받은 APK 를 눌러 [설치] 를 고릅니다. 기존 버전 위에 덮어 설치하면 설정과 데이터가 그대로 유지됩니다(같은 서명 키).</div>
-      <div><b>4. 업데이트</b>dW_Eartube · dW_Calendar+ 는 앱이 새 버전을 스스로 확인해 알려 줍니다. 새 APK 를 받아 덮어 설치해도 됩니다.</div>
-    </div>
-    <div class="steps" style="margin-top:18px">
-      <div><b>Play 프로텍스가 막으면</b>서명되지 않은 개인 앱이라 '알 수 없는 앱' 경고가 뜰 수 있습니다. [무시하고 설치] 또는 [세부정보 › 그래도 설치] 를 누르세요.</div>
-      <div><b>삭제할 때</b>앱을 길게 눌러 [제거] 하면 됩니다. 앱 안에 저장한 메모·설정도 함께 지워지니, 필요한 자료는 먼저 백업하세요.</div>
-    </div>
+    <p class="folderline">Google Play 출시 전에는 APK 파일로 설치하며, 설치할 때 기기 설정에서 '출처를 알 수 없는 앱' 허용이 필요합니다.</p>
+    <p class="folderline" style="margin-top:6px">dW_Calendar+ 의 자세한 소개는 <a href="dw-calendar/about.html">앱 소개 페이지</a>와 <a href="store/">스토어 소개 페이지</a>에서 보실 수 있습니다.</p>
   </div></section>
 
   <section class="band" style="padding-top:0"><div class="wrap">
     <h2>이용 안내</h2>
     <div class="terms">
       <div><b>이용 조건</b><ul>
-        <li>개인·회사 누구나 무료로 쓸 수 있습니다.</li>
+        <li>개인·회사에서 사용할 수 있습니다.</li>
         <li>이 페이지 링크로 소개·공유하는 것은 자유입니다.</li>
         <li>프로그램을 고쳐서 다시 배포하거나 판매하는 것은 안 됩니다.</li>
-        <li>안드로이드 앱은 APK 파일로 배포하며, 설치할 때 출처 허용이 필요합니다.</li>
+        <li>안드로이드 앱을 APK 파일로 받아 설치할 때는 출처 허용이 필요합니다.</li>
         <li>저작권: 도희아빠 · 개인 개발</li>
       </ul></div>
       <div><b>무보증 · 면책</b><ul>
-        <li>무료 프로그램으로 있는 그대로 제공하며, 어떤 보증도 하지 않습니다.</li>
+        <li>프로그램은 있는 그대로 제공하며, 어떤 보증도 하지 않습니다.</li>
         <li>사용 중 생긴 자료 손실 등 손해에 대해 제작자는 책임지지 않습니다.</li>
         <li>중요한 파일은 작업 전에 복사본을 만들어 두세요.</li>
       </ul></div>
       <div><b>개인정보 · 데이터</b><ul>
-        <li>프로그램은 개인정보를 모으거나 제작자에게 보내지 않습니다.</li>
-        <li>새 버전 확인 때 버전 파일만 읽습니다.</li>
-        <li>dW_trans: 번역할 글자·그림은 고른 번역 서비스(Google 번역 · DeepL · Google Gemini)로 전송됩니다. 키 없는 구글 번역은 비공식 방식이라 테스트용입니다.</li>
-        <li>dW_hwPDF: 처음 실행 때 PDF 엔진을 한 번 내려받습니다.</li>
-        <li>dW_Eartube: 영상·재생 목록은 유튜브에서 직접 받아오고, 설정은 기기에만 저장됩니다.</li>
+        <li>프로그램은 이름·연락처 같은 개인정보를 요구하지 않습니다.</li>
+        <li>새 버전 확인 때 버전 정보만 읽습니다. PC 프로그램의 설치 수 확인은 버전과 설치 여부만 익명으로 집계하며, 설치할 때 고르는 설정에서 끌 수 있습니다.</li>
+        <li>dW_trans: 번역할 글자·그림은 사용자가 고른 번역 서비스로 전송됩니다.</li>
+        <li>dW_hwPDF: 처음 실행할 때 PDF 엔진을 한 번 내려받습니다.</li>
         <li>dW_slim: 사진·동영상은 기기 안에서만 처리하고 밖으로 보내지 않습니다.</li>
-        <li>dW_Calendar+: 구글 캘린더 연동은 본인 계정의 스크립트 주소로 하며, 일정은 구글 계정에만 저장됩니다.</li>
+        <li>dW_Calendar+: 구글 캘린더·할 일 연동은 본인 계정이 허용한 범위에서만 하며, 일정과 메모는 기기와 구글 계정에만 저장됩니다. <a href="dw-calendar/privacy.html">개인정보처리방침 전문</a></li>
       </ul></div>
       <div><b>사용한 공개 소프트웨어</b><ul>
-        <li>PDFium (Google, BSD 3-Clause · Apache 2.0) — dW_hwPDF</li>
-        <li>7-Zip (Igor Pavlov, GNU LGPL + unRAR 제한) — dW_zip</li>
-        <li>unalz (zlib) · unegg · libazo (MIT) 참고 — dW_zip 알집 풀기</li>
+        <li>PDFium (BSD 3-Clause · Apache 2.0) — dW_hwPDF</li>
+        <li>7-Zip (GNU LGPL + unRAR 제한) — dW_zip</li>
+        <li>unalz (zlib) · unegg · libazo (MIT) 참고 — dW_zip alz·egg 풀기</li>
         <li>NSIS (zlib) — 설치판</li>
-        <li>AndroidX · Media3 (Apache 2.0) — 안드로이드 앱</li>
+        <li>AndroidX (Apache 2.0) — 안드로이드 앱</li>
         <li>각 라이선스 전문은 zip · 설치 폴더의 *_License.txt 에 있습니다.</li>
       </ul></div>
     </div>
   </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2>문의</h2>
+    <div class="steps">
+      <div><b>메일</b><a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a> 으로 불편한 점이나 원하는 기능을 적어 보내 주세요. 확인해서 고친 뒤 이 페이지에 올립니다.</div>
+      <div><b>앱 문의</b>dW_Calendar+ 의 기능·개인정보·오류 문의는 <a href="dw-calendar/about.html">앱 소개 페이지</a>와 <a href="dw-calendar/privacy.html">개인정보처리방침</a>을 먼저 봐 주세요.</div>
+    </div>
+  </div></section>
 </main>
 
-<footer class="band"><div class="wrap">dW 시리즈 · PC + 안드로이드 · 제작자 도희아빠 · <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">전체 파일 보기</a></div></footer>
+<footer class="band"><div class="wrap">dW 시리즈 · PC + 안드로이드 · 만든 사람 도희아빠 · <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a> · <a href="dw-calendar/privacy.html">개인정보처리방침</a> · <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">전체 파일 보기</a></div></footer>
 
 <script>
 {
@@ -247,13 +286,13 @@ footer a{color:#c9d2e6}
   const pcApps = [
     { id: "dW_capture", ver: "1.19.2", desc: "화면 캡처 + 간단 페인트 편집",
       drive: { setup: "1e_FfTe3LkSzj-HexulZDeN91XpqoSHFy", zip: "1NGa6gQ_0-as-SNsOtUDY-bNQeSLev1y7" },
-      feats: ["Ctrl+Shift+C로 영역을 긁어 캡처, 멀티 모니터 지원", "펜·형광펜·직선·화살표·모자이크, Ctrl+Z 30단계", "캡처를 제미나이 창에 붙여 넣는 [AI 묻기], 자동 복사"] },
+      feats: ["Ctrl+Shift+C로 영역을 긁어 캡처, 멀티 모니터 지원", "펜·형광펜·직선·화살표·모자이크, Ctrl+Z 30단계", "캡처를 AI 창에 붙여 넣는 [AI 묻기], 자동 복사"] },
     { id: "dW_hwPDF", ver: "2.5.2", desc: "PDF·한글(HWP/HWPX) 뷰어 · 편집 · 합치기 · 나누기 (옛 이름 dW_pdf)",
       drive: { setup: "1UA-HDy3Y0cAuImjSN6OCoVfWzFOJHE9f", zip: "1bFY2wOg_V7dqX8XSD7ES8u1YRfQrTAn0" },
-      feats: ["PDF는 원래 글자를 클릭해 바로 고치고, 그림은 붙여넣고 옮기기", "HWP·HWPX를 열어 보고, 글자를 고쳐 HWPX·PDF로 저장", "페이지 합치기·나누기·회전·순서 바꾸기, 설치판 0.3MB(PDF 엔진은 첫 실행 때 자동)"] },
+      feats: ["PDF는 원래 글자를 클릭해 바로 고치고, 그림은 붙여넣고 옮기기", "HWP·HWPX를 열어 보고, 글자를 고쳐 HWPX·PDF로 저장", "페이지 합치기·나누기·회전·순서 바꾸기, 설치판 0.3MB(PDF 엔진은 처음 실행 때 자동)"] },
     { id: "dW_trans", ver: "1.19.2", desc: "화면 긁어 즉시 번역 · 선택 글자 번역",
       drive: { setup: "1LN1X53i75VCtsCuOlxrInrtT8jbQw5SK", zip: "1gbZp8_8DHOw8q6sSNCN1dHW8_D-76evo" },
-      feats: ["F8로 화면을 긁으면 바로 번역, F9로 고른 글자 번역", "구글·제미나이·DeepL·Groq 엔진을 골라 쓰기", "일본어 한자 읽는법 표시, 번역 창에서 엔진 바로 바꾸기"] },
+      feats: ["F8로 화면을 긁으면 바로 번역, F9로 고른 글자 번역", "번역 엔진을 골라 쓰고, 번역 창에서 바로 바꾸기", "일본어 한자 읽는법 표시"] },
     { id: "dW_image_edit", ver: "1.6.4", desc: "여러 장 이미지 일괄 편집기",
       drive: { setup: "1Q6_oycQjCsJahnj9i-YzuWek57RMUQzC", zip: "1Vazq43gNeKyLE6tCXmgGBnGs2Z_Va6Ax" },
       feats: ["회전·크기·밝기/대비·형식을 한 번에 일괄 변환", "결과 미리보기, 스마트폰 사진 EXIF 회전 자동 보정", "용도별 설정 저장·불러오기(프리셋)"] },
@@ -262,58 +301,16 @@ footer a{color:#c9d2e6}
       feats: ["폴더 안 사진을 번호 순서로 넘겨 보기, GIF 재생", "확대·회전·전체 화면, 스마트폰 사진 EXIF 회전 보정", "exe 하나로 동작, 그림 파일 연결·우클릭 메뉴"] },
     { id: "dW_update", ver: "1.0.5", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
       drive: { setup: "1R8OBXXoaQmW0KSPY0TPdvo3WYGrZ92vd", zip: "1tGZ7J3OXCQc5PFci6Q_IOZcAqsGBVMH0" },
-      feats: ["설치된 dW 시리즈와 최신 버전을 표로 비교, 체크해서 한 번에 설치", "새 버전이 나오면 6시간마다 알림 (설치하면 다른 프로그램 알림 대신 여기서 한 번에)", "설치 후 실행 중이던 프로그램 다시 실행, dW_update 자신도 스스로 업데이트"] },
+      feats: ["설치된 dW 시리즈와 최신 버전을 표로 비교, 체크해서 한 번에 설치", "새 버전이 나오면 주기적으로 알림", "설치 후 실행 중이던 프로그램 다시 실행, dW_update 자신도 스스로 업데이트"] },
     { id: "dW_zip", ver: "1.10.4", desc: "압축 프로그램",
       drive: { setup: "1OatxFkAWRtk4frlydZqoV1PPWax_FHRb", zip: "1RYpdrSpQDGAipA3CvEFKK8RrQta_g21i" },
-      feats: ["zip·7z·rar·tar 등 풀기, zip·7z·tar 압축", "알집 alz·egg 직접 풀기, 암호 걸린 압축 열기", "여기에 풀기·폴더 만들어 풀기, 암호 찾기, 우클릭 메뉴"] }
-  ];
-
-  // 안드로이드 앱 — file 은 docs/apk 안의 실제 APK 파일, size 는 표시용
-  const androidApps = [
-    { name: "dW_Eartube VIP", slug: "eartube", icon: "dW_Eartube", ver: "1.1.61", file: "dW_Eartube_v1.1.61.apk", size: "0.5MB",
-      desc: "유튜브 좋아요 목록을 음악처럼 듣는 플레이어",
-      feats: ["광고 차단·스폰서 구간 건너뛰기, 백그라운드 재생",
-              "좋아요 목록 안에서만 이전·다음·셔플",
-              "새 창 플레이어·전체화면, 화질 골라 받기(현재 화질 표시), 댓글 번역",
-              "홈 돋보기 줄 위에 고정, 검색할 때 좋아요·다운 판 숨김",
-              "쇼츠에서 좋아요·다운 판을 유튜브 줄 바로 아래로 — 영상 제목을 가리지 않음",
-              "상단 돋보기·마이크 크기(80~200%), 음성 검색 방식(자동·기기·API 키)",
-              "음성 인식 엔진 선택(자동·Groq·OpenAI·제미나이), 말 끝나면 0.9초 만에 바로 검색",
-              "음성 인식 API 키·엔진 창에 무료/유료 표시 — Groq·제미나이 무료, OpenAI 유료",
-              "태블릿 검색 입력 줄(← 입력칸·🔍·🎤)이 화면 맨 위에 고정 — 키보드·스크롤에 밀리지 않음",
-              "홈·보관함 상단 바 로고·돋보기 아이콘 높이 정렬(유튜브 원래 flex 그대로)",
-              "백그라운드에서 돌아올 때도 새 버전 확인 · 확인 간격(1·3·5·10·30분) 선택",
-              "앱에서 새 버전을 확인해 바로 업데이트"] },
-    { name: "dW_Calendar+ VIP", slug: "calendar", icon: "dW_Calendar", ver: "1.0.62", file: "dW_Calendar+_v1.0.62.apk", size: "2.5MB",
-      desc: "일정을 끌어다 옮기는 블록형 캘린더",
-      feats: ["일정이 많아도 주(행) 높이가 늘어나 전부 보임",
-              "일정 막대를 끌어다 다른 날·시간으로 이동",
-              "월·주·일 보기, 좌우 스와이프, 핀치 줌",
-              "구글 캘린더 연동, 음력·공휴일·날씨·배경 테마 28종·백업",
-              "메모·할 일도 주기 자동 동기화, 색·순서 폰↔태블릿 일치 · 캐릭터 테마",
-              "서랍 톱니바퀴 옆 [↻ 업데이트] 단추 · 태블릿 뒤로 가기는 메뉴부터 · 아이돌이 화면을 누비며 춤",
-              "자체 알림과 Keep식 메모"],
-      extra: { href: "./store/", label: "앱 소개 보기" } },
-    { name: "dW_down", slug: "down", icon: "dW_down", ver: "1.2.8", file: "dW_down_v1.2.8.apk", size: "0.3MB",
-      desc: "안드로이드 동영상 다운로더",
-      feats: ["내장 브라우저에서 영상 자동 감지, URL 직접 입력",
-              "HLS(.m3u8) 병합·AES-128 복호화",
-              "3개 동시 다운로드",
-              "화면 녹화(mp4, 내부 소리 포함)"] },
-    { name: "dW_slim", slug: "slim", icon: "dW_slim", ver: "1.0.4", file: "dW_slim_v1.0.4.apk", size: "0.3MB",
-      desc: "사진·동영상 용량 줄이기",
-      feats: ["사진은 GPS·촬영정보(EXIF) 그대로 보존",
-              "동영상 해상도·압축 강도 선택",
-              "옵션별 예상 용량·절감률 미리보기",
-              "화면을 꺼도 백그라운드에서 끝까지 압축"] }
+      feats: ["zip·7z·rar·tar 등 풀기, zip·7z·tar 압축", "alz·egg 압축 직접 풀기, 암호 걸린 압축 열기", "여기에 풀기·폴더 만들어 풀기, 암호 찾기, 우클릭 메뉴"] }
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const pcIcon = a => `<img src="icons/${a.id}.png?v=2" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
-  const apkHref = a => "apk/" + encodeURIComponent(a.file);
 
   const pcShelf = () => pcApps.map(a => `<a href="#${a.id}"><span class="ic">${pcIcon(a)}${a.upd ? '<span class="tag">UPDATE</span>' : ''}</span><span>${esc(a.id)}</span></a>`).join('');
-  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="icons/${a.icon}.png?v=2" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
 
   const renderPc = () => {
     document.getElementById('listPc').innerHTML = pcApps.map(a => `
@@ -323,7 +320,7 @@ footer a{color:#c9d2e6}
           ${a.upd ? `<p class="updnote">${esc(a.upd)}</p>` : ''}
           <p>${esc(a.desc)}</p>
           <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
-          ${a.hist && a.hist.length ? `<details class="hist"><summary>업데이트 내역 전체 보기 (${a.hist.length}건)</summary><ol>${a.hist.map(h => { const i = h.indexOf('\n'); return `<li><b>${esc(i < 0 ? h : h.slice(0, i))}</b><pre>${esc(i < 0 ? '' : h.slice(i + 1))}</pre></li>`; }).join('')}</ol></details>` : ''}
+          ${a.hist && a.hist.length ? `<details class="hist"><summary>업데이트 내역 전체 보기 (${a.hist.length}건)</summary><ol>${a.hist.map(h => { const i = h.indexOf('\\n'); return `<li><b>${esc(i < 0 ? h : h.slice(0, i))}</b><pre>${esc(i < 0 ? '' : h.slice(i + 1))}</pre></li>`; }).join('')}</ol></details>` : ''}
         </div>
         <div class="act">
           <a class="dl setup" href="${DRIVE(a.drive.setup)}">설치판 받기</a>
@@ -333,26 +330,8 @@ footer a{color:#c9d2e6}
       </article>`).join('');
   };
 
-  const renderAnd = () => {
-    document.getElementById('listAndroid').innerHTML = androidApps.map(a => `
-      <article class="card" id="a-${a.slug}">
-        <img src="icons/${a.icon}.png?v=2" alt="${esc(a.name)} 아이콘" width="128" height="128">
-        <div><h3>${esc(a.name)}<span class="ver">v${esc(a.ver)}</span><span class="chip">APK</span></h3>
-          <p>${esc(a.desc)}</p>
-          <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
-        </div>
-        <div class="act">
-          <a class="dl" href="${apkHref(a)}" download>APK 다운로드</a>
-          ${a.extra ? `<a class="dl ghost" href="${a.extra.href}">${esc(a.extra.label)}</a>` : ''}
-          <div class="apknote">APK · ${esc(a.size)} · 안드로이드</div>
-        </div>
-      </article>`).join('');
-  };
-
   document.getElementById('shelfPc').innerHTML = pcShelf();
-  document.getElementById('shelfAndroid').innerHTML = andShelf();
   renderPc();
-  renderAnd();
 
   fetch('hist.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(d => {
     if (!d) return;
@@ -369,7 +348,6 @@ footer a{color:#c9d2e6}
     navPc.classList.toggle('is-on', id === 'pc');
     navAnd.classList.toggle('is-on', id === 'android');
   };
-  // 지금 화면에 걸쳐 있는 시리즈를 전환 바에 표시
   let ticking = false;
   const spy = () => {
     ticking = false;
