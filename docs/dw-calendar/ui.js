@@ -33,7 +33,7 @@ function buildSettings() {
   $('stLunar').checked = P.lunar;
   $('stKR').checked = P.kr;
   $('stJP').checked = P.jp;
-  $('aboutText').innerHTML = `dW_Calendar 웹 <b>v${VERSION}</b> · 제작자 도희아빠<br>`
+  $('aboutText').innerHTML = `dW_Calendar 웹 <b>v${VERSION}</b> · 임시 테스트 중 · 제작자 도희아빠<br>`
     + '구글 캘린더 · 할 일 2-way 연동 · 음력 · 공휴일 · 날씨<br>'
     + '<a href="about.html" target="_blank" rel="noopener">앱 소개</a> · '
     + '<a href="privacy.html" target="_blank" rel="noopener">개인정보처리방침</a>';

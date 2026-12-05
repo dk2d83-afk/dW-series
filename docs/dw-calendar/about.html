@@ -53,6 +53,12 @@ table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
 th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top;background:var(--card)}
 th{background:#eef2f9;font-weight:700;white-space:nowrap;width:7.5em}
 code{background:#eef2f9;padding:1px 5px;border-radius:5px;font-size:13px;word-break:normal;white-space:nowrap}
+.webtest{display:flex;gap:9px;align-items:flex-start;background:#33270a;border:1px solid #6b5314;color:#ffe7b3;
+  border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.55;margin:0 0 16px;max-width:52em}
+.webtest b{color:#ffd15c}
+.webtest .ico{font-size:16px;line-height:1.3;flex:0 0 auto}
+.webtag{display:inline-flex;align-items:center;background:var(--gold);color:#16264a;font-size:12.5px;
+  font-weight:700;border-radius:999px;padding:6px 12px;align-self:center}
 </style>
 </head>
 <body>
@@ -61,14 +67,16 @@ code{background:#eef2f9;padding:1px 5px;border-radius:5px;font-size:13px;word-br
     <div class="brand"><span class="mark">d<b>W</b></span> dW_Calendar</div>
     <h1>구글 캘린더와 할 일을, 한 화면에서</h1>
     <p class="lead">dW_Calendar는 구글 캘린더와 구글 할 일을 양방향으로 연결해 쓰는 달력 앱입니다. 브라우저에서 바로 여는 웹 버전과 안드로이드 앱(dW_Calendar · dW_Calendar+)이 같은 일정과 메모를 보여 줍니다. 광고도, 추적도 없습니다.</p>
+    <p class="webtest"><span class="ico">🧪</span><span><b>웹 버전은 현재 임시 테스트 중입니다.</b> 완성 전이라 일부 기능이 정상 동작하지 않거나 화면이 바뀔 수 있습니다.</span></p>
     <ul class="badges">
-      <li class="main">웹 버전 v1.0.0</li>
+      <li class="main">웹 버전 v1.0.0 · 임시 테스트 중</li>
       <li>Android 8.0 이상</li>
       <li>구글 로그인 연동</li>
       <li>무료 · 광고 없음</li>
     </ul>
     <div class="row">
       <a class="btn" href="./">웹 버전 열기</a>
+      <span class="webtag">웹 버전(임시 테스트 중)</span>
       <a class="btn ghost" href="privacy.html">개인정보처리방침</a>
     </div>
   </div>
@@ -119,7 +127,7 @@ code{background:#eef2f9;padding:1px 5px;border-radius:5px;font-size:13px;word-br
     <tbody>
       <tr><th>앱 이름</th><td>dW_Calendar · dW_Calendar+</td></tr>
       <tr><th>종류</th><td>달력 — 구글 캘린더 · 구글 할 일 연동</td></tr>
-      <tr><th>이용 형태</th><td>웹 버전(브라우저에서 주소로 열기) · 안드로이드 앱</td></tr>
+      <tr><th>이용 형태</th><td>웹 버전(브라우저에서 주소로 열기 · 임시 테스트 중) · 안드로이드 앱</td></tr>
       <tr><th>지원 환경</th><td>Android 8.0 이상 · 최신 웹 브라우저(Chrome · Edge · Safari · Firefox)</td></tr>
       <tr><th>언어</th><td>한국어</td></tr>
       <tr><th>가격</th><td>무료 · 광고 없음 · 인앱 결제 없음</td></tr>
@@ -156,6 +164,7 @@ code{background:#eef2f9;padding:1px 5px;border-radius:5px;font-size:13px;word-br
 
   <div class="row">
     <a class="btn" href="./">웹 버전 열기</a>
+    <span class="webtag">웹 버전(임시 테스트 중)</span>
     <a class="btn ghost" href="privacy.html">개인정보처리방침 보기</a>
   </div>
 </main>

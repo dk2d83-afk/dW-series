@@ -4,6 +4,8 @@
 
 브라우저 주소만 열면 바로 쓰는 `dW_Calendar` 웹버전입니다. 안드로이드 앱(dW_Calendar / dW_Calendar+)과 같은 구글 계정의 캘린더·할 일을 그대로 읽고 씁니다.
 
+> 🧪 **웹 버전은 현재 임시 테스트 중입니다.** 완성 전이라 일부 기능이 정상 동작하지 않거나 화면이 바뀔 수 있습니다.
+
 - 앱: <https://dk2d83-afk.github.io/dW-series/dw-calendar/>
 - 앱 소개: <https://dk2d83-afk.github.io/dW-series/dw-calendar/about.html>
 - 개인정보처리방침: <https://dk2d83-afk.github.io/dW-series/dw-calendar/privacy.html>
