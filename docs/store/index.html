@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>dW_Calendar+ — 일정은 끌어다 옮기고, 달력은 꽉 차게</title>
-<meta name="description" content="“일정 좀 한눈에 보이고, 끌어다 놓으면 끝나는 달력 없나?” 그 한마디에서 시작한 안드로이드 달력 앱 dW_Calendar+. 줄임표 없이 꽉 차는 달력, 메모·구글 할 일 양방향 연동, 감성 테마와 한글 글씨체, 음력·날씨·위젯·백업까지. 기본 기능은 무료로, 개인정보는 서버에 저장하지 않습니다. 만든 사람 도희아빠.">
+<meta name="description" content="좋은 달력 어플 찾다 지치셨나요? 일정 하나 옮기려고 네 번씩 누르던 손을 위해 만든 안드로이드 달력 앱 dW_Calendar+. 꾹 눌러 끌어다 놓으면 그날로, +2로 숨지 않는 꽉 찬 블록 달력, 메모·구글 할 일 양방향 연동, 움직이는 감성 테마와 한글 글씨체, 음력·공휴일·날씨·위젯·백업까지. 기본 기능은 무료로, 개인정보는 서버에 저장하지 않습니다. 만든 사람 도희아빠.">
 <meta name="theme-color" content="#16264a">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://dk2d83-afk.github.io/dW-series/store/">
@@ -14,7 +14,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="dW_Calendar+">
 <meta property="og:title" content="dW_Calendar+ — 일정은 끌어다 옮기고, 달력은 꽉 차게">
-<meta property="og:description" content="“일정 좀 한눈에 보이고, 끌어다 놓으면 끝나는 달력 없나?” 그 한마디에서 시작했습니다. 끌어다 놓으면 그날로 옮겨지는 달력, 메모·구글 할 일 연동, 감성 테마, 음력·날씨·위젯·백업. 기본 기능은 무료로.">
+<meta property="og:description" content="좋은 달력 어플 찾다 지치셨나요? 네, 제가 바로 지쳤습니다. 그래서 일정은 끌어다 놓으면 그날로, 달력은 +2 없이 꽉 차게 만들었습니다. 메모·구글 할 일 연동, 움직이는 테마, 음력·날씨·위젯·백업. 기본 기능은 무료로.">
 <meta property="og:url" content="https://dk2d83-afk.github.io/dW-series/store/">
 <meta property="og:image" content="https://dk2d83-afk.github.io/dW-series/store/feature.png">
 <meta property="og:image:width" content="1024">
@@ -35,7 +35,7 @@
   "applicationCategory": "ProductivityApplication",
   "operatingSystem": "Android 8.0 이상",
   "inLanguage": "ko",
-  "description": "일정을 달력 위에서 끌어다 옮기고, 줄임표 없이 한눈에 꽉 차는 달력. 메모·구글 할 일 양방향 연동, 감성 테마와 한글 글씨체, 음력·날씨·위젯·백업. 기본 기능은 무료로, 개인정보는 서버에 저장하지 않습니다.",
+  "description": "좋은 달력 어플 찾다 지치셨나요? 네, 제가 바로 지쳤습니다. 그래서 일정을 달력 위에서 끌어다 옮기고, +2로 접히지 않고 한눈에 꽉 차는 달력으로 만들었습니다. 메모·구글 할 일 양방향 연동, 움직이는 감성 테마와 한글 글씨체, 음력·공휴일·날씨·위젯·백업. 기본 기능은 무료로, 개인정보는 서버에 저장하지 않습니다.",
   "author": { "@type": "Person", "name": "도희아빠" },
   "publisher": { "@type": "Person", "name": "도희아빠" },
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
@@ -112,6 +112,8 @@ h1.app b{color:var(--gold)}
 .tagline{font-size:clamp(21px,3.2vw,30px);font-weight:700;line-height:1.32;margin:0 0 16px;letter-spacing:-.4px}
 .lead{color:#c9d4ea;font-size:clamp(15px,1.6vw,17px);margin:0 0 5px;max-width:33em;text-wrap:pretty}
 .lead:last-of-type{margin-bottom:26px}
+.lead-open{margin:0 0 20px;color:#fff;font-weight:700;font-size:clamp(17px,2.1vw,21px);
+  line-height:1.45;letter-spacing:-.3px;max-width:28em;text-wrap:pretty}
 .lead-quote{margin:0 0 14px;padding:0 0 0 clamp(14px,2vw,18px);border-left:3px solid var(--gold);max-width:30em;
   font-size:clamp(16px,1.9vw,19px);font-weight:700;line-height:1.5;letter-spacing:-.3px;color:#fff}
 .lead-quote p{margin:0}
@@ -156,6 +158,8 @@ h2.sec{font-size:clamp(25px,3.6vw,38px);letter-spacing:-.6px}
 .feat.violet .ic{background:#f2edff;color:#6b46d6}
 .feat h3{font-size:19px;margin:0 0 8px;letter-spacing:-.3px}
 .feat p{margin:0 0 12px;color:var(--sub);font-size:15px}
+.feat .tag{display:inline-block;margin:0 0 9px;padding:3px 10px;border-radius:999px;
+  background:#fff2d0;border:1px solid #f2d68a;color:#8a5a00;font-size:11.5px;font-weight:800;letter-spacing:-.2px}
 .feat ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:14.5px;color:#3f4a5e}
 .feat ul li{position:relative;padding-left:16px}
 .feat ul li::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:#c9d2e6}
@@ -268,10 +272,11 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
         <li>서버 저장 없음</li>
       </ul>
       <h1 class="app display">dW_Calendar<b>+</b></h1>
-      <p class="tagline">일정은 끌어다 옮기고,<br>달력은 꽉 차게.</p>
+      <p class="tagline">일정은 끌어다 놓고,<br>달력은 꽉 채웠습니다.</p>
+      <p class="lead lead-open">좋은 달력 어플 찾다 지치셨나요?<br>네, 제가 바로 지쳤습니다. 그래서 직접 만들었습니다.</p>
       <blockquote class="lead-quote"><p>“일정 좀 한눈에 보이고,<br>끌어다 놓으면 끝나는 달력 없나?”</p></blockquote>
-      <p class="lead">그 한마디 때문에 밤새우다 본업보다 달력에 진심이 된 도희아빠입니다.</p>
-      <p class="lead">제가 쓰려고 만든 만큼, 군더더기 없이 딱 필요한 것만 담았습니다.</p>
+      <p class="lead">일정 하나 옮기려고 열고, 날짜 고르고, 저장 누르는 네 번이 지겨워서 달력 위에서 끌어다 놓게 했습니다. 일정이 ‘+2’ 뒤로 숨는 달력도 못 참아서 그 주 칸을 늘려 버렸고요.</p>
+      <p class="lead">메모와 할 일은 구글과 그대로 주고받고, 매일 보는 배경이 질려 움직이는 테마까지. 덕분에 본업보다 달력에 진심이 된 도희아빠입니다.</p>
 
       <div class="cta">
         <button class="play" type="button" data-play>
@@ -302,8 +307,8 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Features</p>
-      <h2 class="sec">달력에 필요한 것만, 제대로</h2>
-      <p class="sub">일정을 옮기는 일, 한 달을 훑어보는 일, 메모와 할 일을 정리하는 일. 매일 쓰는 동작부터 손에 익게 만들었습니다.</p>
+      <h2 class="sec">답답했던 것만 골라 고쳤습니다</h2>
+      <p class="sub">끌어다 놓는 일정 이동, +2 없이 꽉 차는 달력, 메모·구글 할 일 연동, 움직이는 테마, 음력·날씨·위젯·백업. 이 다섯 가지를 제대로 하려고 나머지는 과감히 덜어냈습니다. 그리고 일정은 서버로 보내지 않는다는 약속까지.</p>
     </div>
 
     <div class="grid">
@@ -312,8 +317,9 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
         <div class="ic" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.5v11"/><path d="m5.5 12 3.5 3.5L12.5 12"/><path d="M14 5.5h5.5v13H14"/></svg>
         </div>
-        <h3>끌어다 놓으면 그날로</h3>
-        <p>일정을 꾹 누른 채 다른 날짜 칸으로 끌어다 놓으면 그 날짜로 바로 옮겨집니다.</p>
+        <span class="tag">가장 큰 강점</span>
+        <h3>꾹 눌러 끌면, 그날로</h3>
+        <p>일정 열고, 날짜 고르고, 저장 누르던 네 번짜리 과정을 없애려고 만들었습니다. 꾹 누른 채 다른 날짜 칸으로 끌어다 놓으면 그날로 옮겨집니다.</p>
         <ul>
           <li>일정을 열어 날짜를 고치고 저장하는 과정이 없습니다</li>
           <li>반복 일정은 옮길 범위를 골라 한 번에 정리합니다</li>
@@ -325,8 +331,8 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
         <div class="ic" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 3v3M16 3v3"/><path d="M6.5 13h3M6.5 16.5h3M13.5 13h4"/></svg>
         </div>
-        <h3>줄임표 없이 꽉 차는 달력</h3>
-        <p>일정이 많아도 ‘+2’처럼 접히지 않습니다. 그 주의 일정이 전부 보입니다.</p>
+        <h3>+2로 숨지 않는 달력</h3>
+        <p>일정이 많다고 뒤에 숫자로 접히면, 그 숫자 뒤가 늘 궁금했습니다. 주마다 칸 높이를 늘려 그 주 일정을 전부 펼쳐 보여 줍니다.</p>
         <ul>
           <li>제목이 잘리지 않아 글자만 봐도 무슨 일인지 알 수 있습니다</li>
           <li>일·주·월 보기를 오가며 씁니다</li>
@@ -338,8 +344,8 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
         <div class="ic" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5h9"/><circle cx="16.5" cy="6.5" r="2.2"/><path d="M19 12.5H10"/><circle cx="7.5" cy="12.5" r="2.2"/><path d="M4 18h9"/><circle cx="16.5" cy="18" r="2.2"/></svg>
         </div>
-        <h3>메모도 할 일도 한 화면에</h3>
-        <p>메모와 할 일을 카드로 모아 보고, 꾹 눌러 끌어 순서를 바꿉니다.</p>
+        <h3>메모도 할 일도 옆자리에</h3>
+        <p>일정만 예쁘면 반쪽이라, 메모와 할 일을 카드로 나란히 붙여 두었습니다. 꾹 눌러 끌어 순서도 바꿉니다.</p>
         <ul>
           <li>구글 할 일(Tasks)과 양방향으로 이어져 폰에서 고친 내용이 그대로 저장됩니다</li>
           <li>끝낸 일은 체크 한 번으로 정리하고, 필요하면 숨겨서 봅니다</li>
@@ -351,8 +357,8 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
         <div class="ic" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.4 0 2-.9 2-1.9 0-1.5-1.3-1.9-1.3-3.3 0-1 .8-1.8 1.9-1.8h1.6A4.8 4.8 0 0 0 21 8.7C21 5.7 17.1 3.5 12 3.5Z"/><circle cx="8" cy="9" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="7.2" r="1.1" fill="currentColor" stroke="none"/><circle cx="16" cy="9.4" r="1.1" fill="currentColor" stroke="none"/></svg>
         </div>
-        <h3>매일 보고 싶은 달력</h3>
-        <p>움직이는 테마와 내 사진 배경, 한글 글씨체까지 골라 씁니다.</p>
+        <h3>매일 봐도 안 질리는 달력</h3>
+        <p>같은 배경을 한 달 보면 질리더군요. 계절 테마에 눈과 꽃잎이 실제로 움직이는 테마, 내 사진 배경, 한글 글씨체까지 넣었습니다.</p>
         <ul>
           <li>밤 벚꽃, 눈 날리는 겨울밤, 미드나잇 오로라, 은하수 별밤, 푸른 바다, 맑은 하늘, 싱그러운 초록 들판, 파스텔 버블, 할로윈, 크리스마스</li>
           <li>리얼 블랙(AMOLED), 따뜻한 한지, 따뜻한 꽃 종이, 깔끔 화이트</li>
@@ -364,8 +370,8 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
         <div class="ic" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 15a4 4 0 0 1 .4-8 5.2 5.2 0 0 1 9.9 1.4A3.6 3.6 0 0 1 17 15H7Z"/><path d="M9 18.5l-.6 1.8M13 18.5l-.6 1.8M17 18.5l-.6 1.8"/></svg>
         </div>
-        <h3>음력·날씨·위젯·백업</h3>
-        <p>생활에 필요한 건 달력 하나에 담았습니다.</p>
+        <h3>음력·공휴일·날씨·위젯·백업</h3>
+        <p>달력 켤 때마다 음력과 오늘 날씨까지 보이면 좋겠다는 욕심으로 담았습니다. 홈 화면 위젯과 백업은 덤입니다.</p>
         <ul>
           <li>음력과 한국·일본 공휴일을 날짜와 함께 표시</li>
           <li>오늘과 앞으로의 날씨(최고·최저 기온, 비·눈)를 달력 위에</li>
@@ -378,8 +384,8 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
         <div class="ic" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2 4.5 6v5.4c0 4.4 3.1 8 7.5 9.4 4.4-1.4 7.5-5 7.5-9.4V6L12 3.2Z"/><path d="m8.8 12.2 2.2 2.2 4.2-4.4"/></svg>
         </div>
-        <h3>서버에 저장하지 않습니다</h3>
-        <p>일정과 메모는 기기와 내 구글 계정에만 있고, 개발자 서버에는 저장하지 않습니다.</p>
+        <h3>일정은 서버로 가지 않습니다</h3>
+        <p>달력 앱에서 제일 무서운 건 내 일정이 어디로 가는지 모르는 일이죠. 일정과 메모는 기기와 내 구글 계정에만 두고, 개발자 서버에는 저장하지 않습니다.</p>
         <ul>
           <li>일정·메모를 개발자 서버로 보내지 않습니다</li>
           <li>구글 로그인은 사용자가 허용한 범위만 사용합니다</li>
@@ -395,7 +401,7 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
   <div class="wrap">
     <div class="sec-head">
       <p class="eyebrow">Screens</p>
-      <h2 class="sec">화면으로 먼저 보기</h2>
+      <h2 class="sec">말보다 화면이 빠르니까</h2>
       <p class="sub">앱 안 화면을 그대로 담았습니다. 일정 제목은 예시입니다.</p>
     </div>
     <div class="gallery">
@@ -424,7 +430,7 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
     <div>
       <p class="eyebrow" style="color:#f5b428">Google Calendar · Tasks</p>
       <h2>쓰던 구글 캘린더, 그대로 이어집니다</h2>
-      <p>새로 일정을 옮겨 적을 필요 없습니다. 폰에서 고친 내용이 구글 캘린더와 구글 할 일에 그대로 저장됩니다.</p>
+      <p>달력을 바꿨다고 일정을 다시 적을 필요는 없습니다. 폰에서 고친 내용이 구글 캘린더와 구글 할 일에 그대로 저장되고, 다른 기기에서 열어도 그대로 이어집니다.</p>
     </div>
     <ul>
       <li><span class="chk">✓</span><div><b>여러 캘린더를 골라 보기</b><em>색으로 구분하고, 필요한 캘린더만 켜서 봅니다</em></div></li>
@@ -440,7 +446,7 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
     <div>
       <p class="eyebrow" style="color:#a06a00">Privacy</p>
       <h2>일정은 기기와 내 구글 계정에만</h2>
-      <p>dW_Calendar+는 일정과 메모를 개발자 서버에 저장하지 않습니다. 구글에서 받은 일정·할 일은 사용자의 기기 안에서 처리되고, 개발자나 제3자에게 보내지 않습니다.</p>
+      <p>달력에서 제일 중요한 건 내 일정이 어디로 가는지 아는 일이라고 생각합니다. dW_Calendar+는 일정과 메모를 개발자 서버에 저장하지 않고, 구글에서 받은 일정·할 일은 사용자의 기기 안에서만 처리합니다.</p>
     </div>
     <div class="points">
       <div><b>일정을 광고에 쓰지 않음</b><span>일정과 메모 내용을 광고·분석 목적으로 쓰지 않습니다.</span></div>
@@ -459,7 +465,7 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
     <div class="faq-grid">
       <div class="faq-col">
         <details open>
-          <summary>무료인가요?</summary>
+          <summary>진짜 공짜인가요?</summary>
           <p class="a">네. 기본 기능은 무료로 쓸 수 있습니다. 앞으로 더해지는 기능 가운데 일부는 유료로 제공될 수 있습니다.</p>
         </details>
         <details>
@@ -467,7 +473,7 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
           <p class="a">네. 기기 캘린더와 앱 안 메모만으로도 모든 화면을 쓸 수 있습니다. 로그인하면 구글 캘린더·구글 할 일 연동과 드라이브 백업이 켜집니다.</p>
         </details>
         <details>
-          <summary>제 일정이 개발자에게 보이나요?</summary>
+          <summary>제 일정, 혹시 누가 보나요?</summary>
           <p class="a">아니요. 일정과 메모는 개발자 서버에 저장하지 않고, 기기와 본인 구글 계정에만 저장됩니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 적어 두었습니다.</p>
         </details>
       </div>
@@ -494,7 +500,7 @@ footer.site .fin{margin-top:22px;font-size:12.5px;color:#7d8cae}
     <div>
       <p class="eyebrow">Maker</p>
       <h2>만든 사람</h2>
-      <p><b>도희아빠</b> — 매일 쓰는 작은 도구를 직접 만들어 씁니다. dW_Calendar+도 “일정 옮기기가 너무 번거롭다”는 데서 시작했습니다.</p>
+      <p><b>도희아빠</b> — 낮에는 회사 일, 밤에는 프로그램 만드는 평범한 직장인입니다. 남의 앱이 답답하면 결국 직접 만들게 되더군요. dW_Calendar+도 “일정 옮기기가 너무 번거롭다”는 잔소리에서 시작했습니다.</p>
       <p class="note">이 페이지는 dW_Calendar+의 공식 안내 페이지입니다.</p>
     </div>
     <div>
