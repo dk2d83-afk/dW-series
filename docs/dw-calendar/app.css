@@ -194,7 +194,7 @@ main{flex:1;min-height:0;padding:0 12px 4px;display:flex;flex-direction:column}
 .spacer{flex:1}
 .tasks{
   flex:1;min-height:0;overflow-y:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:10px;align-content:start;padding-bottom:12px;
+  gap:10px;align-content:start;align-items:start;padding-bottom:12px;
 }
 .task{
   background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:11px 12px;

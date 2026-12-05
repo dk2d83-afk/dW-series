@@ -9,9 +9,17 @@ let taskListId = '@default';
 async function loadTasks() {
   if (!S.token) { renderTasks(); return; }
   try {
-    const q = new URLSearchParams({ showCompleted: 'true', showHidden: 'true', maxResults: '200' });
-    const j = await api(`${TASKS_URL}?${q}`);
-    S.tasks = (j.items || []).map((t) => ({
+    const items = [];
+    let pageToken = '';
+    for (let page = 0; page < 5; page++) {
+      const q = new URLSearchParams({ showCompleted: 'true', showHidden: 'true', maxResults: '100' });
+      if (pageToken) q.set('pageToken', pageToken);
+      const j = await api(`${TASKS_URL}?${q}`);
+      items.push(...(j.items || []));
+      pageToken = j.nextPageToken || '';
+      if (!pageToken) break;
+    }
+    S.tasks = items.map((t) => ({
       id: t.id,
       title: t.title || '(제목 없음)',
       notes: t.notes || '',
