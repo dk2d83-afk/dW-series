@@ -96,6 +96,10 @@ footer a{color:#c9d2e6}
 .folderline{margin:22px 0 0;text-align:center;font-size:14px;color:var(--sub)}
 .folderline a{color:light-dark(#2f6bff,#8ab4ff)}
 @media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px}.card .act{grid-column:1/-1}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
+.i{width:18px;height:18px;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.i.lg{width:26px;height:26px}
+.sg-head span,.kicker,.jump,.seriesbar a{display:inline-flex;align-items:center;gap:8px}
+.kicker{display:flex}
 @media(prefers-reduced-motion:reduce){.shelf img{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -110,11 +114,11 @@ footer a{color:#c9d2e6}
     </div>
     <div class="shelfbox">
       <div>
-        <div class="sg-head"><span>💻 PC용 시리즈 (Windows)</span><a href="#pc">전체 보기</a></div>
+        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 (Windows)</span><a href="#pc">전체 보기</a></div>
         <nav class="shelf" id="shelfPc" aria-label="PC 프로그램 바로가기"></nav>
       </div>
       <div>
-        <div class="sg-head"><span>📱 안드로이드 시리즈 (Android)</span><a href="#android">전체 보기</a></div>
+        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 (Android)</span><a href="#android">전체 보기</a></div>
         <nav class="shelf" id="shelfAndroid" aria-label="안드로이드 앱 바로가기"></nav>
       </div>
     </div>
@@ -123,8 +127,8 @@ footer a{color:#c9d2e6}
 
 <nav class="seriesbar" aria-label="시리즈 바로가기">
   <div class="wrap">
-    <a href="#pc" id="navPc">💻 PC용 시리즈 <span>Windows · 6개</span></a>
-    <a href="#android" id="navAndroid">📱 안드로이드 시리즈 <span>Android · 4개</span></a>
+    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 시리즈</b> <span>Windows · 6개</span></a>
+    <a href="#android" id="navAndroid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><b>안드로이드 시리즈</b> <span>Android · 4개</span></a>
   </div>
 </nav>
 
@@ -141,11 +145,11 @@ footer a{color:#c9d2e6}
   <section class="band sec" id="pc"><div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker">💻 PC용 시리즈 · WINDOWS</span>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 · WINDOWS</span>
         <h2>윈도우 프로그램 <span class="count">6</span></h2>
         <p class="sec-sub">설치판 또는 zip 으로 바로 실행 · 광고 없음 · 윈도우 10/11</p>
       </div>
-      <a class="jump" href="#android">📱 안드로이드 앱 보기 →</a>
+      <a class="jump" href="#android"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 보기 →</a>
     </div>
     <div class="list" id="listPc"></div>
   </div></section>
@@ -153,11 +157,11 @@ footer a{color:#c9d2e6}
   <section class="band sec android" id="android"><div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker">📱 안드로이드 시리즈 · ANDROID</span>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 · ANDROID</span>
         <h2>안드로이드 앱 <span class="count">4</span></h2>
         <p class="sec-sub">APK 파일로 받아 설치 · 광고 없음 · 새 버전은 앱에서 자동 확인</p>
       </div>
-      <a class="jump" href="#pc">💻 PC 프로그램 보기 →</a>
+      <a class="jump" href="#pc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC 프로그램 보기 →</a>
     </div>
     <div class="list" id="listAndroid"></div>
     <p class="folderline">APK 와 소스는 <a href="https://drive.google.com/drive/folders/1-DR-5wwemiMFRmv9PBPU3pZe1jOrq25l" target="_blank" rel="noopener">구글 드라이브 › 임시 › #개발 › 안드</a> 폴더에도 있습니다.</p>
@@ -176,7 +180,7 @@ footer a{color:#c9d2e6}
   <section class="band sec android" id="android-howto" style="border-bottom:0"><div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker">📱 안드로이드 시리즈 · ANDROID</span>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 · ANDROID</span>
         <h2>안드로이드 앱 설치 방법</h2>
         <p class="sec-sub">스토어를 거치지 않는 APK 파일이라, 처음 한 번만 '출처 허용'을 해 주면 됩니다.</p>
       </div>
