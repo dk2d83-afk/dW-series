@@ -320,7 +320,6 @@ footer a{color:#c9d2e6}
           ${a.upd ? `<p class="updnote">${esc(a.upd)}</p>` : ''}
           <p>${esc(a.desc)}</p>
           <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
-          ${a.hist && a.hist.length ? `<details class="hist"><summary>업데이트 내역 전체 보기 (${a.hist.length}건)</summary><ol>${a.hist.map(h => { const i = h.indexOf('\\n'); return `<li><b>${esc(i < 0 ? h : h.slice(0, i))}</b><pre>${esc(i < 0 ? '' : h.slice(i + 1))}</pre></li>`; }).join('')}</ol></details>` : ''}
         </div>
         <div class="act">
           <a class="dl setup" href="${DRIVE(a.drive.setup)}">설치판 받기</a>
@@ -332,12 +331,6 @@ footer a{color:#c9d2e6}
 
   document.getElementById('shelfPc').innerHTML = pcShelf();
   renderPc();
-
-  fetch('hist.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(d => {
-    if (!d) return;
-    pcApps.forEach(a => { if (d[a.id]) a.hist = d[a.id]; });
-    renderPc();
-  }).catch(() => {});
 
   // 시리즈 전환 바: 지금 보고 있는 섹션 표시
   const navPc = document.getElementById('navPc');
