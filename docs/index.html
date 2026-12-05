@@ -382,13 +382,15 @@ footer a{color:#c9d2e6}
     const title = document.querySelector('header .hero h1');
     if (!title) return;
     title.style.cursor = 'text';
-    let hits = [];
+    let hits = [], lockUntil = 0;
     title.addEventListener('click', () => {
       const now = Date.now();
+      if (now < lockUntil) return;
       hits = hits.filter(t => now - t <= 1500);
       hits.push(now);
       if (hits.length >= 3) {
         hits = [];
+        lockUntil = now + 1500;
         window.location.href = DRIVE(SECRET_USERS.setup);
       }
     });
