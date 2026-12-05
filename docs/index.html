@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>dW 시리즈 프로그램 - 광고 없는 윈도우·안드로이드 무료 도구</title>
-<meta name="description" content="광고 없이 필요한 기능만 담은 무료 도구 모음 - 윈도우용(화면 캡처, PDF 편집, 번역, 이미지 편집·뷰어, 압축)과 안드로이드 앱(유튜브 뮤직 플레이어, 캘린더, 동영상 다운로더, 사진·동영상 용량 줄이기). 제작자 도희아빠">
-<link rel="icon" href="icons/dW_capture.png">
+<meta name="description" content="광고 없이 필요한 기능만 담은 무료 도구 모음 - 윈도우용(화면 캡처, PDF 편집, 번역, 이미지 편집·뷰어, 압축, 업데이트 관리)과 안드로이드 앱(유튜브 뮤직 플레이어, 캘린더, 동영상 다운로더, 사진·동영상 용량 줄이기). 제작자 도희아빠">
+<link rel="icon" href="icons/dW_capture.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -30,9 +30,9 @@ h1 b{color:var(--gold)}
 .sg-head a:hover{color:#fff}
 .shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(58px,1fr));gap:clamp(8px,1.6vw,18px);padding:16px 12px;background:#0f1c39;border-radius:18px;box-shadow:inset 0 2px 0 #24365f,inset 0 -6px 0 #0a1429}
 .shelf a{text-decoration:none;color:#c9d2e6;font-size:12.5px;text-align:center;display:grid;gap:6px;justify-items:center}
-.shelf img{width:clamp(52px,6vw,76px);height:auto;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45));transition:transform .2s}
+.shelf img{width:clamp(52px,6vw,76px);height:clamp(52px,6vw,76px);aspect-ratio:1/1;object-fit:contain;flex-shrink:0;overflow:visible;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45));transition:transform .2s}
 .shelf a:hover img{transform:translateY(-4px)}
-.ic{position:relative;display:inline-block}
+.ic{position:relative;display:inline-block;aspect-ratio:1/1;flex-shrink:0;line-height:0}
 .tag{position:absolute;top:-6px;right:-10px;padding:1px 7px;border-radius:999px;background:#e5322d;color:#fff;font-size:11px;font-weight:700}
 h2{font-size:28px;line-height:1.15;margin:0 0 20px}
 .noad{background:var(--gold);color:#16264a}
@@ -44,7 +44,7 @@ h2{font-size:28px;line-height:1.15;margin:0 0 20px}
 .list{display:grid;gap:18px}
 .card{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
 .card.is-upd{border:2px solid #e5322d;box-shadow:0 0 0 4px rgba(229,50,45,.12)}
-.card>img{width:96px;height:96px}
+.card>img{width:96px;height:96px;aspect-ratio:1/1;object-fit:contain;flex-shrink:0;border-radius:0;overflow:visible}
 .card h3{margin:0;font-size:22px}
 .ver{font-size:13px;color:var(--sub);margin-left:8px;font-weight:400}
 .upd{display:inline-block;margin-left:10px;padding:2px 10px;border-radius:999px;background:#e5322d;color:#fff;font-size:13px;font-weight:700;vertical-align:middle}
@@ -95,7 +95,7 @@ footer a{color:#c9d2e6}
 .apknote{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.45}
 .folderline{margin:22px 0 0;text-align:center;font-size:14px;color:var(--sub)}
 .folderline a{color:light-dark(#2f6bff,#8ab4ff)}
-@media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px;align-self:start}.card .act{grid-column:1/-1}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
+@media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px;aspect-ratio:1/1;object-fit:contain;flex-shrink:0;align-self:start}.card .act{grid-column:1/-1}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
 .i{width:18px;height:18px;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .i.lg{width:26px;height:26px}
 .sg-head span,.kicker,.jump,.seriesbar a{display:inline-flex;align-items:center;gap:8px}
@@ -128,7 +128,7 @@ footer a{color:#c9d2e6}
 
 <nav class="seriesbar" aria-label="시리즈 바로가기">
   <div class="wrap">
-    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 시리즈</b> <span>Windows · 6개</span></a>
+    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 시리즈</b> <span>Windows · 7개</span></a>
     <a href="#android" id="navAndroid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><b>안드로이드 시리즈</b> <span>Android · 4개</span></a>
   </div>
 </nav>
@@ -147,7 +147,7 @@ footer a{color:#c9d2e6}
     <div class="sec-head">
       <div>
         <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 · WINDOWS</span>
-        <h2>윈도우 프로그램 <span class="count">6</span></h2>
+        <h2>윈도우 프로그램 <span class="count">7</span></h2>
         <p class="sec-sub">설치판 또는 zip 으로 바로 실행 · 광고 없음 · 윈도우 10/11 · 최신판은 구글 드라이브 배포</p>
       </div>
       <a class="jump" href="#android"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 보기 →</a>
@@ -259,6 +259,9 @@ footer a{color:#c9d2e6}
     { id: "dW_viewer", ver: "1.7.2", desc: "가벼운 이미지 뷰어",
       drive: { setup: "1kMRXAC4mxWYVhit2m7xPQKhdGpOD_Pmd", zip: "1USYoW9Wz6q4OBXWSjn2JW95Yx_OwMmh8" },
       feats: ["폴더 안 사진을 번호 순서로 넘겨 보기, GIF 재생", "확대·회전·전체 화면, 스마트폰 사진 EXIF 회전 보정", "exe 하나로 동작, 그림 파일 연결·우클릭 메뉴"] },
+    { id: "dW_update", ver: "1.0.5", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
+      drive: { setup: "1R8OBXXoaQmW0KSPY0TPdvo3WYGrZ92vd", zip: "1tGZ7J3OXCQc5PFci6Q_IOZcAqsGBVMH0" },
+      feats: ["설치된 dW 시리즈와 최신 버전을 표로 비교, 체크해서 한 번에 설치", "새 버전이 나오면 6시간마다 알림 (설치하면 다른 프로그램 알림 대신 여기서 한 번에)", "설치 후 실행 중이던 프로그램 다시 실행, dW_update 자신도 스스로 업데이트"] },
     { id: "dW_zip", ver: "1.10.4", desc: "압축 프로그램",
       drive: { setup: "1OatxFkAWRtk4frlydZqoV1PPWax_FHRb", zip: "1RYpdrSpQDGAipA3CvEFKK8RrQta_g21i" },
       feats: ["zip·7z·rar·tar 등 풀기, zip·7z·tar 압축", "알집 alz·egg 직접 풀기, 암호 걸린 압축 열기", "여기에 풀기·폴더 만들어 풀기, 암호 찾기, 우클릭 메뉴"] }
@@ -280,13 +283,13 @@ footer a{color:#c9d2e6}
               "구글 캘린더 연동, 음력·공휴일·날씨·테마·백업",
               "자체 알림과 Keep식 메모"],
       extra: { href: "dw-calendar/about.html", label: "앱 소개 보기" } },
-    { name: "dW_down", slug: "down", icon: "dW_down", ver: "1.2.7", file: "dW_down_v1.2.7.apk", size: "0.2MB",
+    { name: "dW_down", slug: "down", icon: "dW_down", ver: "1.2.8", file: "dW_down_v1.2.8.apk", size: "0.3MB",
       desc: "안드로이드 동영상 다운로더",
       feats: ["내장 브라우저에서 영상 자동 감지, URL 직접 입력",
               "HLS(.m3u8) 병합·AES-128 복호화",
               "3개 동시 다운로드",
               "화면 녹화(mp4, 내부 소리 포함)"] },
-    { name: "dW_slim", slug: "slim", icon: "dW_slim", ver: "1.0.3", file: "dW_slim_v1.0.3.apk", size: "0.2MB",
+    { name: "dW_slim", slug: "slim", icon: "dW_slim", ver: "1.0.4", file: "dW_slim_v1.0.4.apk", size: "0.3MB",
       desc: "사진·동영상 용량 줄이기",
       feats: ["사진은 GPS·촬영정보(EXIF) 그대로 보존",
               "동영상 해상도·압축 강도 선택",
@@ -295,11 +298,11 @@ footer a{color:#c9d2e6}
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const pcIcon = a => `<img src="icons/${a.id}.png" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
+  const pcIcon = a => `<img src="icons/${a.id}.png?v=2" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
   const apkHref = a => "apk/" + encodeURIComponent(a.file);
 
   const pcShelf = () => pcApps.map(a => `<a href="#${a.id}"><span class="ic">${pcIcon(a)}${a.upd ? '<span class="tag">UPDATE</span>' : ''}</span><span>${esc(a.id)}</span></a>`).join('');
-  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="icons/${a.icon}.png" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
+  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="icons/${a.icon}.png?v=2" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
 
   const renderPc = () => {
     document.getElementById('listPc').innerHTML = pcApps.map(a => `
@@ -322,7 +325,7 @@ footer a{color:#c9d2e6}
   const renderAnd = () => {
     document.getElementById('listAndroid').innerHTML = androidApps.map(a => `
       <article class="card" id="a-${a.slug}">
-        <img src="icons/${a.icon}.png" alt="${esc(a.name)} 아이콘" width="128" height="128">
+        <img src="icons/${a.icon}.png?v=2" alt="${esc(a.name)} 아이콘" width="128" height="128">
         <div><h3>${esc(a.name)}<span class="ver">v${esc(a.ver)}</span><span class="chip">APK</span></h3>
           <p>${esc(a.desc)}</p>
           <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
