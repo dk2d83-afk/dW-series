@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dW_Calendar · dW_Calendar+ — 앱 소개</title>
+<meta name="description" content="dW_Calendar / dW_Calendar+ — 구글 캘린더·할 일 양방향 연동, 음력, 날씨, 백업. 제작자 신동우(도희아빠)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{
+  --navy:#16264a; --navy2:#0e1a30; --gold:#f5b428; --ink:#16202f; --sub:#5a6375;
+  --line:#e2e6ee; --bg:#f6f7fa; --card:#fff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.65 "Pretendard",system-ui,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  -webkit-text-size-adjust:100%}
+a{color:#2f6bff}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+header{background:var(--navy);color:#fff;padding:44px 0 38px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}
+.mark{width:44px;height:44px;border-radius:12px;background:var(--navy2);border:1px solid #2c4170;
+  display:grid;place-items:center;font-weight:900;color:#fff;font-size:19px}
+.mark b{color:var(--gold)}
+h1{font-size:clamp(26px,4vw,38px);margin:18px 0 8px;line-height:1.2}
+.lead{color:#c9d2e6;margin:0 0 18px;max-width:36em}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.badges li{background:#0f1c39;border:1px solid #2c4170;border-radius:999px;padding:6px 14px;font-size:14px;color:#dbe4f5}
+.badges li.main{background:var(--gold);color:#16264a;border-color:var(--gold);font-weight:700}
+main{padding:34px 0 10px}
+h2{font-size:20px;margin:34px 0 12px}
+h3{font-size:15px;margin:20px 0 6px}
+p,li{color:var(--ink)}
+.sub{color:var(--sub);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:16px}
+.card p{margin:0;color:var(--sub);font-size:14px}
+.note{background:#fffaf0;border:1px solid #f3e2b8;border-radius:14px;padding:16px 18px;margin-top:16px;font-size:14px}
+.note strong{color:#8a5a00}
+.btn{display:inline-block;background:#2f6bff;color:#fff;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 40px;color:var(--sub);font-size:13px}
+footer a{color:var(--sub)}
+dl{margin:0}
+dt{font-weight:700;margin-top:12px}
+dd{margin:2px 0 0;color:var(--sub)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><span class="mark">d<b>W</b></span> dW_Calendar</div>
+    <h1>구글 캘린더와 할 일을, 한 화면에서</h1>
+    <p class="lead">dW_Calendar는 구글 캘린더·구글 할 일을 양방향으로 연결해 쓰는 개인용 달력입니다. 웹(브라우저)과 안드로이드 앱에서 같은 일정과 메모를 봅니다. 광고도, 추적도 없습니다.</p>
+    <ul class="badges">
+      <li class="main">웹 버전 v1.0.0</li>
+      <li>안드로이드 dW_Calendar / dW_Calendar+</li>
+      <li>구글 로그인 연동</li>
+      <li>광고 없음</li>
+    </ul>
+    <div class="row">
+      <a class="btn" href="./">웹 버전 열기</a>
+      <a class="btn ghost" href="privacy.html">개인정보처리방침</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2>주요 기능</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>구글 캘린더 양방향 연동</h3>
+      <p>구글 캘린더의 일정을 그대로 읽고, 앱에서 추가·수정·삭제한 내용이 구글 캘린더에 바로 반영됩니다. 여러 캘린더를 골라 보기, 완료 표시, 반복 일정 지원.</p>
+    </div>
+    <div class="card">
+      <h3>구글 할 일(To-do) 양방향 연동</h3>
+      <p>구글 할 일 목록을 카드 형태로 보고, 추가·수정·완료·순서 변경을 그대로 구글에 저장합니다.</p>
+    </div>
+    <div class="card">
+      <h3>음력 · 공휴일</h3>
+      <p>한국천문연구원 음양력 표(1900~2050)로 음력을 계산해 날짜 아래에 표시하고, 한국·일본 공휴일을 함께 보여 줍니다.</p>
+    </div>
+    <div class="card">
+      <h3>날씨</h3>
+      <p>Open-Meteo 예보를 이용해 지역(기본 서울)의 최고·최저 기온과 비·눈을 달력에 표시합니다.</p>
+    </div>
+    <div class="card">
+      <h3>테마와 글씨체</h3>
+      <p>라이트·다크·리얼블랙에 계절 테마(벚꽃·파도·단풍·눈·크리스마스·할로윈·오로라·은하수), 한글 글씨체 여러 가지.</p>
+    </div>
+    <div class="card">
+      <h3>백업 (dW_Calendar+)</h3>
+      <p>안드로이드 앱에서는 내보내기·가져오기로 일정과 메모를 백업합니다. 백업 파일은 앱이 직접 만든 파일에만 접근하는 <code>drive.file</code> 권한으로 본인 구글 드라이브에 저장할 수 있습니다.</p>
+    </div>
+  </div>
+
+  <h2>구글 사용자 데이터 정책 준수</h2>
+  <p>dW_Calendar는 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>를 준수하며, 그중 <strong>Limited Use(제한적 사용)</strong> 요구 사항을 지킵니다.</p>
+  <ul>
+    <li>구글 API로 받은 데이터는 앱의 기능(일정·할 일 보기와 편집)을 제공하는 목적으로만 사용합니다.</li>
+    <li>광고 목적으로 사용하지 않고, 데이터 브로커를 포함한 제3자에게 판매·전송하지 않습니다.</li>
+    <li>사람이 읽는 것을 허용하지 않습니다. 모든 처리는 사용자의 기기(브라우저·휴대폰) 안에서 이뤄지고, 개발자 서버로 보내지 않습니다.</li>
+    <li>사용자가 앱의 기능을 제공하기 위해 명시적으로 동의한 경우 외에는 다른 목적으로 쓰지 않습니다.</li>
+  </ul>
+  <div class="note">
+    <strong>서버가 없습니다.</strong> dW_Calendar에는 개발자 서버도, 데이터베이스도 없습니다. 웹 버전은 정적 파일(GitHub Pages)로만 배포되며, 로그인 토큰과 설정은 브라우저에만 남습니다.
+  </div>
+
+  <h2>사용하는 구글 권한</h2>
+  <dl>
+    <dt>https://www.googleapis.com/auth/calendar</dt>
+    <dd>일정을 읽고 추가·수정·삭제하기 위해 사용합니다.</dd>
+    <dt>https://www.googleapis.com/auth/tasks</dt>
+    <dd>구글 할 일 목록을 읽고 추가·수정·완료 처리하기 위해 사용합니다.</dd>
+    <dt>https://www.googleapis.com/auth/drive.file</dt>
+    <dd>dW_Calendar+의 백업 파일을 본인 구글 드라이브에 저장·불러오기 위해 사용합니다. 앱이 직접 만든 파일에만 접근합니다.</dd>
+  </dl>
+
+  <h2>만든 사람</h2>
+  <p><strong>신동우(도희아빠)</strong> · 문의 <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a></p>
+  <p class="sub">dW_Calendar는 개인이 직접 만들어 쓰고 지인에게 나눠 주는 프로그램입니다. 앱과 관련한 문의·오류 신고·데이터 삭제 요청은 위 메일로 보내 주세요.</p>
+
+  <div class="row">
+    <a class="btn" href="./">웹 버전 열기</a>
+    <a class="btn ghost" href="privacy.html">개인정보처리방침 보기</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    dW_Calendar / dW_Calendar+ · 제작자 신동우(도희아빠) · <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a><br>
+    Google API Services User Data Policy 준수 · 광고 없음 · 서버 저장 없음 · <a href="privacy.html">개인정보처리방침</a>
+  </div>
+</footer>
+</body>
+</html>
