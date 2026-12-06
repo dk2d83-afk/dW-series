@@ -1,9 +1,9 @@
 {
   "app": "dW_users",
   "platform": "android",
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apk": "https://dk2d83-afk.github.io/dW-series/apk/dW_users_v1.0.1.apk",
-  "notes": "다크모드 숫자 가독성·크기 및 설치수 표시 개선",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apk": "https://dk2d83-afk.github.io/dW-series/apk/dW_users_v1.0.2.apk",
+  "notes": "PC 프로그램 7종 전용으로 화면 정리",
   "updated": "2026-12-06"
 }
