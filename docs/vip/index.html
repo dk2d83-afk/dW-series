@@ -146,7 +146,7 @@ footer a{color:#c9d2e6}
 
 <nav class="seriesbar" aria-label="시리즈 바로가기">
   <div class="wrap">
-    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 시리즈</b> <span>Windows · 7개</span></a>
+    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 시리즈</b> <span>Windows · 8개</span></a>
     <a href="#android" id="navAndroid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><b>안드로이드 시리즈</b> <span>Android · 6개</span></a>
   </div>
 </nav>
@@ -165,7 +165,7 @@ footer a{color:#c9d2e6}
     <div class="sec-head">
       <div>
         <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 · WINDOWS</span>
-        <h2>윈도우 프로그램 <span class="count">7</span></h2>
+        <h2>윈도우 프로그램 <span class="count">8</span></h2>
         <p class="sec-sub">설치판 또는 zip 으로 바로 실행 · 광고 없음 · 윈도우 10/11 · 최신판은 구글 드라이브 배포</p>
       </div>
       <a class="jump" href="#android"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 보기 →</a>
@@ -261,6 +261,8 @@ footer a{color:#c9d2e6}
 {
   // PC 프로그램 파일은 구글 드라이브 '임시 > #개발' 의 최신 배포본 (공개 읽기)
   const DRIVE = id => "https://drive.usercontent.google.com/download?id=" + id + "&export=download&confirm=t";
+  // files 가 있으면 홈페이지 안의 파일을, 없으면 Google 드라이브를 씁니다.
+  const fileHref = (a, which) => (a.files && a.files[which]) ? a.files[which] : DRIVE(a.drive[which]);
   // 버전을 올릴 때는 ver 과 drive 의 파일 ID 만 바꾸면 됨
   const pcApps = [
     { id: "dW_capture", ver: "1.19.2", desc: "화면 캡처 + 간단 페인트 편집",
@@ -288,11 +290,17 @@ footer a{color:#c9d2e6}
       feats: ["폴더 사진 순서대로 넘기기 · GIF 재생",
               "확대·회전·전체 화면 · 폰 사진 자동 보정",
               "exe 하나로 동작 · 우클릭 메뉴"] },
-    { id: "dW_update", ver: "1.0.5", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
-      drive: { setup: "1R8OBXXoaQmW0KSPY0TPdvo3WYGrZ92vd", zip: "1tGZ7J3OXCQc5PFci6Q_IOZcAqsGBVMH0" },
+    { id: "dW_update", ver: "1.0.6", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
+      drive: { setup: "1cK01JEEX4m3JJI0B5weRiSy9dsB780DY", zip: "1ctOkKptpdLMhF7BsuOF5j-WQq_IInP4O" },
       feats: ["설치된 프로그램·최신 버전 한눈에 비교",
               "새 버전 6시간마다 알림",
               "체크해서 한 번에 설치 · 자기 자신도 업데이트"] },
+    { id: "dW_Pickle", ver: "1.0.1", desc: "피클과 채팅하듯 지시를 주고받는 PC 메신저 (내 Gmail)",
+      files: { setup: "../exe/dW_Pickle_setup_v1.0.1.exe", zip: "../exe/dW_Pickle_v1.0.1.exe" },
+      altLabel: "exe(설치 없이)", note: "홈페이지 내려받기 · dW_Pickle_v1.0.1",
+      feats: ["제목 자동 [피클♥] — 채팅처럼 보내면 내 Gmail 로",
+              "피클 답장은 왼쪽 말풍선 · 파일 첨부 · 작업표시줄 알림",
+              "📱 폰 화면 보기(dW_Mirror 내장) · 글자 크기 4단계"] },
     { id: "dW_zip", ver: "1.10.4", desc: "압축 프로그램",
       drive: { setup: "1OatxFkAWRtk4frlydZqoV1PPWax_FHRb", zip: "1RYpdrSpQDGAipA3CvEFKK8RrQta_g21i" },
       feats: ["zip·7z·rar·tar 풀기 · zip·7z·tar 압축",
@@ -356,9 +364,9 @@ footer a{color:#c9d2e6}
           ${a.hist && a.hist.length ? `<details class="hist"><summary>업데이트 내역 전체 보기 (${a.hist.length}건)</summary><ol>${a.hist.map(h => { const i = h.indexOf('\n'); return `<li><b>${esc(i < 0 ? h : h.slice(0, i))}</b><pre>${esc(i < 0 ? '' : h.slice(i + 1))}</pre></li>`; }).join('')}</ol></details>` : ''}
         </div>
         <div class="act">
-          <a class="dl setup" href="${DRIVE(a.drive.setup)}">설치판 받기</a>
-          <a class="dl" href="${DRIVE(a.drive.zip)}">zip(설치 없이)</a>
-          <div class="note">Google 드라이브 · ${esc(a.id)}_v${esc(a.ver)}</div>
+          <a class="dl setup" href="${fileHref(a, 'setup')}">설치판 받기</a>
+          <a class="dl" href="${fileHref(a, 'zip')}">${esc(a.altLabel || 'zip(설치 없이)')}</a>
+          <div class="note">${esc(a.note || ('Google 드라이브 · ' + a.id + '_v' + a.ver))}</div>
         </div>
       </article>`).join('');
   };
