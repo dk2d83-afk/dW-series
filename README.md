@@ -15,7 +15,7 @@
 | dW_zip | 압축 프로그램 (알집 alz·egg 풀기 지원) |
 
 - 윈도우 10/11 (64비트), 설치판은 관리자 권한 없이 설치됩니다.
-- 다운로드는 [Releases](https://github.com/dk2d83-afk/dW-series/releases) 에서 프로그램별로 받을 수 있습니다.
+- 다운로드는 홈페이지에서 프로그램별로 바로 받습니다(설치판·zip). 파일은 [docs/exe](https://github.com/dk2d83-afk/dW-series/tree/main/docs/exe) 에 있습니다.
 - 서명되지 않은 개인 프로그램이라 'Windows의 PC 보호' 창이 뜨면 [추가 정보] → [실행] 을 누르세요.
 
 ## 이용 조건
