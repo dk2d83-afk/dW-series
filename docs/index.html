@@ -56,7 +56,7 @@ h2{font-size:28px;line-height:1.15;margin:0 0 20px}
 .updnote{margin:0 0 8px;font-size:14px;font-weight:600;color:#e5322d}
 .card p{margin:6px 0 10px;color:var(--sub)}
 .feat{margin:0;padding-left:18px;font-size:15px}
-.act{display:grid;gap:6px;justify-items:stretch}
+.act{display:grid;gap:6px;justify-items:stretch;width:205px}
 .dl{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--gold);color:#16264a;font-weight:700;text-decoration:none;white-space:nowrap}
 .dl.setup{background:var(--navy);color:#fff}
 .dl.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
@@ -100,7 +100,7 @@ footer a{color:#c9d2e6}
 .apknote{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.45}
 .folderline{margin:22px 0 0;text-align:center;font-size:14px;color:var(--sub)}
 .folderline a{color:light-dark(#2f6bff,#8ab4ff)}
-@media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px;aspect-ratio:1/1;object-fit:contain;flex-shrink:0;align-self:start}.card .act{grid-column:1/-1}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
+@media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px;aspect-ratio:1/1;object-fit:contain;flex-shrink:0;align-self:start}.card .act{grid-column:1/-1;width:100%}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
 .i{width:18px;height:18px;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .i.lg{width:26px;height:26px}
 .sg-head span,.kicker,.jump,.seriesbar a{display:inline-flex;align-items:center;gap:8px}
@@ -316,8 +316,7 @@ footer a{color:#c9d2e6}
       drive: { setup: "1cK01JEEX4m3JJI0B5weRiSy9dsB780DY", zip: "1ctOkKptpdLMhF7BsuOF5j-WQq_IInP4O" },
       feats: ["설치된 dW 시리즈와 최신 버전을 표로 비교, 체크해서 한 번에 설치", "새 버전이 나오면 주기적으로 알림", "설치 후 실행 중이던 프로그램 다시 실행, dW_update 자신도 스스로 업데이트"] },
     { id: "dW_Pickle", ver: "1.0.1", desc: "피클과 채팅하듯 지시를 주고받는 PC 메신저 (내 Gmail)",
-      files: { setup: "exe/dW_Pickle_setup_v1.0.1.exe", zip: "exe/dW_Pickle_v1.0.1.exe" },
-      altLabel: "exe(설치 없이)", note: "홈페이지 내려받기 · dW_Pickle_v1.0.1",
+      files: { setup: "exe/dW_Pickle_setup_v1.0.1.exe", zip: "exe/dW_Pickle_v1.0.1.zip" },
       feats: ["제목을 쓰지 않아도 [피클♥] 로 자동 발송, 같은 메일 스레드로 이어짐",
               "피클 답장은 왼쪽 말풍선 · 파일 첨부 · 새 답장이면 작업표시줄 아이콘 깜빡임",
               "📱 폰 화면 보기(dW_Mirror 내장) · 글자 크기 4단계 · Windows 배율 대응"] },
