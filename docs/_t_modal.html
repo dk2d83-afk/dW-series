@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>modal preview</title><style>:root{color-scheme:light dark;--bg:light-dark(#f6f7fa,#0c1324);--bg2:light-dark(#eef2f9,#0a1120);--card:light-dark(#fff,#141d33);--ink:light-dark(#141a26,#e9edf5);--sub:light-dark(#5a6375,#9aa5bb);--line:light-dark(#dfe3ea,#26324d);--navy:#16264a;--gold:#f5b428}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 sans-serif;min-height:100vh}
+.sm-back{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:rgba(9,15,30,.62);padding:18px}
+.sm-back[hidden]{display:none}
+.sm-card{position:relative;width:min(440px,100%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:24px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.sm-card h3{margin:0 0 4px;font-size:20px}
+.sm-sub{margin:0 0 16px;color:var(--sub);font-size:14px}
+.sm-btn{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink);margin-bottom:10px}
+.sm-btn:hover,.sm-btn:focus-visible{border-color:var(--gold);outline:none}
+.sm-btn b{display:block;font-size:16px}
+.sm-btn small{color:var(--sub);font-size:13px}
+.sm-btn svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sm-x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:28px;line-height:1;color:var(--sub);cursor:pointer;padding:4px 8px}
+.sm-x:hover{color:var(--ink)}
+.sm-note{margin:4px 0 0;font-size:12.5px;color:var(--sub);line-height:1.55}
+.pad{padding:40px}
+</style></head><body><div class="pad">비밀 창 미리보기 (임시)</div>
+<div class="sm-back"><div class="sm-card" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+            <button class="sm-x" type="button" aria-label="닫기">&times;</button>
+            <h3 id="smTitle">dW_users 받기</h3>
+            <p class="sm-sub">쓰시는 기기를 고르세요. 같은 사용 현황 표를 보여 줍니다.</p>
+            <a class="sm-btn" href="https://drive.usercontent.google.com/download?id=1pA9IUkrvvHlJ0M1ZKH8XYar52SqaVbIz&export=download&confirm=t">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span><b>Windows용</b><small>dW_users v1.4.2 · 설치판(exe)</small></span>
+            </a>
+            <a class="sm-btn" href="apk/dW_users_v1.0.0.apk" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><span><b>Android용</b><small>dW_users v1.0.0 · APK</small></span>
+            </a>
+            <p class="sm-note">Android 는 받은 APK 를 눌러 설치해 주세요(출처를 알 수 없는 앱 허용).<br>
+            앱에서 [이 기기 집계 제외] 를 켜면 내 폰은 집계에서 빠집니다.</p>
+          </div></div></body></html>
