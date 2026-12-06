@@ -1,0 +1,9 @@
+{
+  "app": "dW_users",
+  "platform": "android",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apk": "https://dk2d83-afk.github.io/dW-series/apk/dW_users_v1.0.0.apk",
+  "notes": "안드로이드용 dW_users 최초 출시",
+  "updated": "2026-12-06"
+}

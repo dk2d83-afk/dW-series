@@ -109,6 +109,19 @@ footer a{color:#c9d2e6}
 @media(prefers-reduced-motion:reduce){.shelf img{transition:none}html{scroll-behavior:auto}}
 .by a{color:#c9d2e6;text-decoration:underline}
 .terms a{color:light-dark(#2f6bff,#8ab4ff)}
+.sm-back{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:rgba(9,15,30,.62);padding:18px}
+.sm-back[hidden]{display:none}
+.sm-card{position:relative;width:min(440px,100%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:24px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.sm-card h3{margin:0 0 4px;font-size:20px}
+.sm-sub{margin:0 0 16px;color:var(--sub);font-size:14px}
+.sm-btn{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink);margin-bottom:10px}
+.sm-btn:hover,.sm-btn:focus-visible{border-color:var(--gold);outline:none}
+.sm-btn b{display:block;font-size:16px}
+.sm-btn small{color:var(--sub);font-size:13px}
+.sm-btn svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sm-x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:28px;line-height:1;color:var(--sub);cursor:pointer;padding:4px 8px}
+.sm-x:hover{color:var(--ink)}
+.sm-note{margin:4px 0 0;font-size:12.5px;color:var(--sub);line-height:1.55}
 </style>
 </head>
 <body>
@@ -355,13 +368,55 @@ footer a{color:#c9d2e6}
   window.addEventListener('load', spy);
   spy();
 
-  // 비밀 문: 맨 위 제목 'dW 시리즈'를 1.5초 안에 세 번 누르면 최신 dW_users 설치판이 내려받아집니다.
-  // 겉으로는 그냥 글자라 커서도 포인터로 바꾸지 않습니다. 최신 배포본은 구글 드라이브 '임시 > #개발'.
-  const SECRET_USERS = { ver: "1.4.2", setup: "1pA9IUkrvvHlJ0M1ZKH8XYar52SqaVbIz" };
+  // 비밀 문: 맨 위 제목 'dW 시리즈'를 1.5초 안에 세 번 누르면 dW_users 받기 창이 열립니다.
+  // 겉으로는 그냥 글자라 커서도 포인터로 바꾸지 않습니다. 목록에는 dW_users 를 노출하지 않습니다.
+  const SECRET_USERS = { ver: "1.4.2", setup: "1pA9IUkrvvHlJ0M1ZKH8XYar52SqaVbIz",
+                         apk: "apk/dW_users_v1.0.0.apk", apkVer: "1.0.0" };
   (() => {
     const title = document.querySelector('header .hero h1');
     if (!title) return;
     title.style.cursor = 'text';
+
+    const ICON_WIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>';
+    const ICON_AND = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>';
+
+    function close() {
+      const back = document.getElementById('dwSecret');
+      if (back) back.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    function open() {
+      let back = document.getElementById('dwSecret');
+      if (!back) {
+        back = document.createElement('div');
+        back.id = 'dwSecret';
+        back.className = 'sm-back';
+        back.innerHTML = `
+          <div class="sm-card" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+            <button class="sm-x" type="button" aria-label="닫기">&times;</button>
+            <h3 id="smTitle">dW_users 받기</h3>
+            <p class="sm-sub">쓰시는 기기를 고르세요. 같은 사용 현황 표를 보여 줍니다.</p>
+            <a class="sm-btn" href="${DRIVE(SECRET_USERS.setup)}">
+              ${ICON_WIN}<span><b>Windows용</b><small>dW_users v${SECRET_USERS.ver} · 설치판(exe)</small></span>
+            </a>
+            <a class="sm-btn" href="${SECRET_USERS.apk}" download>
+              ${ICON_AND}<span><b>Android용</b><small>dW_users v${SECRET_USERS.apkVer} · APK</small></span>
+            </a>
+            <p class="sm-note">Android 는 받은 APK 를 눌러 설치해 주세요(출처를 알 수 없는 앱 허용).<br>
+            앱에서 [이 기기 집계 제외] 를 켜면 내 폰은 집계에서 빠집니다.</p>
+          </div>`;
+        document.body.appendChild(back);
+        back.addEventListener('click', e => { if (e.target === back) close(); });
+        back.querySelector('.sm-x').addEventListener('click', close);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+      }
+      back.hidden = false;
+      document.body.style.overflow = 'hidden';
+      const first = back.querySelector('.sm-btn');
+      if (first) first.focus({ preventScroll: true });
+    }
+
     let hits = [], lockUntil = 0;
     title.addEventListener('click', () => {
       const now = Date.now();
@@ -371,7 +426,7 @@ footer a{color:#c9d2e6}
       if (hits.length >= 3) {
         hits = [];
         lockUntil = now + 1500;
-        window.location.href = DRIVE(SECRET_USERS.setup);
+        open();
       }
     });
   })();
