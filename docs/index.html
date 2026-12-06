@@ -172,14 +172,12 @@ footer a{color:#c9d2e6}
       <div>
         <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 프로그램 · WINDOWS</span>
         <h2>윈도우 프로그램 <span class="count">8</span></h2>
-        <p class="sec-sub">설치판 또는 zip 으로 실행 · 윈도우 10/11 · 최신판은 구글 드라이브에서 배포합니다</p>
+        <p class="sec-sub">설치판 또는 zip 으로 실행 · 윈도우 10/11 · 최신판은 이 홈페이지에서 바로 받습니다</p>
       </div>
       <a class="jump" href="#android"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 보기 →</a>
     </div>
     <div class="list" id="listPc"></div>
-    <p class="folderline">설치판과 zip 은 <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">구글 드라이브 › 임시 › #개발</a> 폴더에 있습니다. (새 버전 확인용 dW_update 포함)</p>
-    <p class="folderline" style="margin-top:6px">dW_update · dW_Pickle 설치판과 zip 은 이 홈페이지 <b>exe</b> 폴더에서 바로 받습니다. (구글 드라이브 검사에 걸리지 않게 홈페이지에서 직접 내려받기)</p>
-    <p class="folderline" style="margin-top:6px">설치판(.exe)을 받을 때 구글 드라이브가 '바이러스 검사 경고' 창을 한 번 띄울 수 있습니다. [무시하고 다운로드]를 누르면 받아지고, zip 은 경고 없이 바로 받아집니다.</p>
+    <p class="folderline">설치판과 zip 은 모두 이 홈페이지 <b>exe</b> 폴더에서 바로 받습니다. (새 버전 확인용 dW_update 포함 · 구글 드라이브보다 빨리 받아집니다)</p>
   </div></section>
 
   <section class="band" style="padding-top:0"><div class="wrap">
@@ -288,30 +286,28 @@ footer a{color:#c9d2e6}
   </div></section>
 </main>
 
-<footer class="band"><div class="wrap">dW 시리즈 · PC + 안드로이드 · 만든 사람 도희아빠 · <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a> · <a href="dw-calendar/privacy.html">개인정보처리방침</a> · <a href="https://drive.google.com/drive/folders/1K9HWHN6qyYTLXPIbN2zS5XJCjAjJLHRP" target="_blank" rel="noopener">전체 파일 보기</a></div></footer>
+<footer class="band"><div class="wrap">dW 시리즈 · PC + 안드로이드 · 만든 사람 도희아빠 · <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a> · <a href="dw-calendar/privacy.html">개인정보처리방침</a> · <a href="https://github.com/dk2d83-afk/dW-series/tree/main/docs/exe" target="_blank" rel="noopener">받을 파일 전체 보기</a></div></footer>
 
 <script>
 {
-  // PC 프로그램 파일은 구글 드라이브 '임시 > #개발' 의 최신 배포본 (공개 읽기)
-  const DRIVE = id => "https://drive.usercontent.google.com/download?id=" + id + "&export=download&confirm=t";
-  // files 가 있으면 홈페이지 안의 파일을, 없으면 Google 드라이브를 씁니다.
-  const fileHref = (a, which) => (a.files && a.files[which]) ? a.files[which] : DRIVE(a.drive[which]);
-  // 버전을 올릴 때는 ver 과 drive 의 파일 ID 만 바꾸면 됨
+  // PC 프로그램 파일(설치판·zip)은 모두 이 홈페이지 exe 폴더에 있습니다. (구글 드라이브는 쓰지 않음)
+  const fileHref = (a, which) => (a.files && a.files[which]) ? a.files[which] : "";
+  // 버전을 올릴 때는 ver 과 files 의 파일 이름만 바꾸면 됨
   const pcApps = [
     { id: "dW_capture", ver: "1.19.2", desc: "화면 캡처 + 간단 페인트 편집",
-      drive: { setup: "1e_FfTe3LkSzj-HexulZDeN91XpqoSHFy", zip: "1NGa6gQ_0-as-SNsOtUDY-bNQeSLev1y7" },
+      files: { setup: "exe/dW_capture_setup_v1.19.2.exe", zip: "exe/dW_capture_v1.19.2.zip" },
       feats: ["Ctrl+Shift+C로 영역을 긁어 캡처, 멀티 모니터 지원", "펜·형광펜·직선·화살표·모자이크, Ctrl+Z 30단계", "캡처를 AI 창에 붙여 넣는 [AI 묻기], 자동 복사"] },
     { id: "dW_hwPDF", ver: "2.5.2", desc: "PDF·한글(HWP/HWPX) 뷰어 · 편집 · 합치기 · 나누기 (옛 이름 dW_pdf)",
-      drive: { setup: "1UA-HDy3Y0cAuImjSN6OCoVfWzFOJHE9f", zip: "1bFY2wOg_V7dqX8XSD7ES8u1YRfQrTAn0" },
+      files: { setup: "exe/dW_hwPDF_setup_v2.5.2.exe", zip: "exe/dW_hwPDF_v2.5.2.zip" },
       feats: ["PDF는 원래 글자를 클릭해 바로 고치고, 그림은 붙여넣고 옮기기", "HWP·HWPX를 열어 보고, 글자를 고쳐 HWPX·PDF로 저장", "페이지 합치기·나누기·회전·순서 바꾸기, 설치판 0.3MB(PDF 엔진은 처음 실행 때 자동)"] },
     { id: "dW_trans", ver: "1.19.2", desc: "화면 긁어 즉시 번역 · 선택 글자 번역",
-      drive: { setup: "1LN1X53i75VCtsCuOlxrInrtT8jbQw5SK", zip: "1gbZp8_8DHOw8q6sSNCN1dHW8_D-76evo" },
+      files: { setup: "exe/dW_trans_setup_v1.19.2.exe", zip: "exe/dW_trans_v1.19.2.zip" },
       feats: ["F8로 화면을 긁으면 바로 번역, F9로 고른 글자 번역", "번역 엔진을 골라 쓰고, 번역 창에서 바로 바꾸기", "일본어 한자 읽는법 표시"] },
     { id: "dW_image_edit", ver: "1.6.4", desc: "여러 장 이미지 일괄 편집기",
-      drive: { setup: "1Q6_oycQjCsJahnj9i-YzuWek57RMUQzC", zip: "1Vazq43gNeKyLE6tCXmgGBnGs2Z_Va6Ax" },
+      files: { setup: "exe/dW_image_edit_setup_v1.6.4.exe", zip: "exe/dW_image_edit_v1.6.4.zip" },
       feats: ["회전·크기·밝기/대비·형식을 한 번에 일괄 변환", "결과 미리보기, 스마트폰 사진 EXIF 회전 자동 보정", "용도별 설정 저장·불러오기(프리셋)"] },
     { id: "dW_viewer", ver: "1.7.2", desc: "가벼운 이미지 뷰어",
-      drive: { setup: "1kMRXAC4mxWYVhit2m7xPQKhdGpOD_Pmd", zip: "1USYoW9Wz6q4OBXWSjn2JW95Yx_OwMmh8" },
+      files: { setup: "exe/dW_viewer_setup_v1.7.2.exe", zip: "exe/dW_viewer_v1.7.2.zip" },
       feats: ["폴더 안 사진을 번호 순서로 넘겨 보기, GIF 재생", "확대·회전·전체 화면, 스마트폰 사진 EXIF 회전 보정", "exe 하나로 동작, 그림 파일 연결·우클릭 메뉴"] },
     { id: "dW_update", ver: "1.0.7", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
       files: { setup: "exe/dW_update_setup_v1.0.7.exe", zip: "exe/dW_update_v1.0.7.zip" },
@@ -325,7 +321,7 @@ footer a{color:#c9d2e6}
               "📱 폰 연결: 4자리 번호만 넣고 [화면 연결하기] — 폰 화면 보기·터치·글자·파일",
               "글자 크기 4단계 · Windows 배율 대응 · 폰 앱(APK) 바로 내려받기"] },
     { id: "dW_zip", ver: "1.10.4", desc: "압축 프로그램",
-      drive: { setup: "1OatxFkAWRtk4frlydZqoV1PPWax_FHRb", zip: "1RYpdrSpQDGAipA3CvEFKK8RrQta_g21i" },
+      files: { setup: "exe/dW_zip_setup_v1.10.4.exe", zip: "exe/dW_zip_v1.10.4.zip" },
       feats: ["zip·7z·rar·tar 등 풀기, zip·7z·tar 압축", "alz·egg 압축 직접 풀기, 암호 걸린 압축 열기", "여기에 풀기·폴더 만들어 풀기, 암호 찾기, 우클릭 메뉴"] }
   ];
 
@@ -346,7 +342,7 @@ footer a{color:#c9d2e6}
         <div class="act">
           <a class="dl setup" href="${fileHref(a, 'setup')}">설치판 받기</a>
           <a class="dl" href="${fileHref(a, 'zip')}">${esc(a.altLabel || 'zip(설치 없이)')}</a>
-          <div class="note">${esc(a.note || ('Google 드라이브 · ' + a.id + '_v' + a.ver))}</div>
+          <div class="note">${esc(a.note || ('홈페이지 내려받기 · ' + a.id + '_v' + a.ver))}</div>
         </div>
       </article>`).join('');
   };
@@ -381,7 +377,7 @@ footer a{color:#c9d2e6}
 
   // 비밀 문: 맨 위 제목 'dW 시리즈'를 1.5초 안에 세 번 누르면 dW_users 받기 창이 열립니다.
   // 겉으로는 그냥 글자라 커서도 포인터로 바꾸지 않습니다. 목록에는 dW_users 를 노출하지 않습니다.
-  const SECRET_USERS = { ver: "1.4.2", setup: "1pA9IUkrvvHlJ0M1ZKH8XYar52SqaVbIz",
+  const SECRET_USERS = { ver: "1.4.2", setup: "exe/dW_users_setup_v1.4.2.exe",
                          apk: "apk/dW_users_v1.0.2.apk", apkVer: "1.0.2" };
   (() => {
     const title = document.querySelector('header .hero h1');
@@ -408,7 +404,7 @@ footer a{color:#c9d2e6}
             <button class="sm-x" type="button" aria-label="닫기">&times;</button>
             <h3 id="smTitle">dW_users 받기</h3>
             <p class="sm-sub">쓰시는 기기를 고르세요. 같은 사용 현황 표를 보여 줍니다.</p>
-            <a class="sm-btn" href="${DRIVE(SECRET_USERS.setup)}">
+            <a class="sm-btn" href="${SECRET_USERS.setup}">
               ${ICON_WIN}<span><b>Windows용</b><small>dW_users v${SECRET_USERS.ver} · 설치판(exe)</small></span>
             </a>
             <a class="sm-btn" href="${SECRET_USERS.apk}" download>
