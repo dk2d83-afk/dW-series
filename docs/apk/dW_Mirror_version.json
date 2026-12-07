@@ -1,0 +1,14 @@
+{
+  "app": "dW_Mirror",
+  "versionCode": 39,
+  "versionName": "1.1.14",
+  "apkFileId": "",
+  "apkName": "dW_Mirror_v1.1.14.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.14.apk",
+  "md5": "b7002bde18a3f7a6f2536864c250e4f3",
+  "size": 301297,
+  "notes": "폰전송(PC Enter)이 전송 버튼 대신 화면 맨 아래 탭(사용자 정보·나의 피클)을 누르던 문제 수정 · 좌표는 입력칸 줄 안에서만",
+  "pc": "dW_Mirror_v1.1.9.exe",
+  "maker": "도희아빠",
+  "updated": "2026-12-07"
+}

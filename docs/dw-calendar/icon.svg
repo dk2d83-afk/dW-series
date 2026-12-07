@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2b4d"/>
+      <stop offset="1" stop-color="#0e1a30"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#g)"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#2c4170" stroke-width="1.5"/>
+  <text x="13" y="40" font-family="Arial Black, Arial, sans-serif" font-size="27" font-weight="900" fill="#ffffff">d</text>
+  <text x="29" y="40" font-family="Arial Black, Arial, sans-serif" font-size="27" font-weight="900" fill="#f5b428">W</text>
+  <rect x="14" y="45" width="36" height="10" rx="5" fill="#f5b428"/>
+  <text x="32" y="53" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#0e1a30">CALENDAR</text>
+</svg>

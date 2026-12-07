@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dW_Calendar+ — 앱 소개</title>
+<meta name="description" content="dW_Calendar+ — 끌어다 놓는 일정 이동, 접히지 않는 꽉 찬 달력, 구글 캘린더·할 일·메모 연동, 디데이·외부 캘린더 가져오기, 테마 35가지. 만든 사람 도희아빠.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root{
+  --navy:#16264a; --navy2:#0e1a30; --gold:#f5b428; --ink:#16202f; --sub:#5a6375;
+  --line:#e2e6ee; --bg:#f6f7fa; --card:#fff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:16px/1.65 "Pretendard",system-ui,-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  word-break:keep-all;overflow-wrap:break-word;
+  -webkit-text-size-adjust:100%}
+a{color:#2f6bff}
+.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+header{background:var(--navy);color:#fff;padding:44px 0 38px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}
+.mark{width:44px;height:44px;border-radius:12px;background:var(--navy2);border:1px solid #2c4170;
+  display:flex;align-items:center;justify-content:center;white-space:nowrap;font-weight:900;color:#fff;font-size:16px;letter-spacing:-.5px;flex:0 0 auto}
+.mark b{color:var(--gold)}
+h1{font-size:clamp(26px,4vw,38px);margin:18px 0 8px;line-height:1.2}
+.lead{color:#c9d2e6;margin:0 0 18px;max-width:34em}
+.lead b{color:var(--gold)}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.badges li{background:#0f1c39;border:1px solid #2c4170;border-radius:999px;padding:6px 14px;font-size:14px;color:#dbe4f5}
+.badges li.main{background:var(--gold);color:#16264a;border-color:var(--gold);font-weight:700}
+main{padding:34px 0 10px}
+h2{font-size:20px;margin:34px 0 12px}
+h3{font-size:16px;margin:0 0 6px}
+p,li{color:var(--ink)}
+.sub{color:var(--sub);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.card p{margin:0;color:var(--sub);font-size:14.5px}
+.card.hero{border-color:#efc255;background:#fffdf4;box-shadow:0 0 0 3px #fdf3d6 inset}
+.card.hero h3{font-size:17px;margin-bottom:7px}
+.tag{display:inline-block;background:var(--gold);color:#16264a;font-size:11.5px;font-weight:800;letter-spacing:-.2px;
+  border-radius:999px;padding:3px 10px;margin:0 0 9px}
+.note{background:#fffaf0;border:1px solid #f3e2b8;border-radius:14px;padding:16px 18px;margin-top:16px;font-size:14px}
+.note strong{color:#8a5a00}
+.btn{display:inline-block;background:#2f6bff;color:#fff;text-decoration:none;padding:11px 20px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+header .btn.ghost{color:#fff;border-color:#3a4f7d}
+main .btn.ghost{color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 40px;color:var(--sub);font-size:13px}
+footer a{color:var(--sub)}
+dl{margin:0}
+dt{font-weight:700;margin-top:12px}
+dd{margin:2px 0 0;color:var(--sub)}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top;background:var(--card)}
+th{background:#eef2f9;font-weight:700;white-space:nowrap;width:7.5em}
+code{background:#eef2f9;padding:1px 5px;border-radius:5px;font-size:13px;word-break:normal;white-space:nowrap}
+.webtest{display:flex;gap:9px;align-items:flex-start;background:#33270a;border:1px solid #6b5314;color:#ffe7b3;
+  border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.55;margin:14px 0 0;max-width:52em}
+.webtest b{color:#ffd15c}
+.webtest .ico{font-size:17px;line-height:1.35;flex:0 0 auto}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><span class="mark">d<b>W</b></span> dW_Calendar+</div>
+    <h1>구글 캘린더와 할 일을, 한 화면에서</h1>
+    <p class="lead">일정은 꾹 눌러 끌어다 옮기고, 달력은 접히지 않고 꽉 차게. <b>구글 캘린더·할 일·메모·디데이</b>를 한 화면에서 쓰는 안드로이드 달력 앱입니다.</p>
+    <ul class="badges">
+      <li class="main">Android 8.0 이상</li>
+      <li>구글 로그인 연동</li>
+      <li>테마 35가지</li>
+      <li>기본 기능 무료</li>
+    </ul>
+    <div class="row">
+      <a class="btn" href="#features">주요 기능</a>
+      <a class="btn ghost" href="./">웹 버전 열기 (베타 테스트 v1.0.34)</a>
+      <a class="btn ghost" href="privacy.html">개인정보처리방침</a>
+    </div>
+    <p class="webtest"><span class="ico">🧪</span><span><b>웹 버전(베타 테스트 v1.0.34)</b>은 브라우저에서 주소로 바로 여는 버전입니다. 현재 베타 테스트 중이며, 안드로이드 앱보다 기능이 적을 수 있습니다.</span></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 id="features">주요 기능</h2>
+  <div class="grid">
+    <div class="card hero">
+      <span class="tag">가장 큰 강점</span>
+      <h3>꾹 눌러 끌어다 놓는 일정 이동</h3>
+      <p>일정을 다른 날짜 칸으로 끌어다 놓으면 그날로 옮겨집니다. 지난 일은 [⏭ 미루기]로 한 번에.</p>
+    </div>
+    <div class="card">
+      <h3>접히지 않는 꽉 찬 달력</h3>
+      <p>일정이 많아도 숫자로 접히지 않고, 주마다 칸이 늘어 제목까지 보입니다.</p>
+    </div>
+    <div class="card">
+      <h3>연·월 점프 · 복합 정렬</h3>
+      <p>연·월을 골라 바로 이동하고, 같은 날 일정은 1~3차 복합 정렬로 세웁니다.</p>
+    </div>
+    <div class="card">
+      <h3>구글 캘린더 · 할 일 · 메모</h3>
+      <p>구글 캘린더·할 일과 양방향으로 맞추고, 메모 카드도 나란히 둡니다.</p>
+    </div>
+    <div class="card">
+      <h3>디데이(D-Day)</h3>
+      <p>달력 칸에 [D-5] 배지, 상단 알림 고정, 계정 동기화까지.</p>
+    </div>
+    <div class="card">
+      <h3>외부 캘린더 가져오기</h3>
+      <p>.ics 파일 · 기기 캘린더 · iCloud 일정을 그대로 가져옵니다.</p>
+    </div>
+    <div class="card">
+      <h3>테마 35가지</h3>
+      <p>비 오는 밤 창가, 눈 오는 날 창가, 달빛 윤슬… 내 폰 사진 배경과 글씨체까지.</p>
+    </div>
+    <div class="card">
+      <h3>음력 · 공휴일 · 날씨 · 위젯</h3>
+      <p>음력·공휴일·날씨를 달력 위에, 홈 화면 위젯으로 오늘 일정을 바로.</p>
+    </div>
+    <div class="card">
+      <h3>백업 · 복원</h3>
+      <p>일정과 메모를 파일로 백업하고 본인 구글 드라이브에 보관합니다.</p>
+    </div>
+  </div>
+
+  <h2>앱 정보</h2>
+  <table>
+    <tbody>
+      <tr><th>앱 이름</th><td>dW_Calendar+</td></tr>
+      <tr><th>종류</th><td>달력 — 구글 캘린더 · 구글 할 일 연동</td></tr>
+      <tr><th>이용 형태</th><td>안드로이드 앱 (Google Play 출시 준비 중)</td></tr>
+      <tr><th>최신 버전</th><td>v1.0.100</td></tr>
+      <tr><th>웹 버전</th><td>베타 테스트 v1.0.34 — <a href="./">브라우저에서 열기</a> (안드로이드 앱보다 기능이 적을 수 있습니다)</td></tr>
+      <tr><th>지원 환경</th><td>Android 8.0 이상</td></tr>
+      <tr><th>언어</th><td>한국어</td></tr>
+      <tr><th>가격</th><td>기본 기능 무료</td></tr>
+      <tr><th>계정</th><td>구글 계정으로 로그인 (일정·할 일 권한만 사용)</td></tr>
+      <tr><th>문의</th><td>불편한 점은 앱 안 <strong>의견 보내기</strong>로 바로바로 요청해 주시면 됩니다 (메일: <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a>)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>구글 사용자 데이터 정책 준수</h2>
+  <p>dW_Calendar+는 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>와 <strong>Limited Use(제한적 사용)</strong> 요구 사항을 지킵니다.</p>
+  <ul>
+    <li>구글 데이터는 일정·할 일 보기와 편집에만 사용합니다.</li>
+    <li>광고에 쓰지 않고, 제3자에게 판매·전송하지 않습니다.</li>
+    <li>사람이 읽지 않으며, 모든 처리는 휴대폰 안에서 이뤄집니다.</li>
+    <li>동의한 목적 외에는 쓰지 않습니다.</li>
+  </ul>
+  <div class="note">
+    <strong>일정을 저장하는 서버가 없습니다.</strong> 일정과 메모는 기기와 본인 구글 계정에만 남습니다.
+  </div>
+
+  <h2>사용하는 구글 권한</h2>
+  <dl>
+    <dt>https://www.googleapis.com/auth/calendar</dt>
+    <dd>일정을 읽고 추가·수정·삭제하기 위해 사용합니다.</dd>
+    <dt>https://www.googleapis.com/auth/tasks</dt>
+    <dd>구글 할 일을 읽고 추가·수정·완료 처리하기 위해 사용합니다.</dd>
+    <dt>https://www.googleapis.com/auth/drive.file</dt>
+    <dd>앱이 직접 만든 백업 파일만 본인 구글 드라이브에 저장·불러옵니다.</dd>
+  </dl>
+
+  <h2>만든 사람</h2>
+  <p><strong>도희아빠</strong> · 문의 <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a></p>
+  <p class="sub">불편한 점은 앱 안 <strong>의견 보내기</strong>로 바로바로 요청해 주셔도 됩니다. 오류 신고·데이터 삭제 요청도 같은 메일로 받습니다.</p>
+</main>
+
+<footer>
+  <div class="wrap">
+    dW_Calendar+ · 제작자 도희아빠 · <a href="mailto:dk2d83@gmail.com">dk2d83@gmail.com</a> · <a href="privacy.html">개인정보처리방침</a>
+  </div>
+</footer>
+</body>
+</html>

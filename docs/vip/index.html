@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>dW 시리즈 프로그램 — 지인용 (VIP) · 최신 APK</title>
+<meta name="description" content="지인용 배포 페이지 — 설치 없이 압축만 풀어 바로 쓰는 윈도우 프로그램(화면 캡처, PDF 편집, 번역, 이미지 편집·뷰어, 압축, 업데이트 관리)과 안드로이드 앱(유튜브 뮤직 플레이어, 캘린더, 동영상 다운로더, 사진·동영상 용량 줄이기, 화면 회전, 화면 공유·원격 조종). 한꺼번에는 dW_update zip 하나로 받아 자동 압축 해제. 제작자 도희아빠">
+<link rel="icon" href="../icons/dW_capture.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f7fa,#0c1324);--bg2:light-dark(#eef2f9,#0a1120);--card:light-dark(#fff,#141d33);--ink:light-dark(#141a26,#e9edf5);--sub:light-dark(#5a6375,#9aa5bb);--line:light-dark(#dfe3ea,#26324d);--navy:#16264a;--gold:#f5b428}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--navy);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 14px;font-weight:700}
+h1 b{color:var(--gold)}
+.lead{color:#c9d2e6;margin:0 0 22px;max-width:36em;line-height:1.75;word-break:keep-all;text-wrap:pretty}
+.lead .nb{white-space:nowrap}
+.by{font-size:14px;color:#9fb0d3}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px;padding:0;list-style:none}
+.badges li{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:#0f1c39;border:1px solid #2c4170;font-weight:600;font-size:15px}
+.badges li.main{background:var(--gold);color:#16264a;border-color:var(--gold);font-size:17px}
+.shelfbox{display:grid;gap:18px}
+.sg-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 8px;font-size:14px;font-weight:700;color:#c9d2e6}
+.sg-head a{color:#9fb0d3;font-weight:600;text-decoration:none;font-size:13px;border-bottom:1px solid #2c4170}
+.sg-head a:hover{color:#fff}
+.shelf{display:flex;flex-wrap:wrap;justify-content:flex-start;column-gap:clamp(8px,1.2vw,14px);row-gap:26px;padding:16px 12px;background:#0f1c39;border-radius:18px;box-shadow:inset 0 2px 0 #24365f,inset 0 -6px 0 #0a1429}
+.shelf a{text-decoration:none;color:#c9d2e6;font-size:12.5px;text-align:center;display:grid;gap:6px;justify-items:center;width:clamp(64px,7vw,86px)}
+.shelf img{width:clamp(52px,6vw,76px);height:clamp(52px,6vw,76px);aspect-ratio:1/1;object-fit:contain;flex-shrink:0;overflow:visible;filter:drop-shadow(0 8px 10px rgba(0,0,0,.45));transition:transform .2s}
+.shelf a:hover img{transform:translateY(-4px)}
+.ic{position:relative;display:inline-block;aspect-ratio:1/1;flex-shrink:0;line-height:0}
+.tag{position:absolute;top:-6px;right:-10px;padding:2px 7px;border-radius:999px;background:#e5322d;color:#fff;font-size:11px;font-weight:700;line-height:1.15;letter-spacing:.02em;white-space:nowrap}
+h2{font-size:28px;line-height:1.15;margin:0 0 20px}
+.noad{background:var(--gold);color:#16264a}
+.noad .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:32px;align-items:center}
+.noad h2{margin:0;font-size:clamp(28px,4vw,40px)}
+.noad ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.noad li{background:#fff7e0;border-radius:14px;padding:16px;font-size:15px}
+.noad li b{display:block;font-size:17px;margin-bottom:2px}
+.list{display:grid;gap:18px}
+.card{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card.is-upd{border:2px solid #e5322d;box-shadow:0 0 0 4px rgba(229,50,45,.12)}
+.card>img{width:96px;height:96px;aspect-ratio:1/1;object-fit:contain;flex-shrink:0;border-radius:0;overflow:visible}
+.card h3{margin:0;font-size:22px}
+.ver{font-size:13px;color:var(--sub);margin-left:8px;font-weight:400}
+.upd{display:inline-block;margin-left:10px;padding:2px 10px;border-radius:999px;background:#e5322d;color:#fff;font-size:13px;font-weight:700;vertical-align:middle}
+.updnote{margin:0 0 8px;font-size:14px;font-weight:600;color:#e5322d}
+.card p{margin:6px 0 10px;color:var(--sub)}
+.feat{margin:0;padding-left:18px;font-size:15px}
+.act{display:grid;gap:6px;justify-items:stretch;width:205px}
+.dl{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--gold);color:#16264a;font-weight:700;text-decoration:none;white-space:nowrap}
+.dl.setup{background:var(--navy);color:#fff}
+.dl.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.dl:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.note{font-size:13px;color:var(--sub);text-align:center}
+.hist{margin-top:10px}
+.hist summary{cursor:pointer;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:10px;border:1px solid var(--line);font-size:14px;font-weight:600;list-style:none}
+.hist summary::-webkit-details-marker{display:none}
+.hist summary::before{content:"▸";margin-right:6px;transition:transform .15s}
+.hist[open] summary::before{transform:rotate(90deg)}
+.hist ol{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px;max-height:420px;overflow:auto}
+.hist li{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.hist li b{display:block;font-size:15px;margin-bottom:4px}
+.hist li pre{margin:0;white-space:pre-wrap;word-break:keep-all;font:13px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;color:var(--sub)}
+.steps,.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.steps div,.terms div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15px}
+.steps b,.terms b{display:block;margin-bottom:6px}
+.terms ul{margin:0;padding-left:18px}
+footer{background:var(--navy);color:#9fb0d3;font-size:14px;text-align:center}
+footer a{color:#c9d2e6}
+/* 시리즈 전환 바 */
+.seriesbar{position:sticky;top:0;z-index:40;background:rgba(15,28,57,.95);backdrop-filter:blur(10px);border-bottom:1px solid #2c4170;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.seriesbar .wrap{display:flex;gap:10px;padding-top:10px;padding-bottom:10px}
+.seriesbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 16px;border-radius:12px;border:1px solid #2c4170;background:#12203d;color:#c9d2e6;text-decoration:none;font-weight:700;font-size:15px;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.seriesbar a span{font-weight:400;font-size:12.5px;color:#9fb0d3}
+.seriesbar a:hover{background:#1c2f55;color:#fff}
+.seriesbar a.is-on{background:var(--gold);color:#16264a;border-color:var(--gold)}
+.seriesbar a.is-on span{color:#4a3a10}
+/* 섹션 머리 */
+.sec{scroll-margin-top:78px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;margin:0 0 24px;padding:0 0 16px;border-bottom:2px solid var(--line)}
+.sec-head h2{margin:0;font-size:clamp(24px,3.4vw,34px);display:flex;align-items:center;gap:12px}
+.kicker{display:block;margin:0 0 6px;font-size:13.5px;font-weight:700;letter-spacing:.04em;color:var(--sub)}
+.count{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:34px;padding:0 11px;border-radius:999px;background:light-dark(#e8edf7,#1d2b49);color:var(--sub);font-size:16px;font-weight:700}
+.sec-sub{margin:8px 0 0;color:var(--sub);font-size:15px;max-width:44em}
+.jump{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px;white-space:nowrap}
+.jump:hover{border-color:var(--gold);color:light-dark(#8a5a00,#f5b428)}
+.sec.android{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec.android .card{box-shadow:0 1px 0 rgba(0,0,0,.02)}
+.chip{display:inline-block;margin-left:8px;padding:2px 9px;border-radius:999px;background:light-dark(#e6f4ec,#123526);color:light-dark(#1d6f45,#7ee0ab);font-size:12.5px;font-weight:700;vertical-align:middle}
+.apknote{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.45}
+.folderline{margin:22px 0 0;text-align:center;font-size:14px;color:var(--sub)}
+.folderline a{color:light-dark(#2f6bff,#8ab4ff)}
+.noinstall{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;margin:0 0 24px}
+.noinstall>div{border:2px solid var(--gold);border-radius:16px;padding:16px 18px;background:light-dark(#fffaf0,#1a2138);font-size:15px;line-height:1.6}
+.noinstall b{display:block;margin:0 0 4px;font-size:17px;line-height:1.35}
+.noinstall p{margin:0;color:var(--ink)}
+.noinstall .dl{margin-top:10px;min-height:44px}
+.noinstall code{font:600 13.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:light-dark(#f4e8c8,#2b3452);padding:1px 6px;border-radius:6px;white-space:nowrap}
+@media(max-width:760px){.hero,.noad .wrap{grid-template-columns:1fr}.card{grid-template-columns:72px minmax(0,1fr)}.card>img{width:72px;height:72px;aspect-ratio:1/1;object-fit:contain;flex-shrink:0;align-self:start}.card .act{grid-column:1/-1;width:100%}.dl{width:100%}.sec-head{gap:12px}.seriesbar a{font-size:14px;gap:6px;padding:0 10px}.seriesbar a span{display:none}}
+.i{width:18px;height:18px;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.i.lg{width:26px;height:26px}
+.sg-head span,.kicker,.jump,.seriesbar a{display:inline-flex;align-items:center;gap:8px}
+.kicker{display:flex}
+@media(max-width:420px){.seriesbar .wrap{gap:6px}.seriesbar a{font-size:12.5px;padding:0 8px;gap:5px}.shelf{column-gap:6px;row-gap:24px}.shelf a{font-size:11px;letter-spacing:-.2px}}
+@media(prefers-reduced-motion:reduce){.shelf img{transition:none}html{scroll-behavior:auto}}
+.sm-back{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:rgba(9,15,30,.62);padding:18px}
+.sm-back[hidden]{display:none}
+.sm-card{position:relative;width:min(440px,100%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:24px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.sm-card h3{margin:0 0 4px;font-size:20px}
+.sm-sub{margin:0 0 16px;color:var(--sub);font-size:14px}
+.sm-btn{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink);margin-bottom:10px}
+.sm-btn:hover,.sm-btn:focus-visible{border-color:var(--gold);outline:none}
+.sm-btn b{display:block;font-size:16px}
+.sm-btn small{color:var(--sub);font-size:13px}
+.sm-btn svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sm-x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:28px;line-height:1;color:var(--sub);cursor:pointer;padding:4px 8px}
+.sm-x:hover{color:var(--ink)}
+.sm-note{margin:4px 0 0;font-size:12.5px;color:var(--sub);line-height:1.55}
+</style>
+</head>
+<body>
+<div style="background:#16264a;color:#fff;text-align:center;font-size:13.5px;font-weight:700;padding:9px 14px;border-bottom:1px solid #2c4170">
+  지인용 페이지입니다 · 최신 APK 바로 받기 · <a href="../" style="color:#f5b428;text-decoration:underline">공식 홈페이지 보기</a>
+</div>
+<header class="band">
+  <div class="wrap hero">
+    <div>
+      <h1><span>d</span><b>W</b> 시리즈 프로그램</h1>
+      <p class="lead">캡처, PDF, 압축, 달력에 음악까지… 남의 프로그램 쓰다 성에 안 차서 <span class="nb">다 직접</span> 만들었습니다.<br>덕분에 퇴근 후가 더 바빠진 도희아빠입니다.<br>써 보시다 “이거 좀 불편한데?” 싶으면 언제든 말씀해 주세요, 바로 고쳐 옵니다!</p>
+      <ul class="badges"><li class="main">광고 없음</li><li>무료</li><li>설치 없음 (zip)</li><li>회원가입 없음</li><li>Windows + Android</li></ul>
+      <div class="by">제작자 도희아빠</div>
+    </div>
+    <div class="shelfbox">
+      <div>
+        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 (Windows)</span><a href="#pc">전체 보기</a></div>
+        <nav class="shelf" id="shelfPc" aria-label="PC 프로그램 바로가기"></nav>
+      </div>
+      <div>
+        <div class="sg-head"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 (Android)</span><a href="#android">전체 보기</a></div>
+        <nav class="shelf" id="shelfAndroid" aria-label="안드로이드 앱 바로가기"></nav>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="seriesbar" aria-label="시리즈 바로가기">
+  <div class="wrap">
+    <a href="#pc" id="navPc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><b>PC용 시리즈</b> <span>Windows · 8개</span></a>
+    <a href="#android" id="navAndroid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg><b>안드로이드 시리즈</b> <span>Android · 6개</span></a>
+  </div>
+</nav>
+
+<main>
+  <section class="band noad"><div class="wrap">
+    <h2>광고 없는 프로그램</h2>
+    <ul>
+      <li><b>광고·팝업 0개</b>실행해도, 쓰는 중에도, 끌 때도 광고 창이 뜨지 않습니다.</li>
+      <li><b>끼워팔기 없음</b>다른 프로그램을 몰래 같이 설치하지 않습니다.</li>
+      <li><b>새 버전 알림</b>실행하면 최신 버전인지 확인해, 새 버전이 있으면 알려 드립니다.</li>
+    </ul>
+  </div></section>
+
+  <section class="band sec" id="pc"><div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC용 시리즈 · WINDOWS</span>
+        <h2>윈도우 프로그램 <span class="count">8</span></h2>
+        <p class="sec-sub">설치 파일 없이 zip 만 풀어 실행 · 광고 없음 · 윈도우 10/11 · 최신판은 이 홈페이지에서 바로 받습니다</p>
+      </div>
+      <a class="jump" href="#android"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 앱 보기 →</a>
+    </div>
+    <div class="noinstall">
+      <div>
+        <b>설치 파일은 없습니다 — 압축만 풀면 바로 실행</b>
+        <p>zip 을 폴더에 풀고 <code>dW_이름.exe</code> 를 두 번 누르면 끝. PC에 따로 설치되는 것이 없습니다(포터블).</p><p>관리자 권한도, 지울 것도 없습니다 — 폴더만 지우면 끝. 한꺼번에 편하게 받아 설치·업데이트하려면 아래 <code>dW_update</code> zip을 받아 실행하세요.</p>
+      </div>
+    </div>
+    <div class="list" id="listPc"></div>
+    <p class="folderline">zip 은 모두 이 홈페이지 <b>exe</b> 폴더에서 바로 받습니다. (설치 파일 없음 · 한꺼번에 받는 dW_update 도 zip · 설치 현황 dW_users 포함)</p>
+  </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2>PC 프로그램 사용 방법</h2>
+    <div class="steps">
+      <div><b>1. 설치 없이 쓰기 (기본)</b>[zip 받기] → 폴더째 풀기 → dW_이름.exe 를 두 번 누르면 끝. 설치 화면도, 시작 메뉴도, 지울 것도 없습니다.</div>
+      <div><b>2. 한꺼번에 받기 — dW_update</b>[dW_update zip] 을 풀어 실행 → 원하는 앱 체크 → [체크한 것 설치] 한 번이면 지정한 폴더(기본 C:\dW_Series)에 최신 판을 받아 압축까지 자동으로 풉니다.</div>
+      <div><b>3. 윈도우 경고가 뜨면</b>서명되지 않은 개인 프로그램이라 'Windows의 PC 보호' 창이 뜰 수 있습니다. [추가 정보] → [실행] 을 누르세요.</div>
+      <div><b>4. 업데이트</b>dW_update 를 켜면 새 버전이 표시되고, [체크한 것 설치] 한 번이면 같은 폴더에 zip 을 받아 바로 바꿔 줍니다. (설치 파일은 쓰지 않습니다)</div>
+    </div>
+  </div></section>
+
+  <section class="band sec android" id="android"><div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 · ANDROID</span>
+        <h2>안드로이드 앱 <span class="count">6</span></h2>
+        <p class="sec-sub">APK 파일로 받아 설치 · 광고 없음 · 새 버전은 앱에서 자동 확인</p>
+      </div>
+      <a class="jump" href="#pc"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>PC 프로그램 보기 →</a>
+    </div>
+    <div class="list" id="listAndroid"></div>
+    <p class="folderline">APK 는 <a href="https://drive.google.com/drive/folders/1-DR-5wwemiMFRmv9PBPU3pZe1jOrq25l" target="_blank" rel="noopener">구글 드라이브 › 임시 › #개발 › 안드</a> 폴더에도 있고, 소스 코드(<b>_src.zip</b>)는 공개 저장소에 두지 않고 드라이브에만 보관합니다. <b>dW_Calendar+</b> 의 APK·소스도 공개 저장소에 두지 않고 드라이브에만 둡니다.</p>
+  </div></section>
+
+  <section class="band sec android" id="android-howto" style="border-bottom:0"><div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>안드로이드 시리즈 · ANDROID</span>
+        <h2>안드로이드 앱 설치 방법</h2>
+        <p class="sec-sub">스토어를 거치지 않는 APK 파일이라, 처음 한 번만 '출처 허용'을 해 주면 됩니다.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div><b>1. APK 받기</b>위 앱 카드의 [APK 다운로드] 를 누르면 폰에 파일이 내려받아집니다. 알림을 눌러도 되고, [내 파일 › 다운로드] 에서 찾아도 됩니다.</div>
+      <div><b>2. 출처 허용</b>[설정 › 앱 › 특수 접근 › 출처를 알 수 없는 앱] 에서 파일을 연 앱(크롬·내 파일 등)을 허용합니다. 기기마다 메뉴 이름이 조금 다릅니다.</div>
+      <div><b>3. 설치</b>내려받은 APK 를 눌러 [설치] 를 고릅니다. 기존 버전 위에 덮어 설치하면 설정과 데이터가 그대로 유지됩니다(같은 서명 키).</div>
+      <div><b>4. 업데이트</b>dW_Eartube · dW_Calendar+ · dW_Mirror 는 앱이 새 버전을 스스로 확인해 알려 줍니다. 새 APK 를 받아 덮어 설치해도 됩니다.</div>
+    </div>
+    <div class="steps" style="margin-top:18px">
+      <div><b>Play 프로텍스가 막으면</b>서명되지 않은 개인 앱이라 '알 수 없는 앱' 경고가 뜰 수 있습니다. [무시하고 설치] 또는 [세부정보 › 그래도 설치] 를 누르세요.</div>
+      <div><b>삭제할 때</b>앱을 길게 눌러 [제거] 하면 됩니다. 앱 안에 저장한 메모·설정도 함께 지워지니, 필요한 자료는 먼저 백업하세요.</div>
+    </div>
+  </div></section>
+
+  <section class="band" style="padding-top:0"><div class="wrap">
+    <h2>이용 안내</h2>
+    <div class="terms">
+      <div><b>이용 조건</b><ul>
+        <li>개인·회사 누구나 무료로 쓸 수 있습니다.</li>
+        <li>이 페이지 링크로 소개·공유하는 것은 자유입니다.</li>
+        <li>프로그램을 고쳐서 다시 배포하거나 판매하는 것은 안 됩니다.</li>
+        <li>안드로이드 앱은 APK 파일로 배포하며, 설치할 때 출처 허용이 필요합니다.</li>
+        <li>저작권: 도희아빠 · 개인 개발</li>
+      </ul></div>
+      <div><b>무보증 · 면책</b><ul>
+        <li>무료 프로그램으로 있는 그대로 제공하며, 어떤 보증도 하지 않습니다.</li>
+        <li>사용 중 생긴 자료 손실 등 손해에 대해 제작자는 책임지지 않습니다.</li>
+        <li>중요한 파일은 작업 전에 복사본을 만들어 두세요.</li>
+      </ul></div>
+      <div><b>개인정보 · 데이터</b><ul>
+        <li>프로그램은 개인정보를 모으거나 제작자에게 보내지 않습니다.</li>
+        <li>새 버전 확인 때 버전 파일만 읽습니다.</li>
+        <li>dW_Trans: 번역할 글자·그림은 고른 번역 서비스(Google 번역 · DeepL · Google Gemini)로 전송됩니다. 키 없는 구글 번역은 비공식 방식이라 테스트용입니다.</li>
+        <li>dW_hwPDF: 처음 실행 때 PDF 엔진을 한 번 내려받습니다.</li>
+        <li>dW_Eartube: 영상·재생 목록은 유튜브에서 직접 받아오고, 설정은 기기에만 저장됩니다.</li>
+        <li>dW_Slim: 사진·동영상은 기기 안에서만 처리하고 밖으로 보내지 않습니다.</li>
+        <li>dW_Calendar+: 구글 캘린더 연동은 본인 계정의 스크립트 주소로 하며, 일정은 구글 계정에만 저장됩니다.</li>
+        <li>dW_Mirror: 화면·파일·클립보드는 보내는 기기와 받는 기기 사이에서만 오가고 서버에 저장하지 않습니다. 중계 서버는 연결 동안만 전달하며, 접속에는 연결 코드와 4자리 보안 번호가 필요합니다.</li>
+      </ul></div>
+      <div><b>사용한 공개 소프트웨어</b><ul>
+        <li>PDFium (Google, BSD 3-Clause · Apache 2.0) — dW_hwPDF</li>
+        <li>7-Zip (Igor Pavlov, GNU LGPL + unRAR 제한) — dW_zip</li>
+        <li>unalz (zlib) · unegg · libazo (MIT) 참고 — dW_zip 알집 풀기</li>
+        <li>각 라이선스 전문은 zip 안의 *_License.txt 에 있습니다.</li>
+        <li>AndroidX · Media3 (Apache 2.0) — 안드로이드 앱</li>
+        <li>각 라이선스 전문은 zip 안의 *_License.txt 에 있습니다.</li>
+      </ul></div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="band"><div class="wrap">dW 시리즈 (지인용) · PC + 안드로이드 · 제작자 도희아빠 · <a href="https://github.com/dk2d83-afk/dW-series/tree/main/docs/exe" target="_blank" rel="noopener">받을 파일 전체 보기</a> · <a href="../">공식 홈페이지</a></div></footer>
+
+<script>
+{
+  // PC 프로그램 파일(무설치 zip)은 모두 이 홈페이지 exe 폴더에 있습니다. (구글 드라이브는 쓰지 않음)
+  const fileHref = (a, which) => (a.files && a.files[which]) ? a.files[which] : "";
+  // 버전을 올릴 때는 ver 과 files 의 파일 이름만 바꾸면 됨
+  const pcApps = [
+    { id: "dW_update", ver: "1.1.3", upd: "12-08 dW_PTalk 설치 때 '받은 zip 이 낡았습니다' 로 멈추던 것 수정", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
+      files: { zip: "../exe/dW_update_v1.1.3.zip" },
+      altLabel: "zip 받기 (한꺼번에)",
+      feats: ["받을 폴더 지정(C:\\dW_Series) · zip 자동 압축 해제",
+              "체크해서 한 번에 설치 · 자기 자신도 업데이트",
+              "줄을 더블클릭하면 바로 실행"] },
+    { id: "dW_capture", ver: "1.20.0", upd: "12-07 그린 도형·글씨를 나중에 다시 골라 옮기기·크기·색·글씨 고치기", desc: "화면 캡처 + 간단 페인트 편집",
+      files: { zip: "../exe/dW_capture_v1.20.0.zip" },
+      feats: ["Ctrl+Shift+C 영역 캡처 · 멀티 모니터",
+              "펜·형광펜·화살표·모자이크 · Ctrl+Z 30단계",
+              "복사한 캡처를 [AI 묻기]로 바로 질문"] },
+    { id: "dW_hwPDF", ver: "2.6.0", desc: "PDF·한글(HWP/HWPX) 뷰어 · 편집 · 합치기 · 나누기",
+      files: { zip: "../exe/dW_hwPDF_v2.6.0.zip" },
+      feats: ["PDF 글자 클릭해 바로 수정 · 그림 붙여넣기",
+              "HWP·HWPX 열고 고쳐 HWPX·PDF 저장",
+              "합치기·나누기·회전 · 0.3MB 가벼운 실행 파일"] },
+    { id: "dW_Trans", ver: "1.20.2", upd: "12-08 F8·F9·F10 창마다 원문 보기를 따로 기억·설정", desc: "화면 긁어 즉시 번역 · 선택 글자 번역",
+      files: { zip: "../exe/dW_Trans_v1.20.2.zip" },
+      feats: ["F8 화면 긁어 바로 번역 · F9 고른 글자",
+              "번역 창이 문장에 맞춰 저절로 (최대 740, 그 이상은 스크롤)",
+              "구글·제미나이·DeepL·Groq 엔진 선택"] },
+    { id: "dW_image_edit", ver: "1.7.0", desc: "여러 장 이미지 일괄 편집기",
+      files: { zip: "../exe/dW_image_edit_v1.7.0.zip" },
+      feats: ["회전·크기·밝기·형식 일괄 변환",
+              "결과 미리보기 · 폰 사진 회전 자동 보정",
+              "설정 프리셋 저장·불러오기"] },
+    { id: "dW_viewer", ver: "1.8.0", desc: "가벼운 이미지 뷰어",
+      files: { zip: "../exe/dW_viewer_v1.8.0.zip" },
+      feats: ["폴더 사진 순서대로 넘기기 · GIF 재생",
+              "확대·회전·전체 화면 · 폰 사진 자동 보정",
+              "exe 하나로 동작 · 우클릭 메뉴"] },
+    { id: "dW_PTalk", ver: "1.0.21", upd: "12-08 위쪽 글 읽는 중 새 글이 와도 자동 스크롤 안 함 (아래 [새 글 ↓] 버튼)", desc: "피클과 채팅하듯 지시를 주고받는 PC 메신저 (내 Gmail)",
+      files: { zip: "../exe/dW_PTalk_v1.0.21.zip" },
+      note: "무설치 zip · dW_PTalk_v1.0.21",
+      feats: ["내 Gmail([피클♥])로 지시·답장·사진을 채팅처럼 주고받기",
+              "폰 화면 보기(4자리 번호·와이파이) 및 내 PC 글자·이미지를 폰으로 전송",
+              "위쪽 글 읽는 중엔 자동 스크롤 없이 [새 글 ↓] · 글자 긁어 Ctrl+C 복사"] },
+    { id: "dW_zip", ver: "1.10.6", desc: "압축 프로그램",
+      files: { zip: "../exe/dW_zip_v1.10.6.zip" },
+      feats: ["zip·7z·rar·tar 풀기 · zip·7z·tar 압축",
+              "알집 alz·egg 직접 풀기 · 암호 압축",
+              "암호 찾기 · 우클릭 메뉴"] }
+  ];
+
+  // 안드로이드 앱 — file 은 docs/apk 안의 실제 APK 파일, size 는 표시용
+  // href 를 적으면 그 주소에서 받는다 (dW_Calendar+ 는 공개 저장소에 APK 를 두지 않고 구글 드라이브에서 받는다)
+  const androidApps = [
+    { name: "dW_Eartube VIP", slug: "eartube", icon: "dW_Eartube", ver: "1.1.80", file: "dW_Eartube_v1.1.80.apk", size: "0.52MB",
+      desc: "유튜브 좋아요 목록을 음악처럼 듣는 플레이어",
+      feats: ["광고 차단 · 스폰서 건너뛰기 · 백그라운드 재생",
+              "좋아요 목록만 이전·다음·셔플 · 화질 골라 받기",
+              "음성 검색 · 쇼츠 화면 안 가림 · 자동 업데이트"] },
+    { name: "dW_Calendar+ VIP", slug: "calendar", icon: "dW_Calendar", ver: "1.0.100", file: "dW_Calendar+_v1.0.100.apk", size: "2.6MB",
+      href: "https://drive.usercontent.google.com/download?id=14RtArDSKfVfuNNGjdBsVHvBNOxDIp0Cm&export=download&confirm=t", drive: true,
+      apknote: "APK · 2.6MB · 구글 드라이브 · [무시하고 다운로드]를 한 번 누르면 받아집니다",
+      desc: "일정을 끌어다 옮기는 블록형 캘린더",
+      feats: ["일정을 끌어다 다른 날짜로 바로 옮기기",
+              "구글 캘린더·할 일 양방향 연동",
+              "테마 35종 · 미니 게임 3종"],
+      extra: { href: "../store/", label: "앱 소개 보기" } },
+    { name: "dW_Down", slug: "down", icon: "dW_Down", ver: "1.2.11", file: "dW_Down_v1.2.11.apk", size: "0.23MB",
+      desc: "안드로이드 동영상 다운로더",
+      feats: ["내장 브라우저 영상 감지 (광고 제외 · 숨은 스트림)",
+              "HLS 병합 · AES-128 복호화",
+              "동시 3개 다운로드 · 화면 녹화"] },
+    { name: "dW_Slim", slug: "slim", icon: "dW_Slim", ver: "1.0.5", file: "dW_Slim_v1.0.5.apk", size: "0.29MB",
+      desc: "사진·동영상 용량 줄이기",
+      feats: ["사진 정보(EXIF) 그대로 · 해상도·압축 강도 선택",
+              "예상 용량·절감률 미리보기",
+              "화면 꺼도 백그라운드 압축"] },
+    { name: "dW_Rotation", slug: "rotation", icon: "dW_Rotation", ver: "1.0.14", file: "dW_Rotation_v1.0.14.apk", size: "0.23MB",
+      desc: "한 번에 화면 방향을 바꾸는 회전 도구",
+      feats: ["알림바·빠른 설정 원터치 회전",
+              "폰 흔들어 회전(1~5번) · 강도 조절 · 플로팅 점",
+              "세로↔가로 · 3단계 · 4방향 · 광고 없음"] },
+    { name: "dW_Mirror", slug: "mirror", icon: "dW_Mirror", ver: "1.1.14", file: "dW_Mirror_v1.1.14.apk", size: "0.29MB",
+      desc: "폰 화면을 다른 기기·PC로 보여 주고 조종하는 화면 공유·원격 조종",
+      feats: ["같은 와이파이 자동 직통 · 4자리 번호로 연결",
+              "공유하는 동안 폰 화면이 대기시간으로 꺼지지 않음 (설정에서 끄기)",
+              "화질·FPS는 양쪽에서 바로 맞춤 · PC Enter 로 피클·카톡 전송(하단 탭 오클릭 없이)"],
+      extra: { href: "../exe/dW_Mirror_v1.1.9.zip", label: "Windows(zip·무설치) 받기" } }
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const pcIcon = a => `<img src="../icons/${a.id}.png?v=7" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
+  const apkHref = a => a.href ? a.href : "../apk/" + encodeURIComponent(a.file);
+
+  const pcShelf = () => pcApps.map(a => `<a href="#${a.id}"><span class="ic">${pcIcon(a)}${a.upd ? '<span class="tag">UPDATE</span>' : ''}</span><span>${esc(a.id)}</span></a>`).join('');
+  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="../icons/${a.icon}.png?v=7" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
+
+  const renderPc = () => {
+    document.getElementById('listPc').innerHTML = pcApps.map(a => `
+      <article class="card${a.upd ? ' is-upd' : ''}" id="${a.id}">
+        ${pcIcon(a)}
+        <div><h3>${a.id}<span class="ver">v${esc(a.ver)}</span>${a.upd ? '<span class="upd">UPDATE</span>' : ''}</h3>
+          ${a.upd ? `<p class="updnote">${esc(a.upd)}</p>` : ''}
+          <p>${esc(a.desc)}</p>
+          <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+          ${a.hist && a.hist.length ? `<details class="hist"><summary>업데이트 내역 전체 보기 (${a.hist.length}건)</summary><ol>${a.hist.map(h => { const i = h.indexOf('\n'); return `<li><b>${esc(i < 0 ? h : h.slice(0, i))}</b><pre>${esc(i < 0 ? '' : h.slice(i + 1))}</pre></li>`; }).join('')}</ol></details>` : ''}
+        </div>
+        <div class="act">
+          <a class="dl" href="${fileHref(a, 'zip')}">${esc(a.altLabel || 'zip 받기 (설치 없이)')}</a>
+          <div class="note">${esc(a.note || ('무설치 zip · ' + a.id + '_v' + a.ver))}</div>
+        </div>
+      </article>`).join('');
+  };
+
+  const renderAnd = () => {
+    document.getElementById('listAndroid').innerHTML = androidApps.map(a => `
+      <article class="card" id="a-${a.slug}">
+        <img src="../icons/${a.icon}.png?v=7" alt="${esc(a.name)} 아이콘" width="128" height="128">
+        <div><h3>${esc(a.name)}<span class="ver">v${esc(a.ver)}</span><span class="chip">APK</span></h3>
+          <p>${esc(a.desc)}</p>
+          <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
+        </div>
+        <div class="act">
+          <a class="dl" href="${apkHref(a)}"${a.drive ? ' target="_blank" rel="noopener"' : ' download'}>APK 다운로드</a>
+          ${a.extra ? `<a class="dl ghost" href="${a.extra.href}">${esc(a.extra.label)}</a>` : ''}
+          <div class="apknote">${esc(a.apknote || ('APK · ' + a.size + ' · 안드로이드'))}</div>
+        </div>
+      </article>`).join('');
+  };
+
+  document.getElementById('shelfPc').innerHTML = pcShelf();
+  document.getElementById('shelfAndroid').innerHTML = andShelf();
+  renderPc();
+  renderAnd();
+
+  fetch('../hist.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    pcApps.forEach(a => { if (d[a.id]) a.hist = d[a.id]; });
+    renderPc();
+  }).catch(() => {});
+
+  // 시리즈 전환 바: 지금 보고 있는 섹션 표시
+  const navPc = document.getElementById('navPc');
+  const navAnd = document.getElementById('navAndroid');
+  const secPc = document.getElementById('pc');
+  const secAnd = document.getElementById('android');
+  const mark = id => {
+    navPc.classList.toggle('is-on', id === 'pc');
+    navAnd.classList.toggle('is-on', id === 'android');
+  };
+  // 지금 화면에 걸쳐 있는 시리즈를 전환 바에 표시
+  let ticking = false;
+  const spy = () => {
+    ticking = false;
+    const line = window.innerHeight * 0.35;
+    let cur = null;
+    if (secPc.getBoundingClientRect().top <= line) cur = 'pc';
+    if (secAnd.getBoundingClientRect().top <= line) cur = 'android';
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) cur = 'android';
+    mark(cur);
+  };
+  const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(spy); } };
+  window.addEventListener('scroll', onScroll, {passive: true});
+  window.addEventListener('resize', onScroll);
+  window.addEventListener('load', spy);
+  spy();
+
+  // 비밀 문: 맨 위 제목 'dW 시리즈'를 1.5초 안에 세 번 누르면 dW_users 받기 창이 열립니다.
+  // 겉으로는 그냥 글자라 커서도 포인터로 바꾸지 않습니다. 목록에는 dW_users 를 노출하지 않습니다.
+  const SECRET_USERS = { ver: "1.4.3", zip: "../exe/dW_users_v1.4.3.zip",
+                         apk: "../apk/dW_users_v1.0.2.apk", apkVer: "1.0.2" };
+  (() => {
+    const title = document.querySelector('header .hero h1');
+    if (!title) return;
+    title.style.cursor = 'text';
+
+    const ICON_WIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>';
+    const ICON_AND = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>';
+
+    function close() {
+      const back = document.getElementById('dwSecret');
+      if (back) back.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    function open() {
+      let back = document.getElementById('dwSecret');
+      if (!back) {
+        back = document.createElement('div');
+        back.id = 'dwSecret';
+        back.className = 'sm-back';
+        back.innerHTML = `
+          <div class="sm-card" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+            <button class="sm-x" type="button" aria-label="닫기">&times;</button>
+            <h3 id="smTitle">dW_users 받기</h3>
+            <p class="sm-sub">쓰시는 기기를 고르세요. 같은 사용 현황 표를 보여 줍니다.</p>
+            <a class="sm-btn" href="${SECRET_USERS.zip}">
+              ${ICON_WIN}<span><b>Windows용</b><small>dW_users v${SECRET_USERS.ver} · 무설치 zip</small></span>
+            </a>
+            <a class="sm-btn" href="${SECRET_USERS.apk}" download>
+              ${ICON_AND}<span><b>Android용</b><small>dW_users v${SECRET_USERS.apkVer} · APK</small></span>
+            </a>
+            <p class="sm-note">Android 는 받은 APK 를 눌러 설치해 주세요(출처를 알 수 없는 앱 허용).<br>
+            PC 프로그램 8종의 버전 현황만 보여 줍니다.</p>
+          </div>`;
+        document.body.appendChild(back);
+        back.addEventListener('click', e => { if (e.target === back) close(); });
+        back.querySelector('.sm-x').addEventListener('click', close);
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+      }
+      back.hidden = false;
+      document.body.style.overflow = 'hidden';
+      const first = back.querySelector('.sm-btn');
+      if (first) first.focus({ preventScroll: true });
+    }
+
+    let hits = [], lockUntil = 0;
+    title.addEventListener('click', () => {
+      const now = Date.now();
+      if (now < lockUntil) return;
+      hits = hits.filter(t => now - t <= 1500);
+      hits.push(now);
+      if (hits.length >= 3) {
+        hits = [];
+        lockUntil = now + 1500;
+        open();
+      }
+    });
+  })();
+}
+</script>
+</body>
+</html>
