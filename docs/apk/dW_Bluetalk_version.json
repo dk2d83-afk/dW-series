@@ -1,12 +1,12 @@
 {
   "app": "dW_Bluetalk",
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkName": "dW_Bluetalk_v1.0.3.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Bluetalk_v1.0.3.apk",
-  "md5": "34256f6733cf8527ddbc888b70018de3",
-  "size": 3255885,
-  "notes": "움직이는 이모티콘 24종 · 내 프로필 사진 · 500MB까지 전송(그보다 크면 내 드라이브 링크)",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkName": "dW_Bluetalk_v1.0.4.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Bluetalk_v1.0.4.apk",
+  "md5": "e61ebc55afdf2e2f7928f26cbf3c816f",
+  "size": 3259981,
+  "notes": "대화 검색 · 방 이름·비밀번호 최소 4자 · 최근 방을 위로 · 업데이트 확인 주기",
   "maker": "도희아빠",
   "updated": "2026-12-09"
 }

@@ -305,6 +305,11 @@ footer a{color:#c9d2e6}
       feats: ["폴더 사진 순서대로 넘기기 · GIF 재생",
               "확대·회전·전체 화면 · 폰 사진 자동 보정",
               "exe 하나로 동작 · 우클릭 메뉴"] },
+    { id: "dW_Bluetalk", ver: "1.0.0", upd: "12-09 PC 판 첫 배포 — 안드로이드 v1.0.4 와 같은 방 · 대화 검색 · 방 이름·비밀번호 4자",
+      desc: "방 이름과 비밀번호만으로 들어가는 실시간 대화방 (Windows)",
+      files: { zip: "exe/dW_Bluetalk_v1.0.0_pc.zip" },
+      note: "무설치 zip · dW_Bluetalk_v1.0.0",
+      feats: ["폰과 같은 방에서 글·사진·파일·이모티콘", "대화 검색 · 움직이는 이모티콘 24종 · 내 사진 스티커", "500MB 넘으면 내 구글 드라이브 링크로 · 앱 안 자동 업데이트"] },
     { id: "dW_PTalk", ver: "1.0.26", upd: "12-08 같은 답장이 두 번 그려지던 문제 재수정 · 말풍선을 지운 뒤 보던 자리 유지", desc: "피클과 채팅하듯 지시를 주고받는 PC 메신저 (내 Gmail)",
       files: { zip: "../exe/dW_PTalk_v1.0.26.zip" },
       note: "무설치 zip · dW_PTalk_v1.0.26",
@@ -357,12 +362,13 @@ footer a{color:#c9d2e6}
               "PC [폰 액정] 단추 — 폰 액정만 어둡게, 보는 화면은 밝게",
               "피클 등에서 폰 전송·키보드 타이핑 안 되던 문제 수정"],
       extra: { href: "../exe/dW_Mirror_v1.1.9.zip", label: "Windows(zip·무설치) 받기" } },
-    { name: "dW_Bluetalk", slug: "bluetalk", icon: "dW_Bluetalk", ver: "1.0.3", file: "dW_Bluetalk_v1.0.3.apk", size: "3.1MB",
-      desc: "방 아이디와 비밀번호만으로 들어가는 실시간 대화방",
-      feats: ["움직이는 이모티콘 24종(카톡처럼 4열) · 내 사진 스티커",
-              "내 프로필 사진·배경색이 말풍선 옆에 함께 보임",
-              "500MB까지 바로 전송 · 그보다 크면 내 구글 드라이브 링크로",
-              "서버 주소는 ⚙️ 설정으로 · 최근 방은 목록 창에서 · 끊기면 \"다시 연결 중…\""] }
+    { name: "dW_Bluetalk", slug: "bluetalk", icon: "dW_Bluetalk", ver: "1.0.4", file: "dW_Bluetalk_v1.0.4.apk", size: "3.1MB",
+      desc: "방 이름과 비밀번호만으로 들어가는 실시간 대화방 — 폰과 PC가 같은 방에서",
+      feats: ["대화 검색(🔍 1/N · 이전/다음) · 최근 방은 방 이름 칸 위로",
+              "방 이름·비밀번호 최소 4자 (예전 짧은 방은 최근 방에서 그대로)",
+              "움직이는 이모티콘 24종 · 내 프로필 사진 · 500MB/드라이브",
+              "⚙️ 설정에 업데이트 확인 주기와 간단한 업데이트 내역"],
+      extra: { href: "../exe/dW_Bluetalk_v1.0.0_pc.zip", label: "Windows(zip·무설치) 받기" } }
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
