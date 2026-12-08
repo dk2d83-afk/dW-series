@@ -18,12 +18,14 @@ const { WebSocketServer } = require('ws');
 
 const { RoomStore, normalizeNick } = require('./lib/rooms');
 const { FileStore } = require('./lib/files');
+const { AvatarStore, normalizeAvatar, isImageMime } = require('./lib/avatars');
 
-const VERSION = '1.0.0';
+const VERSION = '1.0.3';
 const APP = 'dW_Bluetalk';
 const PORT = parseInt(process.env.PORT || '8080', 10);
 const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
 const FILE_DIR = process.env.FILE_DIR || path.join(DATA_DIR, 'files');
+const AVATAR_DIR = process.env.AVATAR_DIR || path.join(DATA_DIR, 'avatars');
 
 const MAX_TEXT = 8000;
 const HISTORY_MAX = 300;
@@ -34,12 +36,18 @@ const MSG_WINDOW_MS = 10000;
 const TOKEN_TTL_MS = 12 * 3600 * 1000;
 const IDLE_ROOM_MS = 30 * 24 * 3600 * 1000;
 const MAX_ROOMS = 500;
+const MAX_AVATAR_BYTES = parseInt(process.env.MAX_AVATAR_KB || '256', 10) * 1024;
 
 const rooms = new RoomStore(path.join(DATA_DIR, 'rooms.json'));
 const files = new FileStore({
   dir: FILE_DIR,
-  maxBytes: parseInt(process.env.MAX_FILE_MB || '200', 10) * 1024 * 1024,
+  maxBytes: parseInt(process.env.MAX_FILE_MB || '500', 10) * 1024 * 1024,
   ttlMs: parseFloat(process.env.FILE_TTL_HOURS || '24') * 3600 * 1000,
+});
+const avatars = new AvatarStore({
+  dir: AVATAR_DIR,
+  maxBytes: MAX_AVATAR_BYTES,
+  ttlMs: parseFloat(process.env.AVATAR_TTL_DAYS || '30') * 24 * 3600 * 1000,
 });
 
 // ─────────────────────────────────────────────────────────── 방
@@ -81,7 +89,7 @@ class Room {
 
   memberList() {
     const out = [];
-    for (const c of this.clients) out.push({ id: c.id, nick: c.nick });
+    for (const c of this.clients) out.push({ id: c.id, nick: c.nick, av: c.av });
     return out;
   }
 }
@@ -117,10 +125,12 @@ function checkToken(token) {
 let clientSeq = 0;
 
 class Client {
-  constructor(ws, room, nick) {
+  constructor(ws, room, nick, av) {
     this.ws = ws;
     this.room = room;
     this.nick = nick;
+    /** 프로필 — '' 이면 예전 앱(c0~c7 색)이나 사진 없음, 'a…' 이면 올린 사진 */
+    this.av = normalizeAvatar(av);
     this.id = 'c' + (++clientSeq).toString(36) + crypto.randomBytes(2).toString('hex');
     this.hits = [];
     this.alive = true;
@@ -219,6 +229,71 @@ function handleDownload(req, res, url, id) {
   stream.pipe(res);
 }
 
+// ─────────────────────────────────────────────────────────── 프로필 사진 (v1.0.3)
+/** 요청 본문을 크기 상한까지 모읍니다(프로필 사진은 작아서 메모리에 받아도 됩니다). */
+function readSmallBody(req, max) {
+  return new Promise((resolve, reject) => {
+    const chunks = [];
+    let size = 0;
+    req.on('data', (d) => {
+      size += d.length;
+      if (size > max) {
+        const e = new Error('프로필 사진이 너무 큽니다. ' + Math.floor(max / 1024) + 'KB까지 됩니다.');
+        e.code = 'too_large';
+        try { req.destroy(); } catch (_) { }
+        reject(e);
+        return;
+      }
+      chunks.push(d);
+    });
+    req.on('end', () => resolve(Buffer.concat(chunks)));
+    req.on('error', reject);
+  });
+}
+
+async function handleAvatarUpload(req, res, url) {
+  const room = checkToken(readToken(req, url));
+  if (!room) return sendJson(res, 401, { ok: false, error: '입장 정보가 만료되었습니다. 대화방에 다시 들어가 주세요.' });
+  const declared = parseInt(req.headers['content-length'] || '0', 10);
+  if (declared > MAX_AVATAR_BYTES) {
+    return sendJson(res, 413, { ok: false, error: '프로필 사진이 너무 큽니다. ' + Math.floor(MAX_AVATAR_BYTES / 1024) + 'KB까지 됩니다.' });
+  }
+  let buf;
+  try {
+    buf = await readSmallBody(req, MAX_AVATAR_BYTES);
+  } catch (e) {
+    return sendJson(res, 413, { ok: false, error: e.message });
+  }
+  const mime = String(req.headers['content-type'] || '').split(';')[0].trim();
+  if (!isImageMime(mime, buf)) {
+    return sendJson(res, 415, { ok: false, error: '사진(JPEG·PNG·WebP)만 프로필로 올릴 수 있습니다.' });
+  }
+  try {
+    const meta = avatars.save(buf, { room, mime });
+    return sendJson(res, 200, { ok: true, avatar: 'a' + meta.id, size: meta.size, mime: meta.mime });
+  } catch (e) {
+    const code = e.code === 'too_large' ? 413 : 500;
+    return sendJson(res, code, { ok: false, error: e.message || '프로필 사진을 저장하지 못했습니다.' });
+  }
+}
+
+function handleAvatarDownload(req, res, url, id) {
+  const room = checkToken(readToken(req, url));
+  if (!room) return sendJson(res, 401, { ok: false, error: '입장 정보가 만료되었습니다. 대화방에 다시 들어가 주세요.' });
+  const meta = avatars.get(id);
+  if (!meta || meta.room !== room) return sendJson(res, 404, { ok: false, error: '프로필 사진이 없습니다.' }); 
+  let st;
+  try { st = fs.statSync(avatars.pathOf(id)); } catch (_) { return sendJson(res, 404, { ok: false, error: '프로필 사진이 없습니다.' }); }
+  res.writeHead(200, {
+    'Content-Type': meta.mime || 'application/octet-stream',
+    'Content-Length': st.size,
+    'Cache-Control': 'private, max-age=86400',
+  });
+  const stream = fs.createReadStream(avatars.pathOf(id));
+  stream.on('error', () => { try { res.destroy(); } catch (_) { } });
+  stream.pipe(res);
+}
+
 const STATUS_HTML = `<!doctype html><html lang="ko"><meta charset="utf-8">
 <title>dW_Bluetalk 중계 서버</title>
 <style>body{font-family:system-ui,-apple-system,'Malgun Gothic',sans-serif;background:#0f172a;color:#e8f1ff;margin:0;padding:40px}
@@ -228,7 +303,7 @@ b{color:#39d3c0}code{background:#0d1729;padding:2px 6px;border-radius:6px}</styl
 <div class=card><h1>dW_Bluetalk 중계 서버 <b>v${VERSION}</b></h1>
 <small>제작자 도희아빠 · 안드로이드 앱 전용 실시간 채팅 중계</small>
 <p>서버가 살아 있습니다. 앱의 <b>[서버 주소]</b> 칸에 이 주소를 그대로 넣으세요.</p>
-<p><code>GET /health</code> 상태 · <code>WS /ws</code> 대화 · <code>POST /f</code> 파일</p>
+<p><code>GET /health</code> 상태 · <code>WS /ws</code> 대화 · <code>POST /f</code> 파일 · <code>POST /a</code> 프로필 사진</p>
 <p id=st></p></div>
 <script>fetch('/health').then(r=>r.json()).then(j=>{document.getElementById('st').textContent=
 '방 '+j.rooms+'개 · 접속 '+j.clients+'명 · 파일 '+j.files+'개';}).catch(()=>{})</script>`;
@@ -246,14 +321,24 @@ const server = http.createServer((req, res) => {
   if (req.method === 'GET' && p === '/health') {
     return sendJson(res, 200, {
       ok: true, app: APP, version: VERSION, rooms: live.size, clients: totalClients(),
-      files: files.stats().files, bytes: files.stats().bytes, uptime: Math.round(process.uptime()),
+      files: files.stats().files, bytes: files.stats().bytes,
+      avatars: avatars.stats().avatars, uptime: Math.round(process.uptime()),
+      maxFileMB: Math.floor(files.maxBytes / (1024 * 1024)),
+      features: ['profile', 'avatar'],
     });
   }
   if (req.method === 'GET' && p === '/version.json') {
-    return sendJson(res, 200, { app: APP, relay: 'dw-bluetalk-relay', version: VERSION, author: '도희아빠' });
+    return sendJson(res, 200, { app: APP, relay: 'dw-bluetalk-relay', version: VERSION, author: '도희아빠', features: ['profile', 'avatar'] });
   }
   if ((req.method === 'POST' || req.method === 'PUT') && p === '/f') {
     return handleUpload(req, res, url).catch(() => sendJson(res, 500, { ok: false, error: 'upload failed' }));
+  }
+  if ((req.method === 'POST' || req.method === 'PUT') && p === '/a') {
+    return handleAvatarUpload(req, res, url).catch(() => sendJson(res, 500, { ok: false, error: 'avatar upload failed' }));
+  }
+  const am = p.match(/^\/a\/([0-9a-f]{24})$/);
+  if (req.method === 'GET' && am) {
+    return handleAvatarDownload(req, res, url, am[1]);
   }
   const m = p.match(/^\/f\/([0-9a-f]{24})$/);
   if ((req.method === 'GET' || req.method === 'HEAD') && m) {
@@ -296,6 +381,7 @@ server.on('upgrade', (req, socket, head) => {
   const roomIdRaw = url.searchParams.get('room') || '';
   const pass = url.searchParams.get('pass') || '';
   const nick = normalizeNick(url.searchParams.get('nick') || '');
+  const av = normalizeAvatar(url.searchParams.get('av') || '');
 
   if (!nick) return rejectUpgrade(socket, 400, { ok: false, error: '내 닉네임을 입력해 주세요.' });
   if (totalClients() >= MAX_TOTAL_CLIENTS) return rejectUpgrade(socket, 503, { ok: false, error: '지금 접속자가 너무 많습니다. 잠시 뒤 다시 시도해 주세요.' });
@@ -308,14 +394,14 @@ server.on('upgrade', (req, socket, head) => {
   if (room.clients.size >= MAX_ROOM_CLIENTS) return rejectUpgrade(socket, 503, { ok: false, error: '이 방의 접속자가 가득 찼습니다.' });
 
   wss.handleUpgrade(req, socket, head, (ws) => {
-    const client = new Client(ws, room, nick);
+    const client = new Client(ws, room, nick, av);
     room.clients.add(client);
     ws.isAlive = true;
     ws.on('pong', () => { ws.isAlive = true; });
 
     client.send({
       t: 'welcome',
-      me: { id: client.id, nick: client.nick },
+      me: { id: client.id, nick: client.nick, av: client.av },
       room: roomId,
       roomCreated: joined.created,
       token: issueToken(roomId),
@@ -323,7 +409,7 @@ server.on('upgrade', (req, socket, head) => {
       maxFileMB: Math.floor(files.maxBytes / (1024 * 1024)),
       history: room.history,
       members: room.memberList(),
-      server: { app: APP, version: VERSION },
+      server: { app: APP, version: VERSION, features: ['profile', 'avatar'] },
       ts: Date.now(),
     });
     room.broadcast({ t: 'presence', count: room.clients.size, members: room.memberList() });
@@ -351,7 +437,7 @@ server.on('upgrade', (req, socket, head) => {
           const m = room.addMessage({
             t: 'msg', id: newMessageId(), kind: 'file', text,
             file: { id: meta.id, name: meta.name, size: meta.size, mime: meta.mime, sha256: meta.sha256, url: '/f/' + meta.id },
-            nick: client.nick, cid: client.id, ts: Date.now(),
+            nick: client.nick, cid: client.id, av: client.av, ts: Date.now(),
           });
           room.broadcast(m);
           return;
@@ -359,7 +445,7 @@ server.on('upgrade', (req, socket, head) => {
 
         text = text.trim();
         if (!text) return;
-        const m = room.addMessage({ t: 'msg', id: newMessageId(), kind: 'text', text, nick: client.nick, cid: client.id, ts: Date.now() });
+        const m = room.addMessage({ t: 'msg', id: newMessageId(), kind: 'text', text, nick: client.nick, cid: client.id, av: client.av, ts: Date.now() });
         room.broadcast(m);
         return;
       }
@@ -370,6 +456,20 @@ server.on('upgrade', (req, socket, head) => {
         if (!id) return;
         const gone = room.deleteMessage(id);
         if (gone) room.broadcast({ t: 'del', id, by: client.nick, cid: client.id });
+        return;
+      }
+
+      if (msg.t === 'profile') {
+        // 프로필 사진(c0~c7 색 · a… 올린 사진)을 바꿉니다. 사진은 이 방 사람만 볼 수 있습니다.
+        const next = normalizeAvatar(msg.av || '');
+        if (!next) { client.send({ t: 'error', error: '프로필 정보를 알아볼 수 없습니다.' }); return; }
+        if (next.charAt(0) === 'a') {
+          const meta = avatars.get(next.slice(1));
+          if (!meta || meta.room !== roomId) { client.send({ t: 'error', error: '프로필 사진을 찾을 수 없습니다. 다시 올려 주세요.' }); return; }
+        }
+        client.av = next;
+        room.broadcast({ t: 'prof', cid: client.id, nick: client.nick, av: client.av });
+        room.broadcast({ t: 'presence', count: room.clients.size, members: room.memberList() });
         return;
       }
 
@@ -398,6 +498,8 @@ const sweeper = setInterval(() => {
   for (const [t, v] of tokens) if (v.exp < Date.now()) tokens.delete(t);
   const n = files.cleanup();
   if (n) console.log('[files] ttl removed ' + n);
+  const na = avatars.cleanup();
+  if (na) console.log('[avatars] ttl removed ' + na);
 
   // 오래 조용한 방은 메모리에서 닫습니다(비밀번호는 rooms.json 에 남습니다).
   const now = Date.now();
@@ -444,4 +546,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { server, rooms, files, live, VERSION };
+module.exports = { server, rooms, files, avatars, live, VERSION };

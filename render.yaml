@@ -14,6 +14,6 @@ services:
       - key: NODE_VERSION
         value: "22"
       - key: MAX_FILE_MB
-        value: "200"
+        value: "500"
       - key: FILE_TTL_HOURS
         value: "24"

@@ -96,10 +96,11 @@ test('health 와 version.json 이 서버 정보를 알려 준다', async () => {
   const h = await (await fetch(BASE + '/health')).json();
   assert.equal(h.ok, true);
   assert.equal(h.app, 'dW_Bluetalk');
-  assert.equal(h.version, '1.0.0');
+  assert.equal(h.version, '1.0.3');
   const v = await (await fetch(BASE + '/version.json')).json();
   assert.equal(v.relay, 'dw-bluetalk-relay');
   assert.equal(v.author, '도희아빠');
+  assert.ok(Array.isArray(v.features) && v.features.includes('avatar'));
   const page = await (await fetch(BASE + '/')).text();
   assert.match(page, /dW_Bluetalk/);
 });
@@ -307,4 +308,107 @@ test('업로드한 파일이 목록에 남아 있고(ping/pong) 연결이 살아
   const pong = await a.wait(x => x.t === 'pong');
   assert.ok(pong.ts > 0);
   await a.close();
+});
+
+
+// ─────────────────────────────────────────────── 8. 프로필 (v1.0.3)
+const PNG_1PX = Buffer.from(
+  'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
+  'base64');
+
+function joinWith(room, pass, nick, av) {
+  const url = WS() + '/ws?room=' + encodeURIComponent(room) + '&pass=' + encodeURIComponent(pass)
+    + '&nick=' + encodeURIComponent(nick) + '&v=1.0.3' + (av ? '&av=' + encodeURIComponent(av) : '');
+  const ws = new WebSocket(url);
+  const box = { ws, msgs: [], welcome: null, waiters: [] };
+  ws.on('message', (data) => {
+    let m;
+    try { m = JSON.parse(data.toString()); } catch (_) { return; }
+    if (m.t === 'welcome') box.welcome = m;
+    box.msgs.push(m);
+    for (const w of [...box.waiters]) {
+      if (w.pred(m)) { box.waiters.splice(box.waiters.indexOf(w), 1); w.resolve(m); }
+    }
+  });
+  box.wait = (pred, ms) => new Promise((resolve, reject) => {
+    const found = box.msgs.find(pred);
+    if (found) return resolve(found);
+    const w = { pred, resolve };
+    box.waiters.push(w);
+    setTimeout(() => {
+      const i = box.waiters.indexOf(w);
+      if (i >= 0) box.waiters.splice(i, 1);
+      reject(new Error('시간 초과: ' + pred.toString()));
+    }, ms || 4000);
+  });
+  box.ready = () => (box.welcome ? Promise.resolve(box.welcome) : box.wait(m => m.t === 'welcome', 5000));
+  box.close = () => new Promise(r => { ws.once('close', r); ws.close(); });
+  return box;
+}
+
+test('프로필 색 아바타 — welcome·글·접속 인원에 함께 실린다', async () => {
+  const a = joinWith('프로필방', 'p', '나', 'c3');
+  const w = await a.ready();
+  assert.equal(w.me.av, 'c3');
+  assert.equal(w.members.find(m => m.id === w.me.id).av, 'c3');
+  a.ws.send(JSON.stringify({ t: 'say', text: '프로필 색 테스트' }));
+  const m = await a.wait(x => x.t === 'msg' && x.text === '프로필 색 테스트');
+  assert.equal(m.av, 'c3');
+  await a.close();
+});
+
+test('프로필 사진 — 올리고, 방 사람은 내려받고, 다른 방은 못 본다', async () => {
+  const a = joinWith('사진방', 'p', '나');
+  const w = await a.ready();
+  const b = joinWith('사진방', 'p', '너');
+  await b.ready();
+  const c = joinWith('다른사진방', 'q', '남');
+  const wc = await c.ready();
+
+  const up = await post(BASE + '/a?t=' + w.token, PNG_1PX, { 'Content-Type': 'image/png' });
+  assert.equal(up.status, 200);
+  const body = await up.json();
+  assert.equal(body.ok, true);
+  assert.match(body.avatar, /^a[0-9a-f]{24}$/);
+
+  a.ws.send(JSON.stringify({ t: 'profile', av: body.avatar }));
+  const prof = await b.wait(x => x.t === 'prof' && x.av === body.avatar);
+  assert.equal(prof.cid, w.me.id);
+
+  a.ws.send(JSON.stringify({ t: 'say', text: '사진 프로필로 보낸 글' }));
+  const m = await b.wait(x => x.t === 'msg' && x.text === '사진 프로필로 보낸 글');
+  assert.equal(m.av, body.avatar);
+
+  const id = body.avatar.slice(1);
+  const mine = await fetch(BASE + '/a/' + id + '?t=' + w.token);
+  assert.equal(mine.status, 200);
+  assert.equal(mine.headers.get('content-type'), 'image/png');
+  const bytes = Buffer.from(await mine.arrayBuffer());
+  assert.equal(bytes.length, PNG_1PX.length);
+
+  const other = await fetch(BASE + '/a/' + id + '?t=' + wc.token);
+  assert.equal(other.status, 404);
+  const open = await fetch(BASE + '/a/' + id);
+  assert.equal(open.status, 401);
+  const notImage = await post(BASE + '/a?t=' + w.token, Buffer.from('not an image'), { 'Content-Type': 'text/plain' });
+  assert.equal(notImage.status, 415);
+
+  await a.close(); await b.close(); await c.close();
+});
+
+test('예전 앱(v1.0.1·v1.0.2)과도 함께 쓸 수 있다 — 프로필 없이 들어와도 글이 오간다', async () => {
+  const old = joinWith('옛앱방', 'p', '옛날앱');
+  const w = await old.ready();
+  assert.equal(w.me.av, '');
+  assert.ok(Array.isArray(w.server.features) && w.server.features.includes('avatar'));
+  const nw = joinWith('옛앱방', 'p', '새앱', 'c1');
+  await nw.ready();
+  old.ws.send(JSON.stringify({ t: 'say', text: '옛 앱이 보낸 글' }));
+  const got = await nw.wait(x => x.t === 'msg' && x.text === '옛 앱이 보낸 글');
+  assert.equal(got.av, '');
+  nw.ws.send(JSON.stringify({ t: 'say', text: '새 앱이 보낸 글' }));
+  const back = await old.wait(x => x.t === 'msg' && x.text === '새 앱이 보낸 글');
+  assert.equal(back.nick, '새앱');           // 모르는 필드(av)가 있어도 예전 앱은 그냥 읽는다
+  assert.equal(back.av, 'c1');
+  await old.close(); await nw.close();
 });
