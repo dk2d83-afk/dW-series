@@ -307,7 +307,7 @@ footer a{color:#c9d2e6}
       </ul></div>
       <div><b>개인정보 · 데이터</b><ul>
         <li>프로그램은 이름·연락처를 따로 입력받지 않습니다. 구글 연동은 본인 계정 로그인으로만 이뤄집니다.</li>
-        <li>새 버전 확인 때 버전 정보만 읽습니다. PC 프로그램의 사용 현황은 프로그램 이름·버전만 익명으로 집계하며, dW_users 에서 볼 수 있습니다.</li>
+        <li>새 버전 확인 때 버전 정보만 읽습니다. PC 프로그램의 사용 현황은 프로그램 이름·버전만 익명으로 집계합니다.</li>
         <li>dW_Trans: 번역할 글자·그림은 사용자가 고른 번역 서비스로 전송됩니다.</li>
         <li>dW_hwPDF: 처음 실행할 때 PDF 엔진을 한 번 내려받습니다.</li>
         <li>dW_Slim: 사진·동영상은 기기 안에서만 처리하고 밖으로 보내지 않습니다.</li>
@@ -422,68 +422,6 @@ footer a{color:#c9d2e6}
   window.addEventListener('load', spy);
   spy();
 
-  // 비밀 문: 맨 위 제목 'dW 시리즈'를 1.5초 안에 세 번 누르면 dW_users 받기 창이 열립니다.
-  // 겉으로는 그냥 글자라 커서도 포인터로 바꾸지 않습니다. 목록에는 dW_users 를 노출하지 않습니다.
-  const SECRET_USERS = { ver: "1.4.3", zip: "exe/dW_users_v1.4.3.zip",
-                         apk: "apk/dW_users_v1.0.2.apk", apkVer: "1.0.2" };
-  (() => {
-    const title = document.querySelector('header .hero h1');
-    if (!title) return;
-    title.style.cursor = 'text';
-
-    const ICON_WIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>';
-    const ICON_AND = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>';
-
-    function close() {
-      const back = document.getElementById('dwSecret');
-      if (back) back.hidden = true;
-      document.body.style.overflow = '';
-    }
-
-    function open() {
-      let back = document.getElementById('dwSecret');
-      if (!back) {
-        back = document.createElement('div');
-        back.id = 'dwSecret';
-        back.className = 'sm-back';
-        back.innerHTML = `
-          <div class="sm-card" role="dialog" aria-modal="true" aria-labelledby="smTitle">
-            <button class="sm-x" type="button" aria-label="닫기">&times;</button>
-            <h3 id="smTitle">dW_users 받기</h3>
-            <p class="sm-sub">쓰시는 기기를 고르세요. 같은 사용 현황 표를 보여 줍니다.</p>
-            <a class="sm-btn" href="${SECRET_USERS.zip}">
-              ${ICON_WIN}<span><b>Windows용</b><small>dW_users v${SECRET_USERS.ver} · 무설치 zip</small></span>
-            </a>
-            <a class="sm-btn" href="${SECRET_USERS.apk}" download>
-              ${ICON_AND}<span><b>Android용</b><small>dW_users v${SECRET_USERS.apkVer} · APK</small></span>
-            </a>
-            <p class="sm-note">Android 는 받은 APK 를 눌러 설치해 주세요(출처를 알 수 없는 앱 허용).<br>
-            PC 프로그램 7종의 버전 현황만 보여 줍니다.</p>
-          </div>`;
-        document.body.appendChild(back);
-        back.addEventListener('click', e => { if (e.target === back) close(); });
-        back.querySelector('.sm-x').addEventListener('click', close);
-        document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-      }
-      back.hidden = false;
-      document.body.style.overflow = 'hidden';
-      const first = back.querySelector('.sm-btn');
-      if (first) first.focus({ preventScroll: true });
-    }
-
-    let hits = [], lockUntil = 0;
-    title.addEventListener('click', () => {
-      const now = Date.now();
-      if (now < lockUntil) return;
-      hits = hits.filter(t => now - t <= 1500);
-      hits.push(now);
-      if (hits.length >= 3) {
-        hits = [];
-        lockUntil = now + 1500;
-        open();
-      }
-    });
-  })();
 }
 </script>
 </body>

@@ -1,1 +1,1 @@
-dW_version capture=1.20.0 hwpdf=2.6.0 pdf=2.6.0 trans=1.20.2 image_edit=1.7.0 viewer=1.8.0 zip=1.10.6 update=1.1.3 users=1.4.3 ptalk=1.0.23 pickle=1.0.23
+dW_version capture=1.20.0 hwpdf=2.6.0 pdf=2.6.0 trans=1.20.2 image_edit=1.7.0 viewer=1.8.0 zip=1.10.6 update=1.1.4 ptalk=1.0.23 pickle=1.0.23

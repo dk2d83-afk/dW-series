@@ -7,10 +7,9 @@
     "image_edit": "1.7.0",
     "viewer": "1.8.0",
     "zip": "1.10.6",
-    "update": "1.1.3",
+    "update": "1.1.4",
     "ptalk": "1.0.23",
     "pickle": "1.0.23",
-    "users": "1.4.3",
     "mirror": "1.1.9"
   },
   "android": {
