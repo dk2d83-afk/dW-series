@@ -366,11 +366,14 @@ footer a{color:#c9d2e6}
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const pcIcon = a => `<img src="../icons/${a.id}.png?v=7" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
+  // 아이콘을 바꾼 앱만 캐시를 새로 받게 (v1.0.15 dW_Rotation 둥근 모서리 + dW 알약)
+  const ICON_V = { dW_Rotation: 8 };
+  const icv = k => (ICON_V[k] || 7);
+  const pcIcon = a => `<img src="../icons/${a.id}.png?v=${icv(a.id)}" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
   const apkHref = a => a.href ? a.href : "../apk/" + encodeURIComponent(a.file);
 
   const pcShelf = () => pcApps.map(a => `<a href="#${a.id}"><span class="ic">${pcIcon(a)}${a.upd ? '<span class="tag">UPDATE</span>' : ''}</span><span>${esc(a.id)}</span></a>`).join('');
-  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="../icons/${a.icon}.png?v=7" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
+  const andShelf = () => androidApps.map(a => `<a href="#a-${a.slug}"><span class="ic"><img src="../icons/${a.icon}.png?v=${icv(a.icon)}" alt="${esc(a.name)} 아이콘" width="128" height="128"></span><span>${esc(a.name)}</span></a>`).join('');
 
   const renderPc = () => {
     document.getElementById('listPc').innerHTML = pcApps.map(a => `
@@ -392,7 +395,7 @@ footer a{color:#c9d2e6}
   const renderAnd = () => {
     document.getElementById('listAndroid').innerHTML = androidApps.map(a => `
       <article class="card" id="a-${a.slug}">
-        <img src="../icons/${a.icon}.png?v=7" alt="${esc(a.name)} 아이콘" width="128" height="128">
+        <img src="../icons/${a.icon}.png?v=${icv(a.icon)}" alt="${esc(a.name)} 아이콘" width="128" height="128">
         <div><h3>${esc(a.name)}<span class="ver">v${esc(a.ver)}</span><span class="chip">APK</span></h3>
           <p>${esc(a.desc)}</p>
           <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
