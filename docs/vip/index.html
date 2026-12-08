@@ -221,7 +221,7 @@ footer a{color:#c9d2e6}
       <div><b>1. APK 받기</b>위 앱 카드의 [APK 다운로드] 를 누르면 폰에 파일이 내려받아집니다. 알림을 눌러도 되고, [내 파일 › 다운로드] 에서 찾아도 됩니다.</div>
       <div><b>2. 출처 허용</b>[설정 › 앱 › 특수 접근 › 출처를 알 수 없는 앱] 에서 파일을 연 앱(크롬·내 파일 등)을 허용합니다. 기기마다 메뉴 이름이 조금 다릅니다.</div>
       <div><b>3. 설치</b>내려받은 APK 를 눌러 [설치] 를 고릅니다. 기존 버전 위에 덮어 설치하면 설정과 데이터가 그대로 유지됩니다(같은 서명 키).</div>
-      <div><b>4. 업데이트</b>dW_Eartube · dW_Calendar+ · dW_Mirror 는 앱이 새 버전을 스스로 확인해 알려 줍니다. 새 APK 를 받아 덮어 설치해도 됩니다.</div>
+      <div><b>4. 업데이트</b>dW_Eartube · dW_Calendar+ · dW_Mirror · dW_Bluetalk 는 앱이 새 버전을 스스로 확인해 알려 줍니다. 새 APK 를 받아 덮어 설치해도 됩니다.</div>
     </div>
     <div class="steps" style="margin-top:18px">
       <div><b>Play 프로텍스가 막으면</b>서명되지 않은 개인 앱이라 '알 수 없는 앱' 경고가 뜰 수 있습니다. [무시하고 설치] 또는 [세부정보 › 그래도 설치] 를 누르세요.</div>
@@ -356,7 +356,12 @@ footer a{color:#c9d2e6}
               "화질·FPS는 양쪽에서 바로 맞춤 · PC Enter 로 피클·카톡 전송(하단 탭 오클릭 없이)",
               "PC [폰 액정] 단추 — 폰 액정만 어둡게, 보는 화면은 밝게",
               "피클 등에서 폰 전송·키보드 타이핑 안 되던 문제 수정"],
-      extra: { href: "../exe/dW_Mirror_v1.1.9.zip", label: "Windows(zip·무설치) 받기" } }
+      extra: { href: "../exe/dW_Mirror_v1.1.9.zip", label: "Windows(zip·무설치) 받기" } },
+    { name: "dW_Bluetalk", slug: "bluetalk", icon: "dW_Bluetalk", ver: "1.0.2", file: "dW_Bluetalk_v1.0.2.apk", size: "0.22MB",
+      desc: "방 아이디와 비밀번호만으로 들어가는 실시간 대화방",
+      feats: ["전화번호·회원가입 없이 방 아이디+비밀번호+닉네임으로 입장",
+              "사진·모든 파일 무제한 전송 · 링크 클릭 · 말풍선 복사·모두에게 삭제",
+              "앱 안 자동 업데이트 — 10분마다 확인 · 진행률 보며 바로 설치"] }
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
