@@ -1,0 +1,19 @@
+# Render Blueprint — 새 서비스를 만들 때 이 파일을 쓰면 한 번에 설정됩니다.
+# (기존 dw-mirror-relay 서비스는 건드리지 않습니다. 이 파일은 이 저장소 전용입니다.)
+services:
+  - type: web
+    name: dw-bluetalk-relay
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: MAX_FILE_MB
+        value: "200"
+      - key: FILE_TTL_HOURS
+        value: "24"
