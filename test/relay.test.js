@@ -264,6 +264,46 @@ test('파일 업로드·다운로드 — 큰 파일도 스트리밍으로 오가
   return body.file.id;
 });
 
+// ─────────────────────────────────────────────── 12-1. .apk 파일 (v1.0.5)
+test('앱 파일(.apk)도 앱과 똑같은 헤더로 올라가고 그대로 내려받힌다 — v1.0.5', async () => {
+  const a = join('에이피케이방', 'pass1234', '올리는이');
+  const w = await a.ready();
+
+  // 실제 APK 는 zip 모양이지만, 서버는 확장자·MIME 을 가리지 않는지가 핵심입니다.
+  const size = 3 * 1024 * 1024 + 777;
+  const buf = crypto.randomBytes(size);
+  const sha = crypto.createHash('sha256').update(buf).digest('hex');
+  const name = 'dW_Bluetalk_v1.0.5.apk';
+  const nameB64 = Buffer.from(name, 'utf8').toString('base64');
+
+  const up = await post(BASE + '/f?t=' + w.token + '&name=' + encodeURIComponent(name), buf, {
+    'Content-Type': 'application/vnd.android.package-archive',
+    'X-Sha256': sha,
+    'X-File-Name-B64': nameB64,
+  });
+  assert.equal(up.status, 200);
+  const body = await up.json();
+  assert.equal(body.ok, true);
+  assert.equal(body.file.name, name);
+  assert.equal(body.file.mime, 'application/vnd.android.package-archive');
+  assert.equal(body.file.size, size);
+  assert.equal(body.file.sha256, sha);
+
+  const down = await fetch(BASE + '/f/' + body.file.id + '?t=' + w.token + '&dl=1');
+  assert.equal(down.status, 200);
+  const got = Buffer.from(await down.arrayBuffer());
+  assert.equal(got.length, size);
+  assert.equal(crypto.createHash('sha256').update(got).digest('hex'), sha);
+
+  a.ws.send(JSON.stringify({ t: 'say', file: { id: body.file.id }, text: '' }));
+  const m = await a.wait(x => x.t === 'msg' && x.kind === 'file');
+  assert.equal(m.file.name, name);
+  assert.equal(m.file.mime, 'application/vnd.android.package-archive');
+
+  await a.close();
+});
+
+// ─────────────────────────────────────────────── 13. 안전장치
 test('파일 기능의 안전장치 — 토큰 없음·다른 방·체크섬 불일치·너무 큰 파일', async () => {
   const a = join('보안방테스트', 'pass', '나');
   const w = await a.ready();
