@@ -6,8 +6,7 @@
 - **방 = 방 아이디 + 비밀번호** — 방마다 대화·사람·파일이 완전히 분리됩니다.
   방은 처음 들어온 사람의 비밀번호로 만들어지고, 그 뒤에는 같은 비밀번호만 들어갈 수 있습니다.
 - **실시간 글 중계** (WebSocket) · **모두에게 삭제** 전파 · 최근 대화 이력(300개)
-- **사진·모든 파일** 스트리밍 업로드/다운로드 (HTTP, 24시간 보관, 한 파일 **500MB**까지)
-- **프로필** — 색(c0~c7)은 이름만, 사진은 `POST /a` 로 올려 짧은 이름(`a…`)으로 글과 함께 전달 (v1.0.3)
+- **사진·모든 파일** 스트리밍 업로드/다운로드 (HTTP, 24시간 보관, 한 파일 200MB까지)
 - 의존성 `ws` 하나 · Render 무료 플랜(512MB RAM)에서 돌도록 상한을 둠
 
 ---
@@ -30,11 +29,9 @@
 |---|---|
 | `GET /health` | `{"ok":true,"rooms":1,"clients":2,"files":3,...}` |
 | `GET /` | 사람이 보는 상태 페이지 |
-| `GET /version.json` | `{"app":"dW_Bluetalk","relay":"dw-bluetalk-relay","version":"1.0.3","features":["profile","avatar"]}` |
+| `GET /version.json` | `{"app":"dW_Bluetalk","relay":"dw-bluetalk-relay","version":"1.0.0"}` |
 | `WS /ws` | 대화 연결 |
 | `POST /f` · `GET /f/<id>` | 파일 올리기 · 내려받기 |
-| `POST /a` · `GET /a/<id>` | 프로필 사진 올리기 · 내려받기 (방 입장 토큰 필요, 256KB까지) |
-| `WS /ws?room=&pass=&nick=&av=` | 대화 연결 (av = c0~c7 또는 a…, 없으면 예전 앱) |
 
 ```bash
 curl https://<배포 주소>/health

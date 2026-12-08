@@ -20,7 +20,7 @@ const { RoomStore, normalizeNick } = require('./lib/rooms');
 const { FileStore } = require('./lib/files');
 const { AvatarStore, normalizeAvatar, isImageMime } = require('./lib/avatars');
 
-const VERSION = '1.0.3';
+const VERSION = '1.0.4';
 const APP = 'dW_Bluetalk';
 const PORT = parseInt(process.env.PORT || '8080', 10);
 const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, 'data');
@@ -324,11 +324,13 @@ const server = http.createServer((req, res) => {
       files: files.stats().files, bytes: files.stats().bytes,
       avatars: avatars.stats().avatars, uptime: Math.round(process.uptime()),
       maxFileMB: Math.floor(files.maxBytes / (1024 * 1024)),
-      features: ['profile', 'avatar'],
+      minNameLen: 4,
+      minPassLen: 4,
+      features: ['profile', 'avatar', 'search'],
     });
   }
   if (req.method === 'GET' && p === '/version.json') {
-    return sendJson(res, 200, { app: APP, relay: 'dw-bluetalk-relay', version: VERSION, author: '도희아빠', features: ['profile', 'avatar'] });
+    return sendJson(res, 200, { app: APP, relay: 'dw-bluetalk-relay', version: VERSION, author: '도희아빠', features: ['profile', 'avatar', 'search'] });
   }
   if ((req.method === 'POST' || req.method === 'PUT') && p === '/f') {
     return handleUpload(req, res, url).catch(() => sendJson(res, 500, { ok: false, error: 'upload failed' }));
@@ -409,7 +411,7 @@ server.on('upgrade', (req, socket, head) => {
       maxFileMB: Math.floor(files.maxBytes / (1024 * 1024)),
       history: room.history,
       members: room.memberList(),
-      server: { app: APP, version: VERSION, features: ['profile', 'avatar'] },
+      server: { app: APP, version: VERSION, features: ['profile', 'avatar', 'search'] },
       ts: Date.now(),
     });
     room.broadcast({ t: 'presence', count: room.clients.size, members: room.memberList() });

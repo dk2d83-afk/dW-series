@@ -96,7 +96,7 @@ test('health 와 version.json 이 서버 정보를 알려 준다', async () => {
   const h = await (await fetch(BASE + '/health')).json();
   assert.equal(h.ok, true);
   assert.equal(h.app, 'dW_Bluetalk');
-  assert.equal(h.version, '1.0.3');
+  assert.equal(h.version, '1.0.4');
   const v = await (await fetch(BASE + '/version.json')).json();
   assert.equal(v.relay, 'dw-bluetalk-relay');
   assert.equal(v.author, '도희아빠');
@@ -107,19 +107,19 @@ test('health 와 version.json 이 서버 정보를 알려 준다', async () => {
 
 // ─────────────────────────────────────────────── 2. 입장·비밀번호
 test('방을 처음 만들면 roomCreated 이고, 같은 비밀번호로만 들어갈 수 있다', async () => {
-  const a = join('가족방', '1234', '동우');
+  const a = join('가족방테스트', '1234', '동우');
   const w = await a.ready();
   assert.equal(w.roomCreated, true);
   assert.equal(w.me.nick, '동우');
   assert.ok(w.token && w.token.length > 20);
   a.ws.close();
 
-  const b = join('가족방', '1234', '도희');
+  const b = join('가족방테스트', '1234', '도희');
   const w2 = await b.ready();
   assert.equal(w2.roomCreated, false);
   await b.close();
 
-  const bad = await joinRejected('가족방', '9999', '몰래');
+  const bad = await joinRejected('가족방테스트', '9999', '몰래');
   assert.equal(bad.status, 403);
   assert.match(bad.body.error, /비밀번호/);
 });
@@ -132,10 +132,38 @@ test('닉네임·방 아이디가 잘못되면 입장을 거절한다', async ()
   assert.match(badRoom.body.error, /방 아이디/);
 });
 
+test('새 방은 이름·비밀번호 모두 4자 이상이어야 한다 (v1.0.4)', async () => {
+  const shortName = await joinRejected('짧', '1234', '나');
+  assert.equal(shortName.status, 403);
+  assert.match(shortName.body.error, /4자/);
+
+  const shortPass = await joinRejected('짧은비번방', '12', '나');
+  assert.equal(shortPass.status, 403);
+  assert.match(shortPass.body.error, /4자/);
+
+  const ok = join('넉자이상방', '1234', '나');
+  const w = await ok.ready();
+  assert.equal(w.roomCreated, true);
+  assert.equal(w.server.features.includes('search'), true);
+  await ok.close();
+});
+
+test('예전에 만든 짧은 이름·비밀번호 방은 그대로 들어갈 수 있다', async () => {
+  // v1.0.3 이전에 만들어진 방을 서버 저장소에 직접 넣어 둡니다.
+  const { hashPassword } = require('../lib/rooms');
+  const salt = crypto.randomBytes(16).toString('hex');
+  mod.rooms.rooms.set('예방', { salt, hash: hashPassword('12', salt), createdAt: Date.now(), lastSeenAt: Date.now() });
+
+  const a = join('예방', '12', '나');
+  const w = await a.ready();
+  assert.equal(w.roomCreated, false);
+  await a.close();
+});
+
 // ─────────────────────────────────────────────── 3. 방 격리
 test('방이 다르면 글도 사람도 섞이지 않는다', async () => {
-  const a = join('A방', 'aa', '에이');
-  const c = join('B방', 'bb', '비');
+  const a = join('A방테스트', 'aaaa', '에이');
+  const c = join('B방테스트', 'bbbb', '비');
   await a.ready(); await c.ready();
 
   a.ws.send(JSON.stringify({ t: 'say', text: 'A방에만 보이는 글' }));
@@ -150,9 +178,9 @@ test('방이 다르면 글도 사람도 섞이지 않는다', async () => {
 });
 
 test('같은 방 사람에게는 글이 즉시 가고, 늦게 들어온 사람은 이력을 받는다', async () => {
-  const a = join('이력방', 'pw', '먼저');
+  const a = join('이력방테스트', 'pass', '먼저');
   await a.ready();
-  const b = join('이력방', 'pw', '나중');
+  const b = join('이력방테스트', 'pass', '나중');
   await b.ready();
 
   a.ws.send(JSON.stringify({ t: 'say', text: '안녕하세요' }));
@@ -160,7 +188,7 @@ test('같은 방 사람에게는 글이 즉시 가고, 늦게 들어온 사람�
   assert.equal(m1.kind, 'text');
   await a.close(); await b.close();
 
-  const c = join('이력방', 'pw', '세번째');
+  const c = join('이력방테스트', 'pass', '세번째');
   const w = await c.ready();
   assert.equal(w.history.length, 1);
   assert.equal(w.history[0].text, '안녕하세요');
@@ -168,9 +196,9 @@ test('같은 방 사람에게는 글이 즉시 가고, 늦게 들어온 사람�
 });
 
 test('입장·퇴장이 접속 인원으로 알려진다', async () => {
-  const a = join('인원방', 'p', '하나');
+  const a = join('인원방테스트', 'pass', '하나');
   await a.ready();
-  const b = join('인원방', 'p', '둘');
+  const b = join('인원방테스트', 'pass', '둘');
   await b.ready();
   const p = await a.wait(m => m.t === 'presence' && m.count === 2);
   assert.equal(p.members.length, 2);
@@ -179,9 +207,9 @@ test('입장·퇴장이 접속 인원으로 알려진다', async () => {
 
 // ─────────────────────────────────────────────── 4. 모두에게 삭제
 test('모두에게 삭제 — 보낸 사람·다른 사람 화면에서 모두 사라지고 이력에서도 빠진다', async () => {
-  const a = join('삭제방', 'p', '보낸이');
+  const a = join('삭제방테스트', 'pass', '보낸이');
   await a.ready();
-  const b = join('삭제방', 'p', '받는이');
+  const b = join('삭제방테스트', 'pass', '받는이');
   await b.ready();
 
   a.ws.send(JSON.stringify({ t: 'say', text: '지울 글' }));
@@ -194,7 +222,7 @@ test('모두에게 삭제 — 보낸 사람·다른 사람 화면에서 모두 �
   assert.equal(d2.id, m.id);
   await a.close(); await b.close();
 
-  const c = join('삭제방', 'p', '나중');
+  const c = join('삭제방테스트', 'pass', '나중');
   const w = await c.ready();
   assert.equal(w.history.filter(x => x.id === m.id).length, 0);
   await c.close();
@@ -202,7 +230,7 @@ test('모두에게 삭제 — 보낸 사람·다른 사람 화면에서 모두 �
 
 // ─────────────────────────────────────────────── 5. 파일
 test('파일 업로드·다운로드 — 큰 파일도 스트리밍으로 오가고 체크섬이 맞는다', async () => {
-  const a = join('파일방', 'p', '올리는이');
+  const a = join('파일방테스트', 'pass', '올리는이');
   const w = await a.ready();
 
   const size = 8 * 1024 * 1024 + 12345;
@@ -237,9 +265,9 @@ test('파일 업로드·다운로드 — 큰 파일도 스트리밍으로 오가
 });
 
 test('파일 기능의 안전장치 — 토큰 없음·다른 방·체크섬 불일치·너무 큰 파일', async () => {
-  const a = join('보안방', 'p', '나');
+  const a = join('보안방테스트', 'pass', '나');
   const w = await a.ready();
-  const b = join('다른방', 'p', '너');
+  const b = join('다른방테스트', 'pass', '너');
   const wb = await b.ready();
 
   const noToken = await post(BASE + '/f?name=x.txt', Buffer.from('hi'));
@@ -264,7 +292,7 @@ test('파일 기능의 안전장치 — 토큰 없음·다른 방·체크섬 불
 });
 
 test('파일 말풍선을 모두에게 삭제하면 서버의 파일도 지워진다', async () => {
-  const a = join('파일삭제방', 'p', '나');
+  const a = join('파일삭제방테스트', 'pass', '나');
   const w = await a.ready();
   const up = await post(BASE + '/f?t=' + w.token + '&name=지울파일.txt', Buffer.from('bye'));
   const f = (await up.json()).file;
@@ -280,7 +308,7 @@ test('파일 말풍선을 모두에게 삭제하면 서버의 파일도 지워�
 
 // ─────────────────────────────────────────────── 6. 도배 제한
 test('짧은 시간에 너무 많이 보내면 잠시 막는다', async () => {
-  const a = join('도배방', 'p', '나');
+  const a = join('도배방테스트', 'pass', '나');
   await a.ready();
   for (let i = 0; i < 25; i++) a.ws.send(JSON.stringify({ t: 'say', text: 'spam ' + i }));
   const err = await a.wait(x => x.t === 'error', 5000);
@@ -302,7 +330,7 @@ test('보관 시간이 지난 파일은 정리된다', async () => {
 });
 
 test('업로드한 파일이 목록에 남아 있고(ping/pong) 연결이 살아 있다', async () => {
-  const a = join('핑방', 'p', '나');
+  const a = join('핑방테스트', 'pass', '나');
   await a.ready();
   a.ws.send(JSON.stringify({ t: 'ping' }));
   const pong = await a.wait(x => x.t === 'pong');
@@ -347,7 +375,7 @@ function joinWith(room, pass, nick, av) {
 }
 
 test('프로필 색 아바타 — welcome·글·접속 인원에 함께 실린다', async () => {
-  const a = joinWith('프로필방', 'p', '나', 'c3');
+  const a = joinWith('프로필방테스트', 'pass', '나', 'c3');
   const w = await a.ready();
   assert.equal(w.me.av, 'c3');
   assert.equal(w.members.find(m => m.id === w.me.id).av, 'c3');
@@ -358,11 +386,11 @@ test('프로필 색 아바타 — welcome·글·접속 인원에 함께 실린�
 });
 
 test('프로필 사진 — 올리고, 방 사람은 내려받고, 다른 방은 못 본다', async () => {
-  const a = joinWith('사진방', 'p', '나');
+  const a = joinWith('사진방테스트', 'pass', '나');
   const w = await a.ready();
-  const b = joinWith('사진방', 'p', '너');
+  const b = joinWith('사진방테스트', 'pass', '너');
   await b.ready();
-  const c = joinWith('다른사진방', 'q', '남');
+  const c = joinWith('다른사진방테스트', 'pass', '남');
   const wc = await c.ready();
 
   const up = await post(BASE + '/a?t=' + w.token, PNG_1PX, { 'Content-Type': 'image/png' });
@@ -397,11 +425,11 @@ test('프로필 사진 — 올리고, 방 사람은 내려받고, 다른 방은 
 });
 
 test('예전 앱(v1.0.1·v1.0.2)과도 함께 쓸 수 있다 — 프로필 없이 들어와도 글이 오간다', async () => {
-  const old = joinWith('옛앱방', 'p', '옛날앱');
+  const old = joinWith('옛앱방테스트', 'pass', '옛날앱');
   const w = await old.ready();
   assert.equal(w.me.av, '');
   assert.ok(Array.isArray(w.server.features) && w.server.features.includes('avatar'));
-  const nw = joinWith('옛앱방', 'p', '새앱', 'c1');
+  const nw = joinWith('옛앱방테스트', 'pass', '새앱', 'c1');
   await nw.ready();
   old.ws.send(JSON.stringify({ t: 'say', text: '옛 앱이 보낸 글' }));
   const got = await nw.wait(x => x.t === 'msg' && x.text === '옛 앱이 보낸 글');
