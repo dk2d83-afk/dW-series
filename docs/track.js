@@ -11,12 +11,19 @@
   // 개발용(내 PC 파일·로컬 서버)에서는 아무것도 보내지 않습니다.
   if (LOC.protocol === 'file:' || /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/.test(LOC.hostname)) return;
 
-  function siteName() {
+  var SITE = (function () {
     var h = (LOC.hostname || '').toLowerCase();
     var p = LOC.pathname || '/';
     if (/(^|\.)dwcalendarplus\.com$/.test(h)) return 'dwcalendarplus.com';
     if (/^\/dW-series\/vip(\/|$)/i.test(p) || /^\/vip(\/|$)/i.test(p)) return 'dW-series VIP';
     return 'dW-series';
+  })();
+
+  // dW-series 는 저장소 주소(/dW-series/)를 빼고 / , /vip/ 처럼 보기 좋게 남깁니다.
+  function pagePath() {
+    var p = LOC.pathname || '/';
+    if (SITE !== 'dwcalendarplus.com') p = p.replace(/^\/dW-series/i, '') || '/';
+    return p + (LOC.hash || '');
   }
 
   function device() {
@@ -130,8 +137,8 @@
     var s = source();
     send({
       kind: 'visit',
-      site: siteName(),
-      path: (LOC.pathname || '/') + (LOC.hash || ''),
+      site: SITE,
+      path: pagePath(),
       src: s.src,
       detail: s.detail,
       dev: device(),
@@ -193,7 +200,7 @@
     var s = source();
     send({
       kind: 'download',
-      site: siteName(),
+      site: SITE,
       app: appOf(el, abs),
       btn: String(btn || '').slice(0, 240),
       act: act,
