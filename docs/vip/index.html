@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <title>dW 시리즈 프로그램 — 지인용 (VIP) · 최신 APK</title>
 <meta name="description" content="지인용 배포 페이지 — 설치 없이 압축만 풀어 바로 쓰는 윈도우 프로그램(화면 캡처, PDF 편집, 번역, 이미지 편집·뷰어, 압축, 업데이트 관리)과 안드로이드 앱(유튜브 뮤직 플레이어, 캘린더, 동영상 다운로더, 사진·동영상 용량 줄이기, 화면 회전, 화면 공유·원격 조종). 한꺼번에는 dW_update zip 하나로 받아 자동 압축 해제. 제작자 도희아빠">
-<link rel="icon" href="../icons/dW_capture.png?v=3">
+<link rel="icon" href="../icons/dW_capture.png?v=8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -399,8 +399,8 @@ footer a{color:#c9d2e6}
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   // 아이콘을 바꾼 앱만 캐시를 새로 받게 (v1.0.15 dW_Rotation 둥근 모서리 + dW 알약)
-  const ICON_V = { dW_Rotation: 8 };
-  const icv = k => (ICON_V[k] || 7);
+  const ICON_V = {};
+  const icv = k => (ICON_V[k] || 8);
   const pcIcon = a => `<img src="../icons/${a.id}.png?v=${icv(a.id)}" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
   const apkHref = a => a.href ? a.href : "../apk/" + encodeURIComponent(a.file);
 
