@@ -11,7 +11,8 @@
     "ptalk": "1.0.27",
     "pickle": "1.0.27",
     "mirror": "1.1.9",
-    "users": "1.4.5"
+    "users": "1.4.5",
+    "bluetalk": "1.0.3"
   },
   "android": {
     "calendar": [
@@ -46,6 +47,9 @@
     ],
     "users": [
       "1.0.3"
+    ],
+    "bluetalk": [
+      "1.0.6"
     ]
   }
 }

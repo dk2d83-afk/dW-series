@@ -137,6 +137,21 @@ footer a{color:#c9d2e6}
 .sm-x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:28px;line-height:1;color:var(--sub);cursor:pointer;padding:4px 8px}
 .sm-x:hover{color:var(--ink)}
 .sm-note{margin:4px 0 0;font-size:12.5px;color:var(--sub);line-height:1.55}
+/* 제목을 1.5초 안에 3번 누르면 열리는 dW_users 숨김 창 — 평소에는 화면에 아무것도 없음 */
+.hero h1{touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.uw-back{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:rgba(9,15,30,.62);padding:18px}
+.uw-back[hidden]{display:none}
+.uw-card{position:relative;width:min(430px,100%);max-height:calc(100vh - 36px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:22px 20px 16px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.uw-card h3{margin:0 0 4px;font-size:21px;letter-spacing:.01em}
+.uw-sub{margin:0 0 16px;color:var(--sub);font-size:14px;line-height:1.6;word-break:keep-all}
+.uw-btn{display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:center;padding:13px 14px;border-radius:14px;background:var(--bg2);border:1px solid var(--line);text-decoration:none;color:var(--ink);margin:0 0 10px}
+.uw-btn:hover,.uw-btn:focus-visible{border-color:var(--gold);outline:none}
+.uw-btn b{display:block;font-size:15.5px;line-height:1.3}
+.uw-btn small{display:block;margin-top:2px;color:var(--sub);font-size:12.5px;line-height:1.4}
+.uw-btn svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.uw-x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:26px;line-height:1;color:var(--sub);cursor:pointer;padding:4px 8px}
+.uw-x:hover{color:var(--ink)}
+.uw-note{margin:4px 0 0;font-size:12.5px;color:var(--sub);text-align:center;line-height:1.55}
 </style>
 </head>
 <body>
@@ -302,19 +317,19 @@ footer a{color:#c9d2e6}
       <article class="card" id="a-bluetalk">
         <img src="icons/dW_Bluetalk.png?v=8" alt="dW_Bluetalk 아이콘" width="128" height="128">
         <div>
-          <h3>dW_Bluetalk<span class="ver">v1.0.5</span><span class="chip">Android · Windows</span></h3>
+          <h3>dW_Bluetalk<span class="ver">v1.0.6</span><span class="chip">Android · Windows</span></h3>
           <p>방 이름과 비밀번호만으로 들어가는 실시간 대화방 — 폰과 PC가 같은 방에서</p>
           <ul class="feat">
             <li>회원가입 없이 방 이름+비밀번호+닉네임으로 입장</li>
             <li>대화 검색 · 움직이는 이모티콘 24종 · 사진 스티커</li>
             <li>사진·파일 500MB, 더 크면 내 드라이브 링크로</li>
-            <li>회선이 끊겨도 기다렸다 보냄 · 화면 배치 정리(PC v1.0.2)</li>
+            <li>다크 모드 · 인터넷 없이 블루투스로 대화 (v1.0.6)</li>
           </ul>
         </div>
         <div class="act">
-          <a class="dl setup" href="apk/dW_Bluetalk_v1.0.5.apk" download="dW_Bluetalk_v1.0.5.apk">APK 받기 (v1.0.5)</a>
-          <a class="dl ghost" href="exe/dW_Bluetalk_v1.0.2_pc.zip">Windows용 받기 (zip)</a>
-          <div class="note">APK v1.0.5 · Windows zip v1.0.2</div>
+          <a class="dl setup" href="apk/dW_Bluetalk_v1.0.6.apk" download="dW_Bluetalk_v1.0.6.apk">APK 받기 (v1.0.6)</a>
+          <a class="dl ghost" href="exe/dW_Bluetalk_v1.0.3_pc.zip">Windows용 받기 (zip)</a>
+          <div class="note">APK v1.0.6 · Windows zip v1.0.3</div>
         </div>
       </article>
     </div>
@@ -417,9 +432,9 @@ footer a{color:#c9d2e6}
               "확대·회전·전체 화면",
               "폰 사진 회전 자동 보정",
               "exe 하나로 동작 · 우클릭 메뉴"] },
-    { id: "dW_Bluetalk", ver: "1.0.2", upd: "12-09 둥근 단추 검은 모서리·글자 잘림 수정 · 입력칸을 카드 폭에 꽉 차게 · 겹침 없이 배치", desc: "방 이름과 비밀번호만으로 들어가는 실시간 대화방 (Windows)", 
-      files: { zip: "exe/dW_Bluetalk_v1.0.2_pc.zip" },
-      note: "무설치 zip · dW_Bluetalk_v1.0.2",
+    { id: "dW_Bluetalk", ver: "1.0.3", upd: "12-09 다크 모드 · 인터넷 없이 블루투스로 대화(페어링한 기기끼리)", desc: "방 이름과 비밀번호만으로 들어가는 실시간 대화방 (Windows)", 
+      files: { zip: "exe/dW_Bluetalk_v1.0.3_pc.zip" },
+      note: "무설치 zip · dW_Bluetalk_v1.0.3",
       feats: ["폰과 같은 방에서 글·사진·파일·이모티콘",
               "대화 검색 · 움직이는 이모티콘 24종",
               "500MB 넘으면 내 구글 드라이브 링크로",
@@ -490,6 +505,68 @@ footer a{color:#c9d2e6}
   spy();
 
 }
+</script>
+<!-- 숨김: dW 시리즈 제목을 1.5초 안에 3번 누르면 열리는 dW_users 받기 창 (평소에는 hidden) -->
+<div class="uw-back" id="uwBack" hidden>
+  <div class="uw-card" role="dialog" aria-modal="true" aria-labelledby="uwTitle">
+    <button class="uw-x" id="uwClose" type="button" aria-label="닫기">×</button>
+    <h3 id="uwTitle">dW_users</h3>
+    <p class="uw-sub">dW 시리즈 설치·버전 집계 — 내 PC·폰에 깔린 dW 프로그램을 한눈에 모아 보고, 이 PC·이 기기는 집계에서 뺄 수 있습니다.</p>
+    <a class="uw-btn" href="exe/dW_users_v1.4.5.exe" download="dW_users_v1.4.5.exe" data-app="dW_users">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v5M8 21h8"/></svg>
+      <span><b>Windows 설치 파일 (.exe)</b><small>dW_users_v1.4.5.exe · 받아서 실행</small></span>
+    </a>
+    <a class="uw-btn" href="exe/dW_users_v1.4.5.zip" download="dW_users_v1.4.5.zip" data-app="dW_users">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M12 16v5M8 21h8"/></svg>
+      <span><b>Windows 무설치 (.zip)</b><small>dW_users_v1.4.5.zip · 풀어서 실행</small></span>
+    </a>
+    <a class="uw-btn" href="apk/dW_users_v1.0.3.apk" download="dW_users_v1.0.3.apk" data-app="dW_users">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>
+      <span><b>Android 설치 파일 (.apk)</b><small>dW_users_v1.0.3.apk · 설치할 때 출처 허용 필요</small></span>
+    </a>
+    <p class="uw-note">Windows v1.4.5 · Android v1.0.3 · 만든 사람 도희아빠</p>
+  </div>
+</div>
+
+<script>
+/* dW_users 숨김 창 — dW 시리즈 제목을 1.5초 안에 3번 누르면 열립니다. (모바일 탭·PC 클릭 공통) */
+(function () {
+  var title = document.querySelector('header .hero h1') || document.querySelector('h1');
+  var box = document.getElementById('uwBack');
+  if (!title || !box) return;
+  var closeBtn = document.getElementById('uwClose');
+  var last = 0, count = 0, back = null;
+
+  function open() {
+    back = document.activeElement;
+    box.hidden = false;
+    document.body.style.overflow = 'hidden';
+    if (closeBtn) closeBtn.focus();
+  }
+  function close() {
+    box.hidden = true;
+    document.body.style.overflow = '';
+    if (back && back.focus) { try { back.focus(); } catch (e) { } }
+  }
+
+  title.addEventListener('click', function (ev) {
+    var now = Date.now();
+    count = (now - last <= 1500) ? count + 1 : 1;
+    last = now;
+    if (count >= 3) { count = 0; last = 0; ev.preventDefault(); open(); }
+  });
+
+  box.addEventListener('click', function (ev) {
+    var el = ev.target;
+    if (el === box) { close(); return; }
+    while (el && el !== box && el.tagName !== 'A') el = el.parentElement;
+    if (el && el.tagName === 'A') setTimeout(close, 250);
+  });
+  if (closeBtn) closeBtn.addEventListener('click', close);
+  document.addEventListener('keydown', function (ev) {
+    if ((ev.key === 'Escape' || ev.key === 'Esc') && !box.hidden) close();
+  });
+})();
 </script>
 <script src="track.js?v=2" defer></script>
 </body>
