@@ -1,13 +1,13 @@
 {
   "app": "dW_Bluetalk",
   "platform": "pc",
-  "version": "1.0.4",
-  "versionCode": 5,
-  "exeName": "dW_Bluetalk_v1.0.4.exe",
-  "url": "https://dk2d83-afk.github.io/dW-series/exe/dW_Bluetalk_v1.0.4.exe",
-  "md5": "f9d7c7910b50d6beb0c6dab158d93e4a",
-  "size": 3184640,
-  "notes": "파일 저장 위치 고르기 · 서버 목록·신호 세기 · 블루투스 10049 오류 수정 · 내 프로필 표시 수정",
+  "version": "1.0.5",
+  "versionCode": 6,
+  "exeName": "dW_Bluetalk_v1.0.5.exe",
+  "url": "https://dk2d83-afk.github.io/dW-series/exe/dW_Bluetalk_v1.0.5.exe",
+  "md5": "0463c9a84d217e4aaacfeb6d39ed64e3",
+  "size": 3238400,
+  "notes": "Cloudflare 기본 서버 · 블루투스 파일 전송 · 모든 창 아이콘 · 프로필 [바꾸기] 겹침 수정 · 업데이트 개선",
   "maker": "도희아빠",
   "updated": "2026-12-09"
 }
