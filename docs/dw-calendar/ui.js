@@ -43,7 +43,14 @@ function buildSettings() {
 function markSettings() {
   document.querySelectorAll('#themeGrid .chip').forEach((b) => b.classList.toggle('on', b.dataset.themeId === P.theme));
   document.querySelectorAll('#fontGrid .chip').forEach((b) => b.classList.toggle('on', b.dataset.fontId === P.font));
+  document.querySelectorAll('#barStyleGrid .chip').forEach((b) => b.classList.toggle('on', b.dataset.bar === (P.barStyle || 'soft')));
 }
+/* v1.0.37: 일정 색 (차분하게 · 원색 · 왼쪽 띠) */
+document.addEventListener('click', (e) => {
+  const b = e.target.closest && e.target.closest('#barStyleGrid .chip');
+  if (!b) return;
+  P.barStyle = b.dataset.bar; savePrefs(); applyBarStyle(); markSettings();
+});
 
 function openSettings() {
   markSettings();

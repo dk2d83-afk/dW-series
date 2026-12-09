@@ -674,3 +674,16 @@ body.dragging #daySheet{opacity:.12 !important}
 
 /* v1.0.32 왼쪽 캘린더 메뉴가 어두운 막(44) 아래 깔려 눌리지 않던 문제 */
 .drawer{z-index:46 !important}
+
+/* ---------- v1.0.37: 일정 색 진하기 (설정 › 일정 색) ----------
+   막대의 인라인 바탕색(라벨 색)은 그대로 두고 그 위에 막을 한 겹 덮는다. 완료(회색)는 그대로. */
+body.cs-soft .bar:not(.done),body.cs-soft .tvChip:not(.done),body.cs-soft .tvEv:not(.done){
+  background-image:linear-gradient(rgba(12,18,30,.32),rgba(12,18,30,.32)) !important}
+body[data-theme="light"].cs-soft .bar:not(.done),body[data-theme="light"].cs-soft .tvChip:not(.done),
+body[data-theme="light"].cs-soft .tvEv:not(.done){
+  background-image:linear-gradient(rgba(12,18,30,.12),rgba(12,18,30,.12)) !important}
+body.cs-stripe .bar:not(.done),body.cs-stripe .tvChip:not(.done),body.cs-stripe .tvEv:not(.done){
+  background-image:linear-gradient(90deg,transparent 0 5px,rgba(16,22,36,.82) 5px) !important}
+body[data-theme="light"].cs-stripe .bar:not(.done),body[data-theme="light"].cs-stripe .tvChip:not(.done),
+body[data-theme="light"].cs-stripe .tvEv:not(.done){
+  background-image:linear-gradient(90deg,transparent 0 5px,rgba(255,255,255,.86) 5px) !important;color:#1f2937 !important}

@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.36';
+const VERSION = '1.0.37';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {
@@ -49,10 +49,20 @@ const P = {
   colors: store.get('colors', {}),
   doneColors: store.get('doneColors', {}),
   taskOrder: store.get('taskOrder', []),
+  barStyle: store.get('barStyle', 'soft'),   // v1.0.37: 일정 색 — vivid(원색) · soft(차분, 기본) · stripe(왼쪽 띠)
 };
 
+/* v1.0.37 (실기: "웹 화면이 너무 쨍하다") — 일정 막대 색 진하기. 막대마다 칠한 라벨 색은 그대로 두고
+   CSS 가 그 위에 어두운 막을 한 겹 덮는다(색 계열은 앱과 같고 눈부심만 줄어듦). */
+function applyBarStyle() {
+  const v = ['vivid', 'soft', 'stripe'].includes(P.barStyle) ? P.barStyle : 'soft';
+  document.body.classList.remove('cs-vivid', 'cs-soft', 'cs-stripe');
+  document.body.classList.add('cs-' + v);
+}
+try { applyBarStyle(); } catch (e) {}
+
 function savePrefs() {
-  for (const k of ['theme', 'font', 'lunar', 'kr', 'jp', 'place', 'hidden', 'aliases', 'colors', 'doneColors', 'taskOrder']) {
+  for (const k of ['theme', 'font', 'lunar', 'kr', 'jp', 'place', 'hidden', 'aliases', 'colors', 'doneColors', 'taskOrder', 'barStyle']) {
     store.set(k, P[k]);
   }
 }
