@@ -323,21 +323,23 @@ main{flex:1;min-height:0;padding:0 12px 4px;display:flex;flex-direction:column}
 .login{position:fixed;inset:0;z-index:80;display:grid;place-items:center;
   background:radial-gradient(1000px 600px at 30% 10%, rgba(47,107,255,.30), transparent 60%), #0e1524;padding:20px}
 .login[hidden]{display:none}
-.loginBox{max-width:340px;text-align:center;color:#eaf0ff}
-.loginLogo{font-size:54px;font-weight:800;letter-spacing:-1px}
+/* v1.0.35: 로그인 화면 전체 크기 키움 (실기: "너무 작다" → "좀 더") · 테스트 표시는 로그인 단추 위 한 줄 — 화면이 좁으면 clamp 로 알맞게 줄어듦 */
+.loginBox{max-width:680px;text-align:center;color:#eaf0ff}
+.loginLogo{font-size:clamp(72px,11vw,136px);font-weight:800;letter-spacing:-2px;line-height:1.05}
 .loginLogo .w{color:#e3a92c}
-.loginBox h1{font-size:22px;margin:6px 0 4px;font-weight:700}
-.loginSub{font-size:13px;color:#9fb0cc;margin:0 0 22px}
+.loginBox h1{font-size:clamp(30px,4vw,50px);margin:12px 0 8px;font-weight:700}
+.loginSub{font-size:clamp(17px,2.1vw,26px);color:#9fb0cc;margin:0 0 36px}
 .loginTest{
-  display:inline-block;margin:0 0 16px;padding:6px 13px;border-radius:999px;
-  background:#f5b428;color:#16264a;font-size:12.5px;font-weight:700;letter-spacing:-.2px;
+  display:block;width:fit-content;margin:0 auto 28px;padding:11px 26px;border-radius:999px;
+  background:#f5b428;color:#16264a;font-size:clamp(15px,1.9vw,22px);font-weight:700;letter-spacing:-.2px;
 }
 .gbtn{
-  font:inherit;font-size:15px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:#1f2937;
-  border:0;border-radius:999px;padding:12px 22px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3);font-weight:600;
+  font:inherit;font-size:clamp(18px,2.3vw,27px);display:inline-flex;align-items:center;gap:16px;background:#fff;color:#1f2937;
+  border:0;border-radius:999px;padding:20px 44px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.35);font-weight:600;
 }
+.gbtn svg{width:30px;height:30px}
 .gbtn:hover{transform:translateY(-1px)}
-.loginNote{font-size:11px;color:#7f90ac;margin-top:16px;line-height:1.5}
+.loginNote{font-size:clamp(13px,1.6vw,18px);color:#7f90ac;margin-top:26px;line-height:1.6}
 
 /* ---------- 토스트 ---------- */
 .toast{

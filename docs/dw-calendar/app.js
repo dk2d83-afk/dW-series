@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.34';
+const VERSION = '1.0.35';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {
