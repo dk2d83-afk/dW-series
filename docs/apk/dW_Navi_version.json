@@ -1,11 +1,11 @@
 {
   "app": "dW_Navi",
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkName": "dW_Navi_v1.0.0.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Navi_v1.0.0.apk",
-  "md5": "332a9069082cef0682d24a863d87dbea",
-  "size": 153875,
-  "notes": "첫 판 — 집·회사 1×1 위젯 → 카카오맵 자동차 길안내",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkName": "dW_Navi_v1.0.1.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Navi_v1.0.1.apk",
+  "md5": "3bfb0bdaef040329faa4cca4fade52a6",
+  "size": 208875,
+  "notes": "주소·장소 검색 개선 (띄어쓰기 무관·유사 결과 12건·거리 표시) · 집·회사 통합 위젯 · 위젯 스타일 4가지",
   "updated": "2026-12-10"
 }
