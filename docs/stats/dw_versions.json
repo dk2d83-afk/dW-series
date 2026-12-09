@@ -10,7 +10,8 @@
     "update": "1.1.5",
     "ptalk": "1.0.27",
     "pickle": "1.0.27",
-    "mirror": "1.1.9"
+    "mirror": "1.1.9",
+    "users": "1.4.5"
   },
   "android": {
     "calendar": [
