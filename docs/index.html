@@ -409,9 +409,11 @@ footer a{color:#c9d2e6}
               "결과 미리보기",
               "폰 사진 회전 자동 보정",
               "설정 프리셋 저장·불러오기"] },
-    { id: "dW_viewer", ver: "1.8.0", desc: "가벼운 이미지 뷰어",
-      files: { zip: "exe/dW_viewer_v1.8.0.zip" },
+    { id: "dW_viewer", name: "dW_Viewer", ver: "1.8.1", upd: "12-09 부드럽게(블러) 보정 추가 · 이름 dW_Viewer", desc: "가벼운 이미지 뷰어",
+      files: { zip: "exe/dW_Viewer_v1.8.1.zip" },
+      note: "무설치 zip · dW_Viewer_v1.8.1",
       feats: ["폴더 사진 순서대로 넘기기 · GIF 재생",
+              "밝기·선명도·부드럽게 보정 (D/S/V · E 설정)",
               "확대·회전·전체 화면",
               "폰 사진 회전 자동 보정",
               "exe 하나로 동작 · 우클릭 메뉴"] },
@@ -440,20 +442,21 @@ footer a{color:#c9d2e6}
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const pcIcon = a => `<img src="icons/${a.id}.png?v=8" alt="${esc(a.id)} 아이콘" width="128" height="128">`;
 
-  const pcShelf = () => pcApps.map(a => `<a href="#${a.id}"><span class="ic">${pcIcon(a)}${a.upd ? '<span class="tag">UPDATE</span>' : ''}</span><span>${esc(a.id)}</span></a>`).join('');
+  const pcName = a => a.name || a.id;
+  const pcShelf = () => pcApps.map(a => `<a href="#${a.id}"><span class="ic">${pcIcon(a)}${a.upd ? '<span class="tag">UPDATE</span>' : ''}</span><span>${esc(pcName(a))}</span></a>`).join('');
 
   const renderPc = () => {
     document.getElementById('listPc').innerHTML = pcApps.map(a => `
       <article class="card${a.upd ? ' is-upd' : ''}" id="${a.id}">
         ${pcIcon(a)}
-        <div><h3>${a.id}<span class="ver">v${esc(a.ver)}</span>${a.upd ? '<span class="upd">UPDATE</span>' : ''}</h3>
+        <div><h3>${esc(pcName(a))}<span class="ver">v${esc(a.ver)}</span>${a.upd ? '<span class="upd">UPDATE</span>' : ''}</h3>
           ${a.upd ? `<p class="updnote">${esc(a.upd)}</p>` : ''}
           <p>${esc(a.desc)}</p>
           <ul class="feat">${a.feats.map(f => `<li>${esc(f)}</li>`).join('')}</ul>
         </div>
         <div class="act">
           <a class="dl" href="${fileHref(a, 'zip')}">${esc(a.altLabel || 'zip 받기 (설치 없이)')}</a>
-          <div class="note">${esc(a.note || ('무설치 zip · ' + a.id + '_v' + a.ver))}</div>
+          <div class="note">${esc(a.note || ('무설치 zip · ' + pcName(a) + '_v' + a.ver))}</div>
         </div>
       </article>`).join('');
   };
