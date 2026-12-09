@@ -339,6 +339,7 @@ main{flex:1;min-height:0;padding:0 12px 4px;display:flex;flex-direction:column}
 }
 .gbtn svg{width:30px;height:30px}
 .gbtn:hover{transform:translateY(-1px)}
+.loginVer{font-size:clamp(13px,1.5vw,17px);color:#6f82a3;margin:22px 0 0;letter-spacing:.3px}
 .loginNote{font-size:clamp(13px,1.6vw,18px);color:#7f90ac;margin-top:26px;line-height:1.6}
 
 /* ---------- 토스트 ---------- */
