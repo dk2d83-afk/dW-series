@@ -1,13 +1,13 @@
 {
   "app": "dW_Bluetalk",
   "platform": "pc",
-  "version": "1.0.1",
-  "versionCode": 2,
-  "exeName": "dW_Bluetalk_v1.0.1.exe",
-  "url": "https://dk2d83-afk.github.io/dW-series/exe/dW_Bluetalk_v1.0.1.exe",
-  "md5": "ea11b8bdfbc698f39a18d973f4452927",
-  "size": 3143168,
-  "notes": "파일 보내기 전에 연결을 기다림 · 프로필 동그라미 크게 보기 · [업데이트 내역] · 첫 화면 정리",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "exeName": "dW_Bluetalk_v1.0.2.exe",
+  "url": "https://dk2d83-afk.github.io/dW-series/exe/dW_Bluetalk_v1.0.2.exe",
+  "md5": "74d2e44700b695015d754752e1e86967",
+  "size": 3148800,
+  "notes": "화면 깨짐 수정 — 단추 검은 모서리·글자 잘림, 입력칸을 카드 폭에 꽉 차게, 겹침 없이 배치",
   "maker": "도희아빠",
   "updated": "2026-12-09"
 }
