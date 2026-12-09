@@ -72,6 +72,15 @@ h2{font-size:28px;line-height:1.15;margin:0 0 20px}
 .steps div,.terms div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:15px}
 .steps b,.terms b{display:block;margin-bottom:6px}
 .terms ul{margin:0;padding-left:18px}
+/* 2026-12-09: 이용 안내는 접어 두고 눌러서 펼침 (페이지가 너무 길다는 의견) */
+.tfold summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:4px}
+.tfold summary::-webkit-details-marker{display:none}
+.tfold summary h2{margin:0}
+.tfold summary h2::after{content:" ▾";font-size:.7em;color:var(--sub)}
+.tfold[open] summary h2::after{content:" ▴"}
+.tfold .tmore{font-size:14px;color:var(--sub)}
+.tfold[open] .tmore{display:none}
+.tfold[open] summary{margin-bottom:20px}
 footer{background:var(--navy);color:#9fb0d3;font-size:14px;text-align:center}
 footer a{color:#c9d2e6}
 /* 시리즈 전환 바 */
@@ -230,7 +239,8 @@ footer a{color:#c9d2e6}
   </div></section>
 
   <section class="band" style="padding-top:0"><div class="wrap">
-    <h2>이용 안내</h2>
+    <details class="tfold">
+    <summary><h2>이용 안내</h2><span class="tmore">이용 조건 · 면책 · 개인정보 · 공개 SW — 눌러서 보기</span></summary>
     <div class="terms">
       <div><b>이용 조건</b><ul>
         <li>개인·회사 누구나 무료로 쓸 수 있습니다.</li>
@@ -263,6 +273,7 @@ footer a{color:#c9d2e6}
         <li>각 라이선스 전문은 zip 안의 *_License.txt 에 있습니다.</li>
       </ul></div>
     </div>
+    </details>
   </div></section>
 </main>
 
