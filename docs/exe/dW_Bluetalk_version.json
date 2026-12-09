@@ -1,13 +1,13 @@
 {
   "app": "dW_Bluetalk",
   "platform": "pc",
-  "version": "1.0.3",
-  "versionCode": 4,
-  "exeName": "dW_Bluetalk_v1.0.3.exe",
-  "url": "https://dk2d83-afk.github.io/dW-series/exe/dW_Bluetalk_v1.0.3.exe",
-  "md5": "98b400f5bf08f9ca913e94a4e5241344",
-  "size": 3175424,
-  "notes": "다크 모드 · 블루투스 오프라인 대화(인터넷 없이, 페어링한 기기끼리)",
+  "version": "1.0.4",
+  "versionCode": 5,
+  "exeName": "dW_Bluetalk_v1.0.4.exe",
+  "url": "https://dk2d83-afk.github.io/dW-series/exe/dW_Bluetalk_v1.0.4.exe",
+  "md5": "3be0ff7ccb6cc0c8319eb7ab0b5af393",
+  "size": 3184640,
+  "notes": "파일 저장 위치 고르기 · 서버 목록·신호 세기 · 블루투스 10049 오류 수정 · 내 프로필 표시 수정",
   "maker": "도희아빠",
   "updated": "2026-12-09"
 }

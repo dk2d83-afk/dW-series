@@ -1,12 +1,12 @@
 {
   "app": "dW_Bluetalk",
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkName": "dW_Bluetalk_v1.0.6.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Bluetalk_v1.0.6.apk",
-  "md5": "14044328574680afc70abfa291b6b0b7",
-  "size": 3276365,
-  "notes": "다크 모드 · 블루투스 오프라인 대화(인터넷 없이, 페어링한 기기끼리)",
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkName": "dW_Bluetalk_v1.0.7.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Bluetalk_v1.0.7.apk",
+  "md5": "f3358ccb5d06e3d69abd11e73725c8dc",
+  "size": 3280461,
+  "notes": "파일 저장 위치 고르기(SAF) · 서버 목록·신호 세기 · 내 프로필 표시 수정",
   "maker": "도희아빠",
   "updated": "2026-12-09"
 }
