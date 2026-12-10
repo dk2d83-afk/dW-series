@@ -1,11 +1,11 @@
 {
   "app": "dW_Rotation",
-  "versionCode": 16,
-  "versionName": "1.0.15",
-  "apkName": "dW_Rotation_v1.0.15.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Rotation_v1.0.15.apk",
-  "md5": "9e0bb360a32be18a6d432d60de3ff6d5",
-  "size": 269619,
-  "notes": "아이콘 통일 규격(둥근 모서리 · dW 알약) 적용",
-  "updated": "2026-12-09"
+  "versionCode": 17,
+  "versionName": "1.0.16",
+  "apkName": "dW_Rotation_v1.0.16.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Rotation_v1.0.16.apk",
+  "md5": "596cbf3c4682cb773e858b2ce308196e",
+  "size": 278426,
+  "notes": "알림창 1줄 아이콘 5개 · 펼치면 상세 · 의견 보내기 작성자",
+  "updated": "2026-12-10"
 }
