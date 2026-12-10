@@ -88,7 +88,7 @@ function wireUI() {
     if (S.view === 'month') openSheet(t);
   });
   $('settingsBtn').addEventListener('click', openSettings);
-  $('accountBtn').addEventListener('click', () => { if (!S.token) requestLogin(); else openSettings(); });
+  $('accountBtn').addEventListener('click', () => { if (!S.token && !S.rt) requestLogin(); else openSettings(); });
   $('googleBtn').addEventListener('click', requestLogin);
 
   // 탭

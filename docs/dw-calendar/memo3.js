@@ -14,7 +14,7 @@ const MEMO_COLORS_DARK = ['#1B2029', '#3A2A1E', '#3A3418', '#1E3328', '#18323A',
 const DRIVE = 'https://www.googleapis.com/drive/v3';
 
 async function driveFetch(url, opts) {
-  const res = await fetch(url, Object.assign({}, opts, { headers: Object.assign({ Authorization: 'Bearer ' + S.token }, (opts && opts.headers) || {}) }));
+  const res = await authFetch(url, opts);   // v1.0.38: 만료·401이면 인증 서버로 조용히 갱신
   if (res.status === 401) throw new AuthError('unauthorized');
   if (res.status === 403) { MM.needScope = true; throw new Error('scope'); }
   if (!res.ok) throw new Error('drive ' + res.status);
@@ -84,10 +84,8 @@ renderTasks = function () {
       note = document.createElement('div'); note.id = 'pinNote'; note.className = 'pinNote';
       note.innerHTML = '📌 앱의 메모 고정·색을 함께 쓰려면 드라이브 권한이 필요합니다 <button class="pill accent">권한 허용</button>';
       note.querySelector('button').addEventListener('click', () => {
-        if (!tokenClient) initAuth();
-        const prev = tokenClient.callback;
-        tokenClient.callback = async (resp) => { tokenClient.callback = prev; if (prev) await prev(resp); MM.needScope = false; loadMemoMeta(); };
-        tokenClient.requestAccessToken({ prompt: 'consent' });
+        MM.needScope = false;
+        requestLogin();      // v1.0.38: 인증 서버에서 드라이브 권한까지 함께 동의받는다
       });
       box.before(note);
     }

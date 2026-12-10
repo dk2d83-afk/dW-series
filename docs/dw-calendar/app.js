@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.37';
+const VERSION = '1.0.38';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {
@@ -31,10 +31,11 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem('dwc.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('dwc.' + k, JSON.stringify(v)); } catch (e) {} },
 };
+/* v1.0.38 — 창을 닫아도 로그인이 유지되게 sessionStorage → localStorage */
 const sess = {
-  get(k, d) { try { const v = sessionStorage.getItem('dwc.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
-  set(k, v) { try { sessionStorage.setItem('dwc.' + k, JSON.stringify(v)); } catch (e) {} },
-  del(k) { try { sessionStorage.removeItem('dwc.' + k); } catch (e) {} },
+  get(k, d) { try { const v = localStorage.getItem('dwc.' + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('dwc.' + k, JSON.stringify(v)); } catch (e) {} },
+  del(k) { try { localStorage.removeItem('dwc.' + k); } catch (e) {} },
 };
 
 const P = {
@@ -91,6 +92,7 @@ const S = {
   token: sess.get('token', ''),
   exp: sess.get('exp', 0),
   email: sess.get('email', ''),
+  rt: sess.get('rt', ''),          // v1.0.38: 인증 서버가 준 암호화된 refresh token
   cals: [],
   events: [],
   tasks: [],
@@ -104,13 +106,75 @@ const S = {
 };
 
 /* ----------------------------- 인증 ----------------------------- */
-let tokenClient = null;
+/* v1.0.38 — dw-calendar-auth(Cloudflare Worker) 인증 서버
+   · 구글 refresh token을 서버가 AES-256-GCM으로 암호화해 주고, 웹캘린더는 그 암호문을
+     localStorage에 둔다. access token이 만료되면 /refresh 로 새 토큰을 받는다.
+   · 그래서 창을 닫아도, 한 시간이 지나도, 서드파티 쿠키가 막혀 있어도 로그인이 유지된다. */
+const AUTH = 'https://dw-calendar-auth.dk2d83.workers.dev';
+let tokenClient = null;      // 예비 경로 — 인증 서버에 연결하지 못할 때만 쓰는 구글 GIS
+let refreshTask = null;
 
-function initAuth() {
-  if (!(window.google && google.accounts && google.accounts.oauth2)) {
-    $('loginNote').textContent = '구글 로그인 스크립트를 불러오지 못했습니다. 새로고침 해 주세요.';
-    return;
+function saveSession() {
+  sess.set('token', S.token); sess.set('exp', S.exp);
+  sess.set('email', S.email); sess.set('rt', S.rt);
+}
+function clearSession() {
+  S.token = ''; S.exp = 0; S.email = ''; S.rt = '';
+  sess.del('token'); sess.del('exp'); sess.del('email'); sess.del('rt');
+}
+
+/* 암호화된 refresh token으로 새 access token 받기 */
+async function refreshToken() {
+  if (!S.rt) throw new AuthError('no refresh token');
+  if (refreshTask) return refreshTask;
+  refreshTask = (async () => {
+    const res = await fetch(AUTH + '/refresh', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ rt: S.rt }),
+    });
+    if (res.status === 401) { clearSession(); throw new AuthError('reauth'); }
+    if (!res.ok) throw new Error('인증 서버 오류 ' + res.status);
+    const j = await res.json();
+    if (!j.access_token) throw new Error('토큰을 받지 못했습니다');
+    S.token = j.access_token;
+    S.exp = Date.now() + Math.max(60, Number(j.expires_in || 3600) - 60) * 1000;
+    if (j.email) S.email = j.email;
+    S.authErr = false;
+    saveSession();
+    return S.token;
+  })();
+  try { return await refreshTask; } finally { refreshTask = null; }
+}
+
+/* 지금 쓸 수 있는 토큰이 있는지 (없으면 조용히 새로 받아 옴) */
+async function ensureSession() {
+  if (S.token && (!S.exp || Date.now() < S.exp)) return true;
+  if (!S.rt) return false;
+  try { await refreshToken(); return true; } catch (e) { return false; }
+}
+
+/* 구글 로그인에서 돌아올 때 주소 끝(#auth=암호문 / #err=이유)을 읽어 보관 */
+function readLoginHash() {
+  const h = location.hash || '';
+  if (!h || h.indexOf('=') < 0) return false;
+  const q = new URLSearchParams(h.slice(1));
+  const auth = q.get('auth'), err = q.get('err');
+  if (!auth && !err) return false;
+  if (auth) { S.rt = auth; sess.set('rt', auth); }
+  try { history.replaceState(null, '', location.pathname + location.search); } catch (e) { location.hash = ''; }
+  if (err) {
+    S.authErr = true;
+    $('loginNote').textContent = err === 'norefresh'
+      ? '구글에서 로그인 동의를 받지 못했습니다. 다시 한 번 눌러 주세요.'
+      : '로그인에 실패했습니다 (' + err + ')';
   }
+  return !!auth;
+}
+
+/* 예비 경로: 인증 서버가 응답하지 않을 때 쓰는 구글 GIS(1시간짜리 토큰) */
+function initAuth() {
+  if (!(window.google && google.accounts && google.accounts.oauth2)) return;
   tokenClient = google.accounts.oauth2.initTokenClient({
     client_id: CLIENT_ID,
     scope: SCOPES,
@@ -129,23 +193,38 @@ function initAuth() {
 function acceptToken(token, expiresIn) {
   S.token = token;
   S.exp = Date.now() + (Number(expiresIn || 3600) - 90) * 1000;
-  sess.set('token', S.token); sess.set('exp', S.exp);
+  saveSession();
   S.authErr = false;
 }
 
-function requestLogin() {
-  if (!tokenClient) { initAuth(); }
+async function requestLogin() {
+  const back = location.origin + location.pathname;
+  try {
+    const ctl = new AbortController();
+    const t = setTimeout(() => ctl.abort(), 2500);
+    const r = await fetch(AUTH + '/health', { signal: ctl.signal, cache: 'no-store' });
+    clearTimeout(t);
+    if (r.ok) { location.href = AUTH + '/login?return=' + encodeURIComponent(back); return; }
+  } catch (e) {}
+  if (!tokenClient) initAuth();
   if (!tokenClient) { toast('구글 로그인을 준비하지 못했습니다'); return; }
   try { tokenClient.requestAccessToken({ prompt: S.authErr ? 'consent' : '' }); }
   catch (e) { tokenClient.requestAccessToken(); }
 }
 
-function signOut() {
+async function signOut() {
+  if (S.rt) {
+    try {
+      await fetch(AUTH + '/logout', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ rt: S.rt }),
+      });
+    } catch (e) {}
+  }
   if (S.token && window.google && google.accounts && google.accounts.oauth2) {
     try { google.accounts.oauth2.revoke(S.token, () => {}); } catch (e) {}
   }
-  S.token = ''; S.exp = 0; S.email = ''; S.cals = []; S.events = []; S.tasks = [];
-  sess.del('token'); sess.del('exp'); sess.del('email');
+  clearSession();
+  S.cals = []; S.events = []; S.tasks = [];
   $('loginOverlay').hidden = false;
   $('accountBtn').textContent = '로그인';
   $('stAccount').textContent = '연결되지 않음';
@@ -161,15 +240,24 @@ function needLogin(msg) {
 
 class AuthError extends Error {}
 
+/* 토큰이 필요한 모든 요청의 공통 통로 — 만료·401이면 조용히 새 토큰을 받아 다시 보낸다 */
+async function authFetch(url, opts = {}) {
+  if (!(await ensureSession())) throw new AuthError('no token');
+  const send = () => fetch(url, Object.assign({}, opts, {
+    headers: Object.assign({ Authorization: 'Bearer ' + S.token }, (opts && opts.headers) || {}),
+  }));
+  let res = await send();
+  if (res.status === 401 && S.rt) {
+    try { await refreshToken(); } catch (e) { if (e instanceof AuthError) throw e; }
+    res = await send();
+  }
+  return res;
+}
+
 async function api(path, opts = {}) {
-  if (!S.token) throw new AuthError('no token');
-  if (S.exp && Date.now() > S.exp) throw new AuthError('expired');
-  const res = await fetch(API + path, {
+  const res = await authFetch(API + path, {
     method: opts.method || 'GET',
-    headers: Object.assign(
-      { Authorization: 'Bearer ' + S.token },
-      opts.body ? { 'Content-Type': 'application/json' } : {}
-    ),
+    headers: opts.body ? { 'Content-Type': 'application/json' } : {},
     body: opts.body ? JSON.stringify(opts.body) : undefined,
   });
   if (res.status === 401) throw new AuthError('unauthorized');
@@ -393,10 +481,18 @@ window.addEventListener('DOMContentLoaded', () => {
   applyThemeFont();
   wireUI();
   buildSettings();
-  if (S.token) boot(false);
-  else { $('loginOverlay').hidden = false; renderGrid(); renderTasks(); }
-  const t = setInterval(() => {
-    if (window.google && google.accounts && google.accounts.oauth2) { initAuth(); clearInterval(t); }
-  }, 300);
+  const fromHash = readLoginHash();          // 구글 로그인에서 돌아온 경우
+  (async () => {
+    if (await ensureSession()) { await boot(fromHash); }
+    else { $('loginOverlay').hidden = false; renderGrid(); renderTasks(); }
+  })();
+  /* 창을 켜 둔 동안에도 만료 5분 전에 미리 새 토큰을 받아 둔다 (1시간마다 풀리지 않게) */
+  setInterval(() => {
+    if (S.rt && S.token && S.exp && Date.now() > S.exp - 5 * 60 * 1000) refreshToken().catch(() => {});
+  }, 60 * 1000);
+  /* 탭으로 돌아왔을 때 만료됐으면 바로 갱신 */
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden && S.rt && S.exp && Date.now() > S.exp) refreshToken().catch(() => {});
+  });
 });
 window.addEventListener('resize', () => { if (S.view === 'month') renderGrid(); if (S.sel) $('scrim').hidden = false; });
