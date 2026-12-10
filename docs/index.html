@@ -414,13 +414,14 @@ footer a{color:#c9d2e6}
   const fileHref = (a, which) => (a.files && a.files[which]) ? a.files[which] : "";
   // 버전을 올릴 때는 ver 과 files 의 파일 이름만 바꾸면 됨
   const pcApps = [
-    { id: "dW_update", ver: "1.1.8", upd: "12-10 업데이트 뒤 실행 중이던 프로그램 자동 재실행", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
-      files: { zip: "exe/dW_update_v1.1.8.zip" },
-      note: "무설치 zip · dW_update_v1.1.8",
+    { id: "dW_update", ver: "1.1.9", upd: "12-10 목록 머리글을 눌러 정렬 · 목록 표시 개선", desc: "dW 시리즈 업데이트 관리 (확인 · 알림 · 자동 설치)",
+      files: { zip: "exe/dW_update_v1.1.9.zip" },
+      note: "무설치 zip · dW_update_v1.1.9",
       feats: ["받을 폴더 지정(C:\\dW_Series) · zip 자동 압축 해제",
               "체크해서 한 번에 설치 · 자기 자신도 업데이트",
               "새 버전이 나오면 알림",
-              "줄을 더블클릭하면 바로 실행"] },
+              "줄을 더블클릭하면 바로 실행",
+              "머리글을 눌러 정렬 (프로그램·설치된 버전·최신 버전·상태)"] },
     { id: "dW_capture", ver: "1.22.1", upd: "12-10 기존 창 자동 종료·교체 및 편집기 색상·도구줄 개선", desc: "화면 캡처 + 간단 페인트 편집",
       files: { zip: "exe/dW_capture_v1.22.1.zip" },
       feats: ["Ctrl+Shift+C 영역 캡처 · 멀티 모니터",
