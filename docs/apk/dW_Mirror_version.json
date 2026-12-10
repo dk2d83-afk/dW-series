@@ -1,14 +1,14 @@
 {
   "app": "dW_Mirror",
-  "versionCode": 42,
-  "versionName": "1.1.17",
+  "versionCode": 43,
+  "versionName": "1.1.18",
   "apkFileId": "",
-  "apkName": "dW_Mirror_v1.1.17.apk",
-  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.17.apk",
-  "md5": "5b8d4471d2547631018e548b98d2c130",
+  "apkName": "dW_Mirror_v1.1.18.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.18.apk",
+  "md5": "1d5f215602912559bb2c97a9dd827f2b",
   "size": 305393,
-  "notes": "알림 권한은 선택 — 필수 권한 경고에서 제외(경고 없이 공유) · 알림 [설정]은 앱 알림 설정 화면으로",
+  "notes": "기본 중계 서버를 relay.dwcalendarplus.com 으로 변경 (옛 주소는 자동 이전)",
   "pc": "dW_Mirror_v1.1.9.exe",
   "maker": "도희아빠",
-  "updated": "2026-12-09"
+  "updated": "2026-12-11"
 }
