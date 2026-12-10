@@ -1,5 +1,5 @@
 /* =========================================================================
- * dW_Calendar 웹 v1.0.39 — 제작자 도희아빠
+ * dW_Calendar 웹 v1.0.40 — 제작자 도희아빠
  * 구글 캘린더 · 할 일(Tasks) 연동 / 음력 · 공휴일 · 날씨 / 테마
  * core: 설정 · 상태 · 인증 · API · 화면 전환
  * ========================================================================= */
@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.39';
+const VERSION = '1.0.40';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {
@@ -140,7 +140,7 @@ async function refreshToken() {
     S.token = j.access_token;
     S.exp = Date.now() + Math.max(60, Number(j.expires_in || 3600) - 60) * 1000;
     if (j.email) S.email = j.email;
-    S.authErr = false;
+    S.authErr = false; S.scopeMsg = '';
     saveSession();
     return S.token;
   })();
@@ -211,14 +211,9 @@ function requestLoginFallback() {
   catch (e) { tokenClient.requestAccessToken(); }
 }
 
+/* 로그아웃 — 이 브라우저에서만 세션을 지운다. 구글 쪽 연결까지 끊지 않아
+   다음에 로그인할 때 동의 화면을 처음부터 다시 고르지 않아도 된다. */
 async function signOut() {
-  if (S.rt) {
-    try {
-      await fetch(AUTH + '/logout', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ rt: S.rt }),
-      });
-    } catch (e) {}
-  }
   if (S.token && window.google && google.accounts && google.accounts.oauth2) {
     try { google.accounts.oauth2.revoke(S.token, () => {}); } catch (e) {}
   }
@@ -233,7 +228,7 @@ async function signOut() {
 
 function needLogin(msg) {
   S.authErr = true;
-  $('loginNote').textContent = msg || '연결이 만료되었습니다. 다시 로그인해 주세요.';
+  $('loginNote').textContent = msg || S.scopeMsg || '연결이 만료되었습니다. 다시 로그인해 주세요.';
   $('loginOverlay').hidden = false;
 }
 
@@ -264,6 +259,12 @@ async function api(path, opts = {}) {
   if (!res.ok) {
     let detail = '';
     try { const j = await res.json(); detail = (j.error && (j.error.message || j.error.status)) || ''; } catch (e) {}
+    /* v1.0.40: 로그인할 때 구글 동의 화면에서 권한을 덜 고르면 여기로 온다 */
+    if (res.status === 403 && /insufficient/i.test(detail)) {
+      S.authErr = true;
+      S.scopeMsg = '권한이 부족합니다. [Google로 로그인]을 다시 눌러 캘린더·할 일·드라이브 권한을 모두 허용해 주세요.';
+      throw new AuthError('scope');
+    }
     throw new Error(detail || ('HTTP ' + res.status));
   }
   return res.json();
