@@ -1,5 +1,5 @@
 /* =========================================================================
- * dW_Calendar 웹 v1.0.33 — 제작자 도희아빠
+ * dW_Calendar 웹 v1.0.39 — 제작자 도희아빠
  * 구글 캘린더 · 할 일(Tasks) 연동 / 음력 · 공휴일 · 날씨 / 테마
  * core: 설정 · 상태 · 인증 · API · 화면 전환
  * ========================================================================= */
@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.38';
+const VERSION = '1.0.39';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {
@@ -197,15 +197,14 @@ function acceptToken(token, expiresIn) {
   S.authErr = false;
 }
 
-async function requestLogin() {
+/* 기본 로그인은 항상 인증 서버(Refresh Token) 쪽으로 보낸다 */
+function requestLogin() {
   const back = location.origin + location.pathname;
-  try {
-    const ctl = new AbortController();
-    const t = setTimeout(() => ctl.abort(), 2500);
-    const r = await fetch(AUTH + '/health', { signal: ctl.signal, cache: 'no-store' });
-    clearTimeout(t);
-    if (r.ok) { location.href = AUTH + '/login?return=' + encodeURIComponent(back); return; }
-  } catch (e) {}
+  location.href = AUTH + '/login?return=' + encodeURIComponent(back);
+}
+
+/* 예비 로그인 — 인증 서버가 응답하지 않을 때만 쓰는 구글 GIS(1시간짜리 토큰) */
+function requestLoginFallback() {
   if (!tokenClient) initAuth();
   if (!tokenClient) { toast('구글 로그인을 준비하지 못했습니다'); return; }
   try { tokenClient.requestAccessToken({ prompt: S.authErr ? 'consent' : '' }); }
@@ -481,6 +480,8 @@ window.addEventListener('DOMContentLoaded', () => {
   applyThemeFont();
   wireUI();
   buildSettings();
+  const gis = $('gisLogin');
+  if (gis) gis.addEventListener('click', (e) => { e.preventDefault(); requestLoginFallback(); });
   const fromHash = readLoginHash();          // 구글 로그인에서 돌아온 경우
   (async () => {
     if (await ensureSession()) { await boot(fromHash); }
