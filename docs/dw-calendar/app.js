@@ -1,5 +1,5 @@
 /* =========================================================================
- * dW_Calendar 웹 v1.0.40 — 제작자 도희아빠
+ * dW_Calendar 웹 v1.0.41 — 제작자 도희아빠
  * 구글 캘린더 · 할 일(Tasks) 연동 / 음력 · 공휴일 · 날씨 / 테마
  * core: 설정 · 상태 · 인증 · API · 화면 전환
  * ========================================================================= */
@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.40';
+const VERSION = '1.0.41';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {
@@ -139,7 +139,10 @@ async function refreshToken() {
     if (!j.access_token) throw new Error('토큰을 받지 못했습니다');
     S.token = j.access_token;
     S.exp = Date.now() + Math.max(60, Number(j.expires_in || 3600) - 60) * 1000;
-    if (j.email) S.email = j.email;
+    if (j.email) {
+      S.email = j.email;
+      const ab = $('accountBtn'); if (ab) ab.textContent = S.email;   // 계정 칸에 바로 보이게
+    }
     S.authErr = false; S.scopeMsg = '';
     saveSession();
     return S.token;
@@ -453,7 +456,7 @@ async function boot(fresh) {
   await loadAll();
   await loadTasks();
   const mail = await loadEmail();
-  $('accountBtn').textContent = mail || '연결됨';
+  $('accountBtn').textContent = mail || S.email || '연결됨';
   $('stAccount').textContent = mail || '연결됨';
 }
 
