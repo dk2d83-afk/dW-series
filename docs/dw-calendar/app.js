@@ -1,5 +1,5 @@
 /* =========================================================================
- * dW_Calendar 웹 v1.0.41 — 제작자 도희아빠
+ * dW_Calendar 웹 v1.0.42 — 제작자 도희아빠
  * 구글 캘린더 · 할 일(Tasks) 연동 / 음력 · 공휴일 · 날씨 / 테마
  * core: 설정 · 상태 · 인증 · API · 화면 전환
  * ========================================================================= */
@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.41';
+const VERSION = '1.0.42';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {

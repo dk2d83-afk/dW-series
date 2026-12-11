@@ -13,6 +13,29 @@ const FONTS = [
   { id: 'system', name: '기본' },
 ];
 
+/* v1.0.42 — 업데이트 내역: 한 관에 한 줄, 핵심만. 웹 버전은 앱과 따로 번호를 맥긴다. */
+const HISTORY = [
+  ['1.0.42', '12-11', '업데이트 내역 버튼 추가'],
+  ['1.0.41', '12-10', '로그인하면 계정 칸에 메일 주소 표시'],
+  ['1.0.40', '12-10', '로그아웃은 이 브라우저만 · 권한 안내 꾸밈'],
+  ['1.0.39', '12-10', '로그인 예비 경로(구글 간편 로그인)'],
+  ['1.0.38', '12-10', '창을 닫아도 로그인 유지 · 만료되면 자동 갱신'],
+  ['1.0.37', '12-09', '일정 색 차분하게 · 원색 · 왼쪽 띠에서 골라'],
+  ['1.0.36', '12-09', '로그인 화면에 버전 표시'],
+  ['1.0.35', '12-09', '로그인 화면 크기 키움'],
+  ['1.0.34', '12-08', '웹 버전 첫 공개 · 임시 테스트 시작'],
+];
+
+function openHistory() {
+  const list = $('histList');
+  if (list && !list.childElementCount) {
+    list.innerHTML = HISTORY.map(([v, d, t]) =>
+      `<li><b>웹 v${v}</b><span class="hd">${d}</span><span class="ht">${t}</span></li>`).join('');
+  }
+  $('histModal').hidden = false;
+}
+function closeHistory() { $('histModal').hidden = true; }
+
 function buildSettings() {
   const tg = $('themeGrid');
   tg.innerHTML = THEMES.LIST.map((t) => `<button class="chip" data-theme-id="${t.id}">${t.name}</button>`).join('');
@@ -136,10 +159,25 @@ function wireUI() {
     toast(`${city[0]} 날씨로 바꿨습니다`);
   });
 
+  // 업데이트 내역 (아래바 · 설정 · 로그인 화면)
+  $('histBtn').addEventListener('click', openHistory);
+  $('histInfo').addEventListener('click', openHistory);
+  $('histClose').addEventListener('click', closeHistory);
+  $('histDone').addEventListener('click', closeHistory);
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest && e.target.closest('#histLogin');
+    if (!a) return;
+    e.preventDefault(); openHistory();
+  });
+
   // 키보드
   document.addEventListener('keydown', (e) => {
     const tag = (e.target.tagName || '').toLowerCase();
     if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+    if (!$('histModal').hidden) {
+      if (e.key === 'Escape') closeHistory();
+      return;
+    }
     if (!$('eventModal').hidden || !$('taskModal').hidden || !$('settingsModal').hidden) {
       if (e.key === 'Escape') { closeEventEditor(); closeTaskEditor(); $('settingsModal').hidden = true; }
       return;
