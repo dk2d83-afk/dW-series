@@ -701,3 +701,12 @@ body.cs-stripe .bar:not(.done),body.cs-stripe .tvChip:not(.done),body.cs-stripe 
 body[data-theme="light"].cs-stripe .bar:not(.done),body[data-theme="light"].cs-stripe .tvChip:not(.done),
 body[data-theme="light"].cs-stripe .tvEv:not(.done){
   background-image:linear-gradient(90deg,transparent 0 5px,rgba(255,255,255,.86) 5px) !important;color:#1f2937 !important}
+
+/* v1.0.43: 월간 막대 끝 완료 체크 단추 */
+.bar.hasChk{padding-right:22px !important;position:absolute}
+.barChk{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:14px;height:14px;border-radius:50%;
+  border:1.5px solid rgba(255,255,255,.85);background:rgba(0,0,0,.12);color:#fff;font-size:10px;line-height:11px;
+  text-align:center;cursor:pointer !important;text-decoration:none;display:inline-block;box-sizing:border-box}
+.barChk:hover{background:rgba(255,255,255,.3)}
+.bar.done .barChk{background:rgba(255,255,255,.35);font-weight:700}
+body[data-theme="light"].cs-soft .barChk,body[data-theme="light"].cs-stripe .barChk{border-color:currentColor;color:inherit}

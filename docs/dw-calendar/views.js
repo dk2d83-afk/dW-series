@@ -101,13 +101,19 @@ function renderGrid() {
       if (b.openL) cls.push('cont-l');
       if (b.openR) cls.push('cont-r');
       if (b.startCol === b.endCol) cls.push('single');
+      // v1.0.43: 막대 끝 체크 단추 (안드로이드처럼 눌러서 완료) — 쓰기 가능한 캘린더 · 다음 주로 이어지지 않는 마지막 조각만
+      const bc = calById(b.e.calId);
+      const chk = !b.openR && !(bc && !bc.writable);
+      if (chk) cls.push('hasChk');
       const narrowBar = narrow && b.startCol === b.endCol && b.e.allDay === false;
       const dd = typeof ddayPrefix === 'function' ? ddayPrefix(b.e) : '';
       const label = dd + (b.e.allDay ? b.e.title
         : (narrowBar ? b.e.title : `${hhmm(b.e.start)} ${b.e.title}`));
       return `<div class="${cls.join(' ')}" style="left:calc(${left}% + 1px);width:calc(${width}% - 3px);top:${top}px;`
         + `background:${b.e.done ? '#8a8f98' : b.e.baseColor}" data-ev="${esc(b.e.id)}" data-cal="${esc(b.e.calId)}" data-lane="${b.lane}" `
-        + `title="${esc(b.e.title)}">${esc(label)}</div>`;
+        + `title="${esc(b.e.title)}">${esc(label)}`
+        + (chk ? `<span class="barChk" data-act="done" title="${b.e.done ? '완료 취소' : '완료'}">${b.e.done ? '✓' : ''}</span>` : '')
+        + `</div>`;
     });
     const overflow = laneCount > 12 ? `<div class="more">+${laneCount - 12}</div>` : '';
     html.push(`<div class="week" data-lanes="${Math.max(lanes, 1)}" style="min-height:${h}px"><div class="bars">${bars.join('')}</div>${parts.join('')}${overflow}</div>`);
@@ -124,6 +130,15 @@ function renderGrid() {
     el.addEventListener('click', () => {
       const [y, m, d] = el.dataset.date.split('-').map(Number);
       openSheet(new Date(y, m - 1, d));
+    });
+  });
+  grid.querySelectorAll('.barChk').forEach((c) => {
+    c.addEventListener('pointerdown', (x) => x.stopPropagation());      // 끌기 시작 막기
+    c.addEventListener('click', (x) => {
+      x.stopPropagation(); x.preventDefault();
+      const bar = c.closest('.bar');
+      const found = S.events.find((e) => e.id === bar.dataset.ev && e.calId === bar.dataset.cal);
+      if (found) toggleDone(found);
     });
   });
   grid.querySelectorAll('.bar').forEach((el) => {
