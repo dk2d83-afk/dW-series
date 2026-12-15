@@ -1,0 +1,14 @@
+{
+  "app": "dW_Mirror",
+  "versionCode": 44,
+  "versionName": "1.1.19",
+  "apkFileId": "",
+  "apkName": "dW_Mirror_v1.1.19.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.19.apk",
+  "md5": "c83a6819c6215e34696ce4d43c1eaf9b",
+  "size": 305393,
+  "notes": "중계 서버 비밀키 칸 추가 — 암호를 건 서버에 연결",
+  "pc": "dW_Mirror_v1.1.9.exe",
+  "maker": "도희아빠",
+  "updated": "2026-12-11"
+}
