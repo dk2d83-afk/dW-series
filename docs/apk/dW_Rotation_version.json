@@ -1,11 +1,11 @@
 {
   "app": "dW_Rotation",
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "apkName": "dW_Rotation_v1.0.17.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Rotation_v1.0.17.apk",
-  "md5": "8389a427edbdb9d4ca0dfe562f58ec9c",
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "apkName": "dW_Rotation_v1.0.18.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Rotation_v1.0.18.apk",
+  "md5": "e849043f7ca93f4b2345af59ad6ad073",
   "size": 282741,
-  "notes": "회전 모드에 끄기 추가 · 강제 회전 멈추고 기기 기본으로",
-  "updated": "2026-12-14"
+  "notes": "알림창 버튼 선택 추가 · 6개 중 원하는 버튼만 표시",
+  "updated": "2026-12-17"
 }
