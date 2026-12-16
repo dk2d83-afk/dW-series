@@ -1,0 +1,13 @@
+{
+  "app": "dW_Files",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkName": "dW_Files_v1.0.0.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.0.apk",
+  "md5": "40d16914eb8ee2aa1472ba6722270692",
+  "sha256": "5383c3f3847eb756603db94c12e6745888207655cf06c3f41bf2484ae289a941",
+  "size": 328829,
+  "notes": "첫 판 — 홈 12칸·서랍 3탭·용량 막대 목록·복사/이동/삭제/압축/공유·저장소 분석·내장 뷰어·원격(FTP/WebDAV)·내장 FTP 서버",
+  "maker": "도희아빠",
+  "updated": "2026-12-17"
+}
