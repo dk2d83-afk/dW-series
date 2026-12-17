@@ -563,6 +563,17 @@ body.dragging #grid .bar,body.dragging .tvChip,body.dragging .tvEv,body.dragging
 .ppRow{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:10px;background:var(--panel2);border:1px solid var(--line);cursor:pointer}
 .ppRow .sevColor{align-self:stretch}
 .ppBtns{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.ppAll{display:flex;gap:8px;margin:6px 0}
+.ppAll .pill{flex:1}
+.ppDays .pill{flex:1}
+.ppCount{margin-top:8px}
+.ppDirect{display:flex;align-items:center;gap:8px;width:100%;margin-top:8px;padding:12px 14px;border-radius:12px;background:var(--panel2);border:1px solid var(--accent,var(--line));color:var(--text);cursor:pointer;text-align:left}
+.ppDirectMain{font-weight:700}
+.ppDirect small{color:var(--muted)}
+.ppDirectArrow{margin-left:auto;color:var(--muted)}
+.ppPick{display:flex;gap:8px;margin-top:8px}
+.ppPick[hidden]{display:none}
+.ppDate{flex:1;padding:8px 10px;border-radius:10px;background:var(--panel2);border:1px solid var(--line);color:var(--text);color-scheme:dark light}
 @media (max-width:640px){.spBox .pill{padding:5px 8px;font-size:12px}}
 
 /* v1.0.15 위쪽 년·월 글씨 크게 · 눌러서 년·월 이동 */

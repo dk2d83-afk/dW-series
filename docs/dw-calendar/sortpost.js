@@ -1,7 +1,7 @@
 /* =========================================================================
  * dW_Calendar 웹 — 정렬 기준 · 미루기 (안드로이드 Calendar+ v1.0.98 과 맞춤, v1.0.15)
  *  · [⇅ 정렬] 같은 날 일정 차례: 1차 → 2차 → 3차 (완료 일정은 언제나 맨 아래)
- *  · [⏭ 미루기] 어제까지 미완료 → 오늘/내일로,  금일 미완료 → 내일로
+ *  · [⏭ 미루기] 어제까지 미완료 → 오늘·내일·모레·글피·직접 선택,  금일 미완료 → 내일·모레·글피·직접 선택 (v1.0.53)
  *    (반복 회차 · 디데이 · 여러 날 · 읽기 전용 · 완료 일정은 빼 둠)
  * 제작자 도희아빠
  * ========================================================================= */
@@ -111,30 +111,55 @@ async function openPostpone() {
     return;
   }
   const n1 = r.overdue.length, n2 = r.todayList.length;
-  m.querySelector('.xBody').innerHTML = `<button class="xRow" data-k="over"${n1 ? '' : ' disabled'}><span class="xIcon">⏪</span><span class="xMain"><b>어제까지 미완료 일정</b><small>${n1 ? `지난 미완료 일정 ${n1}개 · 오늘·내일로` : '지난 미완료 일정 없음'}</small></span></button>`
-    + `<button class="xRow" data-k="today"${n2 ? '' : ' disabled'}><span class="xIcon">📅</span><span class="xMain"><b>금일 일정</b><small>${n2 ? `오늘 미완료 일정 ${n2}개 · 내일로` : '오늘 미완료 일정 없음'}</small></span></button>`;
+  m.querySelector('.xBody').innerHTML = `<button class="xRow" data-k="over"${n1 ? '' : ' disabled'}><span class="xIcon">⏪</span><span class="xMain"><b>어제까지 미완료 일정</b><small>${n1 ? `지난 미완료 일정 ${n1}개 · 오늘·내일·모레·글피·직접 선택` : '지난 미완료 일정 없음'}</small></span></button>`
+    + `<button class="xRow" data-k="today"${n2 ? '' : ' disabled'}><span class="xIcon">📅</span><span class="xMain"><b>금일 일정</b><small>${n2 ? `오늘 미완료 일정 ${n2}개 · 내일·모레·글피·직접 선택` : '오늘 미완료 일정 없음'}</small></span></button>`;
   m.querySelectorAll('.xRow').forEach((b) => b.addEventListener('click', () => showPostponeList(b.dataset.k === 'over' ? 'over' : 'today', r)));
 }
 
 function showPostponeList(kind, r) {
   const list = kind === 'over' ? r.overdue : r.todayList;
   const skip = kind === 'over' ? r.skipOver : r.skipToday;
+  // v1.0.53 휴대폰 앱과 같은 미루기 창: 전체 선택/해제 · 내일(+1)·모레(+2)·글피(+3) · 직접 선택
+  const days = kind === 'over' ? [[0, '오늘'], [1, '내일(+1)'], [2, '모레(+2)'], [3, '글피(+3)']]
+                               : [[1, '내일(+1)'], [2, '모레(+2)'], [3, '글피(+3)']];
   const m = xModal(kind === 'over' ? '⏭ 미완료 일정 미루기' : '⏭ 금일 일정 미루기',
-    `<div class="xHint">${kind === 'over' ? `지난 미완료 일정 ${list.length}개 — 옮길 것을 골라 주세요` : `금일 미완료 일정 ${list.length}개 — 내일로 옮길 것을 골라 주세요`}</div>`
+    `<div class="xHint">${kind === 'over' ? `지난 미완료 일정 ${list.length}개 — 미룰 날짜를 골라 주세요` : `금일 미완료 일정 ${list.length}개 — 미룰 날짜를 골라 주세요`}</div>`
+    + '<div class="ppAll"><button class="pill" data-all="1">전체 선택</button><button class="pill" data-all="0">전체 해제</button></div>'
     + '<div class="ppList">' + list.map((e, i) => `<label class="ppRow"><input type="checkbox" data-i="${i}" checked>`
       + `<span class="sevColor" style="background:${e.baseColor}"></span><span class="xMain"><b>${esc(e.title)}</b>`
       + `<small>${e.start.getMonth() + 1}.${e.start.getDate()} ${e.allDay ? '종일' : hhmm(e.start)} · ${esc(e.calName)}</small></span></label>`).join('') + '</div>'
     + (skip ? `<div class="xHint">${kind === 'over' ? '반복 일정·디데이 일정·오늘까지 이어지는 일정은 빼 두었습니다' : '반복 일정·디데이 일정·여러 날 일정은 빼 두었습니다'}</div>` : '')
-    + '<div class="ppBtns">' + (kind === 'over' ? '<button class="pill accent" data-to="0">오늘로 미루기</button>' : '')
-    + '<button class="pill accent" data-to="1">내일로 미루기</button></div>', true);
-  const btns = m.querySelectorAll('.ppBtns button');
+    + '<div class="xHint ppCount"></div>'
+    + '<div class="ppBtns ppDays">' + days.map(([to, nm]) => `<button class="pill accent" data-to="${to}">${nm}</button>`).join('') + '</div>'
+    + '<button class="ppDirect" type="button"><span class="ppDirectMain">📅 직접 선택</span><small>날짜를 눌러 고르기</small><span class="ppDirectArrow">›</span></button>'
+    + '<div class="ppPick" hidden><input type="date" class="ppDate"><button class="pill accent ppGo">이 날짜로 미루기</button></div>'
+    + '<div class="ppBtns"><button class="pill ppCancel">취소</button></div>', true);
   const picked = () => [...m.querySelectorAll('.ppRow input:checked')].map((c) => list[Number(c.dataset.i)]);
-  const label = () => btns.forEach((b) => { b.textContent = (b.dataset.to === '0' ? '오늘로 미루기' : '내일로 미루기') + ` (${picked().length})`; b.disabled = !picked().length; });
-  m.querySelectorAll('.ppRow input').forEach((c) => c.addEventListener('change', label)); label();
-  btns.forEach((b) => b.addEventListener('click', async () => {
+  const dayBtns = [...m.querySelectorAll('.ppDays button')];
+  const goBtn = m.querySelector('.ppGo');
+  const dateIn = m.querySelector('.ppDate');
+  const label = () => {
+    const n = picked().length;
+    m.querySelector('.ppCount').textContent = `미룰 날짜를 골라 주세요 · ${n}개`;
+    dayBtns.forEach((b) => { b.disabled = !n; });
+    goBtn.textContent = `이 날짜로 미루기 (${n})`;
+    goBtn.disabled = !n || !dateIn.value;
+  };
+  m.querySelectorAll('.ppRow input').forEach((c) => c.addEventListener('change', label));
+  m.querySelectorAll('[data-all]').forEach((b) => b.addEventListener('click', () => {
+    m.querySelectorAll('.ppRow input').forEach((c) => { c.checked = b.dataset.all === '1'; }); label();
+  }));
+  m.querySelector('.ppCancel').addEventListener('click', closeXModal);
+  m.querySelector('.ppDirect').addEventListener('click', () => {
+    const pick = m.querySelector('.ppPick'); pick.hidden = false;
+    if (!dateIn.value) dateIn.value = isoOf(addDays(day0(new Date()), 1));
+    dateIn.min = isoOf(day0(new Date())); label();
+    if (dateIn.showPicker) { try { dateIn.showPicker(); } catch (e) { dateIn.focus(); } } else dateIn.focus();
+  });
+  dateIn.addEventListener('change', label);
+  async function move(target, where, btn) {
     const items = picked(); if (!items.length) { toast('옮길 일정을 고르지 않았습니다'); return; }
-    const target = addDays(day0(new Date()), Number(b.dataset.to));
-    btns.forEach((x) => { x.disabled = true; }); b.textContent = '옮기는 중…';
+    m.querySelectorAll('button').forEach((x) => { x.disabled = true; }); btn.textContent = '옮기는 중…';
     let ok = 0, fail = 0;
     for (const e of items) {
       try {
@@ -153,9 +178,18 @@ function showPostponeList(kind, r) {
       } catch (err) { if (err instanceof AuthError) { closeXModal(); needLogin(); return; } fail++; }
     }
     closeXModal();
-    toast(`미완료 일정 ${ok}개를 ${b.dataset.to === '0' ? '오늘' : '내일'}로 미뤘습니다` + (fail ? ` · ${fail}개는 옮기지 못했습니다` : ''));
+    toast(`미완료 일정 ${ok}개를 ${where}로 미뤘습니다` + (fail ? ` · ${fail}개는 옮기지 못했습니다` : ''));
     loadEvents().catch(() => {});
-  }));
+  }
+  const whereOf = { 0: '오늘', 1: '내일', 2: '모레', 3: '글피' };
+  dayBtns.forEach((b) => b.addEventListener('click', () =>
+    move(addDays(day0(new Date()), Number(b.dataset.to)), whereOf[b.dataset.to], b)));
+  goBtn.addEventListener('click', () => {
+    if (!dateIn.value) { toast('날짜를 골라 주세요'); return; }
+    const t = new Date(dateIn.value + 'T00:00:00');
+    move(t, `${t.getMonth() + 1}월 ${t.getDate()}일`, goBtn);
+  });
+  label();
 }
 
 (function setupSortPost() {
