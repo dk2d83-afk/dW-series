@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkName": "dW_Files_v1.0.4.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.4.apk",
-  "md5": "cca1f2d4081d5fb3024e3342d19afb1e",
-  "sha256": "c5039176cf9040de54580fa4abb289f650904665159e6e707241ea8fce770ab0",
-  "size": 494096,
-  "notes": "홈을 화면 폭에 꽉 차는 컬러 격자 타일로(폰 3열·차량/태블릿 4~5열, 상단 저장소 바+ADB·간편 연결) · 저장소 분석 폴더 트리+가로 초록 게이지 · 클라우드(Google Drive) 앱 안 탐색·내려받기·올리기 · 숨김 폴더(.thumbnails) 일관 가리기 · FTP 길게 누르기 메뉴·TYPE I·진행률 · HTML 웹 화면([코드 보기]) · 동영상 가운데 정렬·오버레이 컨트롤·쓸기 전체화면 · ADB 모든 사설망 대역 스캔·재시도·127.0.0.1 · 앱 화면 「설치된 앱」 기본+열기/정보/삭제",
+  "versionCode": 6,
+  "versionName": "1.0.5",
+  "apkName": "dW_Files_v1.0.5.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.5.apk",
+  "md5": "80c9f80878e9dfa83c3663e575a48807",
+  "sha256": "523fd55072a9c3c9d2d69d8dddf2d55e3c89f030bfea2740ef2feacd6f667633",
+  "size": 518672,
+  "notes": "메인 메뉴 개편(검색·빠른 접근·카테고리 리스트) · 앨범 아트·폴더/PDF 썸네일 · 백그라운드 음악 플레이어 · 이미지 쓸어 넘기기 · 동영상 하단 바 · 보안 폴더 패턴 잠금",
   "maker": "도희아빠",
   "updated": "2026-12-17"
 }
