@@ -4,9 +4,9 @@
   "versionName": "1.0.1",
   "apkName": "dW_Files_v1.0.1.apk",
   "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.1.apk",
-  "md5": "0698de411b9f61ce4c15f57bf0c30d12",
-  "sha256": "e206b4a4baac3d9f74ac71b37c3061e61b7f9b45b38ac37fa5837515221821b6",
-  "size": 341117,
+  "md5": "41299e067ce5f619f43f8e28903c65b1",
+  "sha256": "b32ce8bebbc49d9cfc39539fbb9cc9fefe1663a0e63bb9e94d43a785d911ba63",
+  "size": 337021,
   "notes": "홈 칸을 누르면 앱이 꺼지던 문제(목록 화면 ListView 이중 부모)와 저장소 분석 멈춤(화면 겹쳐 쌓기·전체 해시) 수정 · APK 실제 아이콘·사진 썸네일·형식 배지(PDF·W·X·P) · 크기·날짜 표기 정리 · 앱 아이콘 dW 알약 원형 마스크 잘림 수정",
   "maker": "도희아빠",
   "updated": "2026-12-17"
