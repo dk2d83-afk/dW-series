@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 6,
-  "versionName": "1.0.5",
-  "apkName": "dW_Files_v1.0.5.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.5.apk",
-  "md5": "80c9f80878e9dfa83c3663e575a48807",
-  "sha256": "523fd55072a9c3c9d2d69d8dddf2d55e3c89f030bfea2740ef2feacd6f667633",
-  "size": 518672,
-  "notes": "메인 메뉴 개편(검색·빠른 접근·카테고리 리스트) · 앨범 아트·폴더/PDF 썸네일 · 백그라운드 음악 플레이어 · 이미지 쓸어 넘기기 · 동영상 하단 바 · 보안 폴더 패턴 잠금",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkName": "dW_Files_v1.0.6.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.6.apk",
+  "md5": "7cd46247ee12cf0ba30ca0f8100f585a",
+  "sha256": "a9de6aa1eef5ce8784d99d1093d7d1f24c3c2ead5c6b297d0841f96e73539e4d",
+  "size": 526864,
+  "notes": "숨김 파일 표시 상태 표시 · 이미지 넘김 순서·부드러운 페이징 · zip 앱 안 압축 뷰어 · 클라우드 로그인만으로 연결",
   "maker": "도희아빠",
   "updated": "2026-12-17"
 }
