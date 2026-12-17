@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkName": "dW_Files_v1.0.8.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.8.apk",
-  "md5": "66473da218723a2c7c34d08b9b62804f",
-  "sha256": "81bbf33199b1a4171506ed7adb07b662779f1cf7e04d258731fec8b1261d9b5f",
-  "size": 530960,
-  "notes": "뷰어 메뉴·스와이프 개선 · 폴더 용량 표기 제거 · 저장소 분석 개편",
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkName": "dW_Files_v1.0.9.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.9.apk",
+  "md5": "d0d350b5c3e793db8819b4c5a76c97ac",
+  "sha256": "6188e99a6e335d325f8bd7523051aaa3ba18024d80a0dceb0138813925270cf4",
+  "size": 555536,
+  "notes": "클라우드 추가(OneDrive·마이박스·Dropbox·WebDAV) · ADB APK 설치 · 간편 연결 개선",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
