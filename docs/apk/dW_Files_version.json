@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkName": "dW_Files_v1.0.2.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.2.apk",
-  "md5": "510dc79ad1a4903feb10f6b7b5e4aca4",
-  "sha256": "5433399cf9793682b792366634ea0deb480d69b88128b2db2ac11e656c36d6a0",
-  "size": 382077,
-  "notes": "테마가 거꾸로 바뀌던 것·목록 세로 초록 막대를 고치고 가로 구분선을 넣음 · 저장소 분석은 큰 순서 + 초록 비율 막대·%, 카테고리는 폴더부터 · 번호 하나로 기기끼리 주고받는 간편 연결(같은 와이파이·다른 망) · 앱 다운로드/전부 탭·판·용량·정렬, 음악 이전/다음·섞기·반복, 동영상 자막(고르기·크기·글꼴)",
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkName": "dW_Files_v1.0.3.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.3.apk",
+  "md5": "e5ee69ab58e3c8baa77ad6d421f4b776",
+  "sha256": "23abc05c2fe7070737426dd8829f596e4722ea47ecff4a4850be455b239b72b7",
+  "size": 465424,
+  "notes": "홈을 저장소 요약·빠른 접근·미디어·도구 카드로 묶음 · 선택 모드 상단 전체/반전 선택·하단 5칸+더 보기, 선택 줄 체크·배경 강조 · 설정에서 하단 버튼 차례·아이콘/글자 크기, 홈·목록 [－][＋] 전체 배율 · 간편 연결 실패 원인 표시 · 카테고리 폴더 아이콘·동영상 ▶ 아이콘 · 동영상 재생 실패 보호 · 무선 ADB 저장소(파일 넣기·APK 설치) · PIN 보안 폴더",
   "maker": "도희아빠",
   "updated": "2026-12-17"
 }
