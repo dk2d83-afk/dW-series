@@ -180,7 +180,7 @@ footer a{color:#c9d2e6}
           <a href="#a-mirror"><span class="ic"><img src="icons/dW_Mirror.png?v=8" alt="dW_Mirror 아이콘" width="128" height="128"></span><span>dW_Mirror</span></a>
           <a href="#a-bluetalk"><span class="ic"><img src="icons/dW_Bluetalk.png?v=8" alt="dW_Bluetalk 아이콘" width="128" height="128"></span><span>dW_Bluetalk</span></a>
           <a href="#a-navi"><span class="ic"><img src="icons/dW_Navi.png?v=20261214" alt="dW_Navi 아이콘" width="128" height="128"></span><span>dW_Navi</span></a>
-          <a href="#a-files"><span class="ic"><img src="icons/dW_Files.png?v=20261217b" alt="dW_Files 아이콘" width="128" height="128"></span><span>dW_Files</span></a>
+          <a href="#a-files"><span class="ic"><img src="icons/dW_Files.png?v=20261217c" alt="dW_Files 아이콘" width="128" height="128"></span><span>dW_Files</span></a>
         </nav>
       </div>
     </div>
@@ -354,23 +354,25 @@ footer a{color:#c9d2e6}
         </div>
       </article>
       <article class="card" id="a-files">
-        <img src="icons/dW_Files.png?v=20261217b" alt="dW_Files 아이콘" width="128" height="128">
+        <img src="icons/dW_Files.png?v=20261217c" alt="dW_Files 아이콘" width="128" height="128">
         <div>
-          <h3>dW_Files<span class="ver">v1.0.3</span><span class="chip">Android</span></h3>
-          <p>기기 안 저장소를 한눈에 보고 정리하는 파일 관리자 — 저장소 요약·빠른 접근 카드 홈 · 저장소 분석 · 내장 뷰어 · 번호 하나로 기기끼리 주고받는 간편 연결 · 무선 ADB 저장소 · PIN 보안 폴더</p>
+          <h3>dW_Files<span class="ver">v1.0.4</span><span class="chip">Android</span></h3>
+          <p>기기 안 저장소를 한눈에 보고 정리하는 파일 관리자 — 꽉 차는 컬러 격자 홈 · 폴더 트리 분석 · 앱 안 Google Drive · 내장 뷰어(HTML·동영상) · 무선 ADB 저장소 · PIN 보안 폴더</p>
           <ul class="feat">
-            <li>홈 — 저장소 사용량·여유 요약, ADB 저장소·간편 연결 큰 카드, 빠른 접근(다운로드·최근·즐겨찾기·앱), 미디어·도구 카드</li>
-            <li>선택 모드 — 상단 전체·반전 선택, 하단 5칸(복사·이동·이름 변경·삭제·더 보기)과 팝업 메뉴, 선택 줄 체크·배경 강조</li>
-            <li>설정에서 하단 버튼 차례·아이콘/글자 크기, 홈·목록 [－][＋]로 전체 배율(0.8x~1.6x)</li>
-            <li>저장소 분석(분류·폴더별 용량 큰 순서 + 초록 막대·%, 큰 파일·임시·중복) · 내장 뷰어 · APK 설치</li>
-            <li>간편 연결 — 같은 와이파이 자동 찾기, 다른 망은 4자리 번호(24MB까지), 실패 시 원인 안내 · 원격 저장소(FTP/WebDAV) · 내장 FTP 서버</li>
-            <li>무선 ADB 저장소 — 같은 와이파이의 기기(5555)를 찾아 폴더 보기·파일 넣기/가져오기·APK 원클릭 설치</li>
-            <li>보안 폴더 — 4~12자리 PIN(솔트+SHA-256)으로 잠그고 앱 비공개 영역에 보관·꺼내기·삭제</li>
+            <li>홈 — 화면 폭에 꽉 차는 컬러 격자 타일(폰 3열 · 차량/태블릿 4~5열). 위에 메인 저장소 용량 바(사용/여유/%), ADB 저장소·간편 연결 퀵 카드</li>
+            <li>저장소 분석 — 폴더 트리로 계속 들어가며 각 줄 글자 뒤에 초록 용량 게이지와 %, 큰 용량 순서</li>
+            <li>클라우드 — 브라우저 대신 앱 안에서 Google Drive 폴더·파일 탐색·내려받기·올리기 · 휴지통 (OAuth loopback+PKCE, 토큰은 기기 안에만)</li>
+            <li>숨김 폴더(.thumbnails)를 목록·이미지/오디오/동영상/문서 분류·분석 어디서도 감춤</li>
+            <li>원격 저장소(FTP/WebDAV) — 길게 누르면 내려받기·이름 변경·삭제·속성, 이진 모드(TYPE I), 진행률 창</li>
+            <li>HTML 은 코드 대신 웹 화면으로 먼저 열고 [코드 보기] 전환 · 동영상은 가운데 정렬, 누를 때 뜨는 [자막]·[전체화면] 컨트롤, 위/아래 쓸기 전체화면</li>
+            <li>무선 ADB 저장소 — 폰의 모든 사설망(wlan·swlan·ap·softap·eth·rndis·usb) 대역을 훑고 푸은 대역 표시, 실패 시 자동 재시도, 127.0.0.1:5555(차량 자신) 지원</li>
+            <li>앱 — 첫 탭 「설치된 앱」(사용자 앱 위주 + 시스템 앱 전환, 열기·앱 정보·삭제) · 둘째 탭 「APK 파일」</li>
+            <li>선택 모드 5칸+더 보기, 아이콘·글자 크기와 [－]/[＋] 전체 배율(0.8x~1.6x), 간편 연결(같은 와이파이·4자리 번호), 내장 FTP 서버, PIN 보안 폴더</li>
           </ul>
         </div>
         <div class="act">
-          <a class="dl setup" href="apk/dW_Files_v1.0.3.apk" download="dW_Files_v1.0.3.apk">APK 받기 (v1.0.3)</a>
-          <div class="note">APK · dW_Files_v1.0.3 · 455KB</div>
+          <a class="dl setup" href="apk/dW_Files_v1.0.4.apk" download="dW_Files_v1.0.4.apk">APK 받기 (v1.0.4)</a>
+          <div class="note">APK · dW_Files_v1.0.4 · 483KB</div>
         </div>
       </article>
     </div>
@@ -401,7 +403,7 @@ footer a{color:#c9d2e6}
         <li>dW_hwPDF: 처음 실행할 때 PDF 엔진을 한 번 내려받습니다.</li>
         <li>dW_Slim: 사진·동영상은 기기 안에서만 처리하고 밖으로 보내지 않습니다.</li>
         <li>dW_Rotation: 화면 방향만 바꾸며 개인정보를 수집하지 않습니다.</li>
-        <li>dW_Files: 파일 이름·목록·설정은 기기 안에만 있고 외부로 보내지 않습니다. 원격 저장소(FTP/WebDAV) 접속 정보는 기기 안에만 저장하며 연결할 때 그 주소로만 보냅니다. 내장 FTP 서버와 간편 연결의 「받기」는 직접 켰을 때만 열리고, 번호를 아는 기기만 들어올 수 있습니다. 간편 연결의 「다른 망(코드)」은 직접 누를 때만 중계 서버를 거쳐 파일을 옮깁니다. 「ADB 저장소」는 직접 연결할 때만 같은 와이파이의 기기(5555)에 붙고, 「보안 폴더」의 파일은 앱 안 비공개 영역에 두며 PIN(솔트+SHA-256)으로만 열립니다. [의견 보내기]는 직접 누를 때만 적은 내용과 앱 이름·버전·안드로이드 버전을 보냅니다.</li>
+        <li>dW_Files: 파일 이름·목록·설정은 기기 안에만 있고 외부로 보내지 않습니다. 원격 저장소(FTP/WebDAV) 접속 정보는 기기 안에만 저장하며 연결할 때 그 주소로만 보냅니다. 내장 FTP 서버와 간편 연결의 「받기」는 직접 켰을 때만 열리고, 번호를 아는 기기만 들어올 수 있습니다. 간편 연결의 「다른 망(코드)」은 직접 누를 때만 중계 서버를 거쳐 파일을 옮깁니다. 「ADB 저장소」는 직접 연결할 때만 같은 망의 기기(5555)에 붙고, 「보안 폴더」의 파일은 앱 안 비공개 영역에 두며 PIN(솔트+SHA-256)으로만 열립니다. 「클라우드(Google Drive)」는 직접 연결할 때만 Google 계정으로 로그인하며, 받은 토큰은 기기 안에만 저장하고 사용자가 고른 폴더·파일만 Google Drive 와 주고받습니다. [의견 보내기]는 직접 누를 때만 적은 내용과 앱 이름·버전·안드로이드 버전을 보냅니다.</li>
         <li>dW_Navi: 집·회사·추가 장소 위젯(또는 바로가기)을 누르면 고른 지도 앱(카카오맵·티맵·네이버지도)으로 넘깁니다. 위치는 '현재 위치로 저장' 할 때만 쓰고, 저장한 좌표는 기기 안에만 있습니다. 아이콘으로 고른 갤러리 사진도 앱 안 폴더에만 복사해 두고 바깥으로 보내지 않습니다. 주소 검색은 기본(기기 지도·OpenStreetMap Photon·Nominatim)과 카카오·네이버 API(사용자가 넣은 키, 하루 무료 한도) 중에서 고르며, API 키는 기기 안에만 두고 검색할 때 그 서비스에만 보냅니다.</li>
         <li>dW_Mirror: 화면·파일·클립보드는 보내는 기기와 받는 기기 사이에서만 오가고 서버에 저장하지 않습니다. 중계 서버는 연결 동안만 전달하며, 접속에는 연결 코드와 4자리 보안 번호가 필요합니다.</li>
         <li>dW_Calendar+: 구글 캘린더·할 일 연동은 본인 계정이 허용한 범위에서만 하며, 일정과 메모는 기기와 구글 계정에만 저장됩니다. <a href="dw-calendar/privacy.html">개인정보처리방침 전문</a></li>
