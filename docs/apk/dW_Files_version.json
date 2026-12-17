@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkName": "dW_Files_v1.0.1.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.1.apk",
-  "md5": "1fb97ae6d09bbf8d7b4e9f6924d6e94b",
-  "sha256": "53867791aa9bad3edb981256083ad22af716213e58324498514388ee952c5b03",
-  "size": 337021,
-  "notes": "홈 칸을 누르면 앱이 꺼지던 문제(목록 화면 ListView 이중 부모)와 저장소 분석 멈춤(화면 겹쳐 쌓기·전체 해시) 수정 · APK 실제 아이콘·사진 썸네일·형식 배지(PDF·W·X·P) · 크기·날짜 표기 정리 · 앱 아이콘 dW 알약 원형 마스크 잘림 수정",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkName": "dW_Files_v1.0.2.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.2.apk",
+  "md5": "6d51f3d480a373d9aba82be897f212ca",
+  "sha256": "d989757fd75a13d285773a2190b25748325d815fd96d506b35a55a95dfc3ab40",
+  "size": 382077,
+  "notes": "테마가 거꾸로 바뀌던 것·목록 세로 초록 막대를 고치고 가로 구분선을 넣음 · 저장소 분석은 큰 순서 + 초록 비율 막대·%, 카테고리는 폴더부터 · 번호 하나로 기기끼리 주고받는 간편 연결(같은 와이파이·다른 망) · 앱 다운로드/전부 탭·판·용량·정렬, 음악 이전/다음·섞기·반복, 동영상 자막(고르기·크기·글꼴)",
   "maker": "도희아빠",
   "updated": "2026-12-17"
 }
