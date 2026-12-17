@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 8,
-  "versionName": "1.0.7",
-  "apkName": "dW_Files_v1.0.7.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.7.apk",
-  "md5": "4fdf75f8e1bad0f39439193dd8d38216",
-  "sha256": "12ae009e719dbe1ef711eec1ee4cfa4a38de4c40c869e307ba950d50778e2270",
-  "size": 526864,
-  "notes": "드라이브 로그인 오류 수정 · 동영상 뷰어 메뉴 정리",
+  "versionCode": 9,
+  "versionName": "1.0.8",
+  "apkName": "dW_Files_v1.0.8.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.8.apk",
+  "md5": "66473da218723a2c7c34d08b9b62804f",
+  "sha256": "81bbf33199b1a4171506ed7adb07b662779f1cf7e04d258731fec8b1261d9b5f",
+  "size": 530960,
+  "notes": "뷰어 메뉴·스와이프 개선 · 폴더 용량 표기 제거 · 저장소 분석 개편",
   "maker": "도희아빠",
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
