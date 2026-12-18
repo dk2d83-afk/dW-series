@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 13,
-  "versionName": "1.0.12",
-  "apkName": "dW_Files_v1.0.12.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.12.apk",
-  "md5": "0669921e458c6345de3bc379369b936c",
-  "sha256": "90c70145d8211f48af0327ce372468cc65da835ffdf33b475b3bd24f6d17fad7",
-  "size": 588304,
-  "notes": "동영상·음악 더블탭 건너뛰기·꾹 누르기 배속 · 탐색바 크기 설정 · 음악 띠 스와이프 종료 · 저장소 분석 멈춤 수정 · ADB 자동 찾기 개선",
+  "versionCode": 14,
+  "versionName": "1.0.13",
+  "apkName": "dW_Files_v1.0.13.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.13.apk",
+  "md5": "2b191d0968adbe0bd0f517db99c1399d",
+  "sha256": "cbcd987f1ca16ac104fe27b71419aedaafdf1d00a35245db5450a4bc002acf0c",
+  "size": 596496,
+  "notes": "ADB 자동 찾기·연결 수정 · 화면 복귀 시 업데이트 확인 · 탐색바 시간 표시 개선",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
