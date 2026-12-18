@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 19,
-  "versionName": "1.0.18",
-  "apkName": "dW_Files_v1.0.18.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.18.apk",
-  "md5": "924b888c0d390f1ba01fb4ab7ee91f80",
-  "sha256": "72ff3971ede8b65a50005f04a489c135d379033cfe195372f0205376f423c4a0",
+  "versionCode": 20,
+  "versionName": "1.0.19",
+  "apkName": "dW_Files_v1.0.19.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.19.apk",
+  "md5": "a1b44757090bfa8686b8862629535543",
+  "sha256": "4a02dcf90da13b69fccfef3c3d460c055b1c94f089728ab49c3b9230a58ba11f",
   "size": 641552,
-  "notes": "이미지 넘긴 뒤 검은 화면 수정 · 앱 아이콘 통일",
+  "notes": "이미지 넘긴 뒤 검은 화면 재수정",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
