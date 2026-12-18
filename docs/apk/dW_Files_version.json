@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 18,
-  "versionName": "1.0.17",
-  "apkName": "dW_Files_v1.0.17.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.17.apk",
-  "md5": "51c5085afcebe51b58c5fe16b396b4b9",
-  "sha256": "31b9a6b6dd86b20d208da795f6ad5b14c11615c87ef67a85e989abd1c8fa32f7",
-  "size": 657936,
-  "notes": "이미지 넘기기 부드럽게 · 짧은 스와이프 전환 · 검은 화면 수정",
+  "versionCode": 19,
+  "versionName": "1.0.18",
+  "apkName": "dW_Files_v1.0.18.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.18.apk",
+  "md5": "924b888c0d390f1ba01fb4ab7ee91f80",
+  "sha256": "72ff3971ede8b65a50005f04a489c135d379033cfe195372f0205376f423c4a0",
+  "size": 641552,
+  "notes": "이미지 넘긴 뒤 검은 화면 수정 · 앱 아이콘 통일",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
