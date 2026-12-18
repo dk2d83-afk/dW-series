@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 14,
-  "versionName": "1.0.13",
-  "apkName": "dW_Files_v1.0.13.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.13.apk",
-  "md5": "2b191d0968adbe0bd0f517db99c1399d",
-  "sha256": "cbcd987f1ca16ac104fe27b71419aedaafdf1d00a35245db5450a4bc002acf0c",
-  "size": 596496,
-  "notes": "ADB 자동 찾기·연결 수정 · 화면 복귀 시 업데이트 확인 · 탐색바 시간 표시 개선",
+  "versionCode": 15,
+  "versionName": "1.0.14",
+  "apkName": "dW_Files_v1.0.14.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.14.apk",
+  "md5": "2cf1bd6d3ff27c721f378a4074bd38c0",
+  "sha256": "9717ffc97a4f3757eb2a78554f484ab05bcc50de3be1783a1fb5e1c1d085e5c2",
+  "size": 608784,
+  "notes": "동영상 수동 재생·이어보기 · 아이콘/탐색바 크기 % 설정 · 이미지 회전/전체화면 · 자막 찾기",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
