@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 113,
-  "versionName": "1.1.102",
-  "apkFileId": "1dYacPQVI4AjgeJoSrrE_VKP7ehbgluEm",
-  "apkName": "dW_Eartube_v1.1.102.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1dYacPQVI4AjgeJoSrrE_VKP7ehbgluEm&export=download&confirm=t",
-  "md5": "978ac6b35c3502ed3d941ce17049f25b",
-  "size": 559909,
-  "notes": "일반 화면 웹뷰에서도 재생 중 주소(MediaTap) 1순위 후보 · 30초→10분 유지 · 512KB Range 청크 순차 다운로드 · 오류 창 라벨(재생중 / 재발급1·2·3)",
+  "versionCode": 114,
+  "versionName": "1.1.103",
+  "apkFileId": "16_KcHHSPsAN9TRGNnK6CO1qKj6Uz4ZI8",
+  "apkName": "dW_Eartube_v1.1.103.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=16_KcHHSPsAN9TRGNnK6CO1qKj6Uz4ZI8&export=download&confirm=t",
+  "md5": "6dbfa871e71a47ad896bb4ae22633d9a",
+  "size": 564005,
+  "notes": "MP3 ID3v2.3 태그 — 유튜브 썸네일(APIC) + 곡 제목(TIT2, 한글) · 저장 직후 MediaScanner 등록 · 32초만 저장되던 512KB 청크 200 응답 수정",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.102.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.103.apk"
 }
