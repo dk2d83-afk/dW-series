@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 114,
-  "versionName": "1.1.103",
-  "apkFileId": "16_KcHHSPsAN9TRGNnK6CO1qKj6Uz4ZI8",
-  "apkName": "dW_Eartube_v1.1.103.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=16_KcHHSPsAN9TRGNnK6CO1qKj6Uz4ZI8&export=download&confirm=t",
-  "md5": "6dbfa871e71a47ad896bb4ae22633d9a",
+  "versionCode": 115,
+  "versionName": "1.1.104",
+  "apkFileId": "16BLEaveq-ywqSSV-kUwxmLRKcHzqhLyR",
+  "apkName": "dW_Eartube_v1.1.104.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=16BLEaveq-ywqSSV-kUwxmLRKcHzqhLyR&export=download&confirm=t",
+  "md5": "7fc3f3051aa760f9fa9647da961575c9",
   "size": 564005,
-  "notes": "MP3 ID3v2.3 태그 — 유튜브 썸네일(APIC) + 곡 제목(TIT2, 한글) · 저장 직후 MediaScanner 등록 · 32초만 저장되던 512KB 청크 200 응답 수정",
+  "notes": "재생중(pot) googlevideo 주소 포착 — 버퍼링 단계 요청도 잡고 광고 중에만 무시 · 웹뷰 fetch·XHR onTapUrl · 재생중 주소가 비면 잠깐 재생해 확보 후 웹뷰 fetch() 1순위",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.103.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.104.apk"
 }
