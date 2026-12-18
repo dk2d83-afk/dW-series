@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 112,
-  "versionName": "1.1.101",
-  "apkFileId": "16qcUMzQDeH2za3lL7qLd39sUhffDXnF6",
-  "apkName": "dW_Eartube_v1.1.101.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=16qcUMzQDeH2za3lL7qLd39sUhffDXnF6&export=download&confirm=t",
-  "md5": "2038a3bb48b998481993fdbb1d05d850",
+  "versionCode": 113,
+  "versionName": "1.1.102",
+  "apkFileId": "1dYacPQVI4AjgeJoSrrE_VKP7ehbgluEm",
+  "apkName": "dW_Eartube_v1.1.102.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1dYacPQVI4AjgeJoSrrE_VKP7ehbgluEm&export=download&confirm=t",
+  "md5": "978ac6b35c3502ed3d941ce17049f25b",
   "size": 559909,
-  "notes": "실패 시 화면 오류 창(전체 이유) · 유튜브 오른쪽 위 ⋮ 메뉴 [⬇ 영상 다운] · 웹뷰 fetch &range=0- 재시도·ump/srfvp 제거 · audio/webm MP3 변환",
+  "notes": "일반 화면 웹뷰에서도 재생 중 주소(MediaTap) 1순위 후보 · 30초→10분 유지 · 512KB Range 청크 순차 다운로드 · 오류 창 라벨(재생중 / 재발급1·2·3)",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.101.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.102.apk"
 }
