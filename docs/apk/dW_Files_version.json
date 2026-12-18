@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 17,
-  "versionName": "1.0.16",
-  "apkName": "dW_Files_v1.0.16.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.16.apk",
-  "md5": "4d1b313e50ed53c2f018421371e450fd",
-  "sha256": "62e0ef76f3e5335cd6ea257b20efc93d50c77d5963787aa06d1bc09a557eb428",
-  "size": 653840,
-  "notes": "이미지 전체화면 가로 사진 화면 전환 · 삭제 후 목록 갱신 수정",
+  "versionCode": 18,
+  "versionName": "1.0.17",
+  "apkName": "dW_Files_v1.0.17.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.17.apk",
+  "md5": "51c5085afcebe51b58c5fe16b396b4b9",
+  "sha256": "31b9a6b6dd86b20d208da795f6ad5b14c11615c87ef67a85e989abd1c8fa32f7",
+  "size": 657936,
+  "notes": "이미지 넘기기 부드럽게 · 짧은 스와이프 전환 · 검은 화면 수정",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
