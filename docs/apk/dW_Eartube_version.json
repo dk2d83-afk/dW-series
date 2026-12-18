@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 109,
-  "versionName": "1.1.98",
-  "apkFileId": "1CNUu3oU1kxkSOYV_rksn61OonnoXxRls",
-  "apkName": "dW_Eartube_v1.1.98.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1CNUu3oU1kxkSOYV_rksn61OonnoXxRls&export=download&confirm=t",
-  "md5": "c23baa79805f7ca8724168ad504b2e7c",
+  "versionCode": 110,
+  "versionName": "1.1.99",
+  "apkFileId": "1S2Fvfi3a6Z4SqQ0QNciCS6GdAE6daBWy",
+  "apkName": "dW_Eartube_v1.1.99.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1S2Fvfi3a6Z4SqQ0QNciCS6GdAE6daBWy&export=download&confirm=t",
+  "md5": "709bbad68ba4b850fd339e71018dfc98",
   "size": 547621,
-  "notes": "다운로드 403 이면 스트림 주소를 새로 받아 다시 받기(재발급 최대 2회 · 다른 클라이언트 스트림 시도 · 웹뷰 쿠키 전달)",
+  "notes": "400 오류 해결 — 조회를 순수 클라이언트 요청으로 보내고(봇 확인일 때만 로그인 정보), 재발급 스트림은 웹뷰 쿠키 없이 클라이언트 UA로 받기 · 돌아올 때도 업데이트 확인",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.98.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.99.apk"
 }
