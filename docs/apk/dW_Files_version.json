@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 15,
-  "versionName": "1.0.14",
-  "apkName": "dW_Files_v1.0.14.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.14.apk",
-  "md5": "2cf1bd6d3ff27c721f378a4074bd38c0",
-  "sha256": "9717ffc97a4f3757eb2a78554f484ab05bcc50de3be1783a1fb5e1c1d085e5c2",
-  "size": 608784,
-  "notes": "동영상 수동 재생·이어보기 · 아이콘/탐색바 크기 % 설정 · 이미지 회전/전체화면 · 자막 찾기",
+  "versionCode": 16,
+  "versionName": "1.0.15",
+  "apkName": "dW_Files_v1.0.15.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.15.apk",
+  "md5": "9332ab75fab6f0ebd1d0a2076aaa4426",
+  "sha256": "ea35f1d9ec42c3f2fae1fd1de81920251691281bf26c0dda01676043ca726ce6",
+  "size": 653840,
+  "notes": "새 아이콘 · 앱 안 드라이브 전체 탐색 · 동영상 미리보기 · 이어보기 수정 · 내 재생목록",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
