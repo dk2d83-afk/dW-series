@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 21,
-  "versionName": "1.0.20",
-  "apkName": "dW_Files_v1.0.20.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.20.apk",
-  "md5": "363a3e43c516a86f82edc127e1aab6f8",
-  "sha256": "3a5444751223e6264da6395ffea032bf4af7c6872f146457380b700aa3bebac2",
+  "versionCode": 22,
+  "versionName": "1.0.21",
+  "apkName": "dW_Files_v1.0.21.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.21.apk",
+  "md5": "6e2e78352e4217928d7cf11137068551",
+  "sha256": "01f68c99c2953953d82963e32a8befdd2925c4c8b103a5d6b70ff8f4a2093916",
   "size": 641552,
-  "notes": "이미지 넘긴 뒤 검은 화면 수정 · 경로 홈 추가 · 홈 톱니 아이콘",
+  "notes": "경로 줄 아래로 내림 · 펼침 패널 크기 버튼 · 폴더 좌우 스와이프 이동",
   "maker": "도희아빠",
   "updated": "2026-12-18"
 }
