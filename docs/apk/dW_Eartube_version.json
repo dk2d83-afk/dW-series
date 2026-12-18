@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 111,
-  "versionName": "1.1.100",
-  "apkFileId": "1Kmk-WUc-vf1ueWZ8Ey5pkiEOL52_Urm2",
-  "apkName": "dW_Eartube_v1.1.100.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1Kmk-WUc-vf1ueWZ8Ey5pkiEOL52_Urm2&export=download&confirm=t",
-  "md5": "0c1d0fee5f3beb101bd98b867404720a",
-  "size": 555813,
-  "notes": "다운로드가 403으로 막히면 웹뷰 안 fetch()로 직접 받기(지금 재생 중인 주소도 후보) · 다운로드 성공 시 화면에 저장 완료 창",
+  "versionCode": 112,
+  "versionName": "1.1.101",
+  "apkFileId": "16qcUMzQDeH2za3lL7qLd39sUhffDXnF6",
+  "apkName": "dW_Eartube_v1.1.101.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=16qcUMzQDeH2za3lL7qLd39sUhffDXnF6&export=download&confirm=t",
+  "md5": "2038a3bb48b998481993fdbb1d05d850",
+  "size": 559909,
+  "notes": "실패 시 화면 오류 창(전체 이유) · 유튜브 오른쪽 위 ⋮ 메뉴 [⬇ 영상 다운] · 웹뷰 fetch &range=0- 재시도·ump/srfvp 제거 · audio/webm MP3 변환",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.100.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.101.apk"
 }
