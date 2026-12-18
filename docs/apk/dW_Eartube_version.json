@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 118,
-  "versionName": "1.1.107",
-  "apkFileId": "1WOnZfhyxtcgkjdRU1czk2gsLBMA3QxS_",
-  "apkName": "dW_Eartube_v1.1.107.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1WOnZfhyxtcgkjdRU1czk2gsLBMA3QxS_&export=download&confirm=t",
-  "md5": "cf29f2e66fc638c1ebd31cbc97b7e174",
+  "versionCode": 119,
+  "versionName": "1.1.108",
+  "apkFileId": "1Fct2APy54U5FeBFkdjkyMksvLdniA0Iw",
+  "apkName": "dW_Eartube_v1.1.108.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1Fct2APy54U5FeBFkdjkyMksvLdniA0Iw&export=download&confirm=t",
+  "md5": "551d3ce703fafcc5295904e09bd68437",
   "size": 564005,
-  "notes": "MediaTap 대기 5초 · 시도 중 새 재생중 주소 합류 · 진단에 a=소리,v=영상 길이 추가",
+  "notes": "VISIONOS 1순위(1MB 403 우회) · IOS_PRODUCER 2순위 폴백",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.107.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.108.apk"
 }
