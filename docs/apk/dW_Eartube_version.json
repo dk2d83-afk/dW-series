@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 117,
-  "versionName": "1.1.106",
-  "apkFileId": "1TFcyDW9mTEBTa2JxIs3zbhSU_gV-Ehdk",
-  "apkName": "dW_Eartube_v1.1.106.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TFcyDW9mTEBTa2JxIs3zbhSU_gV-Ehdk&export=download&confirm=t",
-  "md5": "e44e25db69f379d9ad429a0647bd44d3",
+  "versionCode": 118,
+  "versionName": "1.1.107",
+  "apkFileId": "1WOnZfhyxtcgkjdRU1czk2gsLBMA3QxS_",
+  "apkName": "dW_Eartube_v1.1.107.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1WOnZfhyxtcgkjdRU1czk2gsLBMA3QxS_&export=download&confirm=t",
+  "md5": "cf29f2e66fc638c1ebd31cbc97b7e174",
   "size": 564005,
-  "notes": "MediaTap.clear() 광고 표시(adNow) 초기화 · 경로형 /itag/<숫자> 파싱 · 실패 창에 MediaTap 진단(tap) 표시",
+  "notes": "MediaTap 대기 5초 · 시도 중 새 재생중 주소 합류 · 진단에 a=소리,v=영상 길이 추가",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.106.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.107.apk"
 }
