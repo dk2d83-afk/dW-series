@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 108,
-  "versionName": "1.1.97",
-  "apkFileId": "1bshfMzTDEMSWsfri90iMHZxVi9hy4kCH",
-  "apkName": "dW_Eartube_v1.1.97.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1bshfMzTDEMSWsfri90iMHZxVi9hy4kCH&export=download&confirm=t",
-  "md5": "486e5224a80a38eabab94d669ae59446",
-  "size": 543525,
-  "notes": "다운로드 403 차단 해결(요청 헤더·이어받기·재시도·진행률/완료/실패 알림) · 소리만 MP3 저장(128/192/320k) · 기본 다운로드 폴더 Download/dW_Eartube, 설정에서 폴더 변경",
+  "versionCode": 109,
+  "versionName": "1.1.98",
+  "apkFileId": "1CNUu3oU1kxkSOYV_rksn61OonnoXxRls",
+  "apkName": "dW_Eartube_v1.1.98.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1CNUu3oU1kxkSOYV_rksn61OonnoXxRls&export=download&confirm=t",
+  "md5": "c23baa79805f7ca8724168ad504b2e7c",
+  "size": 547621,
+  "notes": "다운로드 403 이면 스트림 주소를 새로 받아 다시 받기(재발급 최대 2회 · 다른 클라이언트 스트림 시도 · 웹뷰 쿠키 전달)",
   "updated": "2026-12-18",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.97.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.98.apk"
 }
