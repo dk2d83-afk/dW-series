@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 32,
-  "versionName": "1.0.31",
-  "apkName": "dW_Files_v1.0.31.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.31.apk",
-  "md5": "7db895a1475ec5db96a219579762d1da",
-  "sha256": "967f1c5ade33868174ce4a36208fa756626371646001f2ca06d6e2b691174007",
-  "size": 703076,
-  "notes": "많은 파일 공유할 때 오래 걸리던 문제 수정(공유 준비 백그라운드, 준비 중 개수 표시·취소)",
+  "versionCode": 33,
+  "versionName": "1.0.32",
+  "apkName": "dW_Files_v1.0.32.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.32.apk",
+  "md5": "916adca0b6b86ae224aa4096e4f6fab7",
+  "sha256": "01666fbf516a2a01734f2cbcee3232a4e3fb1860544225720a2771ec0d53f083",
+  "size": 715364,
+  "notes": "꾹 눌러 끌면 쭉 체크되는 드래그 선택, 자막 다운로드 실패 수정·영상 시간과 가까운 순 정렬, 종류별 필터는 있는 유형만 표시",
   "maker": "도희아빠",
   "updated": "2026-12-19"
 }
