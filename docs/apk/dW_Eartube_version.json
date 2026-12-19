@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 120,
-  "versionName": "1.1.109",
-  "apkFileId": "1Icz9JMvmBOZSOsji-oI0wprVuFvq3zll",
-  "apkName": "dW_Eartube_v1.1.109.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1Icz9JMvmBOZSOsji-oI0wprVuFvq3zll&export=download&confirm=t",
-  "md5": "0e4e8dadeb8742f37437a8139a050e69",
-  "size": 568101,
-  "notes": "M4A 원본 빠른 저장 · MP3 변환 멀티스레드",
+  "versionCode": 121,
+  "versionName": "1.1.110",
+  "apkFileId": "1z_RoKaJE5lRvW17057DjR-Gg9-GdEcBs",
+  "apkName": "dW_Eartube_v1.1.110.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1z_RoKaJE5lRvW17057DjR-Gg9-GdEcBs&export=download&confirm=t",
+  "md5": "7e50dff9f2d95c5e72661983a9dd8167",
+  "size": 576293,
+  "notes": "화면 다운로드 진행률(%) 표시 · M4A 썸네일 이미지 저장",
   "updated": "2026-12-19",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.109.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.110.apk"
 }
