@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 30,
-  "versionName": "1.0.29",
-  "apkName": "dW_Files_v1.0.29.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.29.apk",
-  "md5": "3d26910eaa7c4dd2f1a63e10fec396d6",
-  "sha256": "5833bb4bcc7624349dd3ab02a010daa5bcb844252f860285d6ef3f8c280f3de4",
-  "size": 698980,
-  "notes": "ADB 차량 파일 복사(폴더 탐색·다중 선택 넣기/받기·폴더째 재귀·진행률/취소·같은 이름 처리), 경로·목록 불일치와 연결 끊김 자동 재연결 수정",
+  "versionCode": 31,
+  "versionName": "1.0.30",
+  "apkName": "dW_Files_v1.0.30.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.30.apk",
+  "md5": "539f6db9fd3bdfbe73a6d352e83c07db",
+  "sha256": "82706b415fd22071ff50581dd5bc6010fffe55bfb4ef2e44923ce7f0313f924b",
+  "size": 703076,
+  "notes": "새로고침 실제 재읽기(카테고리·새 파일 캐시 수정, 완료는 다 읽은 뒤 표시), 용량 줄이기 창 정리·저장 위치 선택(기본 dW_Slim·현재·다른 폴더, 마지막 선택 기억)",
   "maker": "도희아빠",
   "updated": "2026-12-19"
 }
