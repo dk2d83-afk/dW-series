@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 125,
-  "versionName": "1.1.114",
-  "apkFileId": "1FcP_OroF1yI8djrbbI3519m1MY0t4JrV",
-  "apkName": "dW_Eartube_v1.1.114.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1FcP_OroF1yI8djrbbI3519m1MY0t4JrV&export=download&confirm=t",
-  "md5": "ba0554bd6920ac823c8fbbe90256b1cf",
-  "size": 601323,
-  "notes": "유튜브 뮤직 스타일 가사 표시 · [가사] 단추로 켜고 끄기",
+  "versionCode": 126,
+  "versionName": "1.1.115",
+  "apkFileId": "1SF4qHLQdubXkobt1oAPY3GTJrB16q_x4",
+  "apkName": "dW_Eartube_v1.1.115.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1SF4qHLQdubXkobt1oAPY3GTJrB16q_x4&export=download&confirm=t",
+  "md5": "db49adb0aa28aafeb8aee0e08becd74d",
+  "size": 605419,
+  "notes": "터치 옵션 통합 팝업 · 가사 [✕ 가사 끄기] 수정",
   "updated": "2026-12-19",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.114.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.115.apk"
 }
