@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 124,
-  "versionName": "1.1.113",
-  "apkFileId": "1C1gqEw6SDMhqR6e_CgC9t6Mc3zbvlhYs",
-  "apkName": "dW_Eartube_v1.1.113.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1C1gqEw6SDMhqR6e_CgC9t6Mc3zbvlhYs&export=download&confirm=t",
-  "md5": "cf3bc19831ccd217cef26245651ecf8f",
-  "size": 588962,
-  "notes": "진행률 창 숨기기 · 우측 하단 미니 배지",
+  "versionCode": 125,
+  "versionName": "1.1.114",
+  "apkFileId": "1FcP_OroF1yI8djrbbI3519m1MY0t4JrV",
+  "apkName": "dW_Eartube_v1.1.114.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1FcP_OroF1yI8djrbbI3519m1MY0t4JrV&export=download&confirm=t",
+  "md5": "ba0554bd6920ac823c8fbbe90256b1cf",
+  "size": 601323,
+  "notes": "유튜브 뮤직 스타일 가사 표시 · [가사] 단추로 켜고 끄기",
   "updated": "2026-12-19",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.113.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.114.apk"
 }
