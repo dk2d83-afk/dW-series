@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 126,
-  "versionName": "1.1.115",
-  "apkFileId": "1SF4qHLQdubXkobt1oAPY3GTJrB16q_x4",
-  "apkName": "dW_Eartube_v1.1.115.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1SF4qHLQdubXkobt1oAPY3GTJrB16q_x4&export=download&confirm=t",
-  "md5": "db49adb0aa28aafeb8aee0e08becd74d",
+  "versionCode": 127,
+  "versionName": "1.1.116",
+  "apkFileId": "1y3GRJMn963i7oWbODAsniiUKfDF4QDDZ",
+  "apkName": "dW_Eartube_v1.1.116.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1y3GRJMn963i7oWbODAsniiUKfDF4QDDZ&export=download&confirm=t",
+  "md5": "ebda8f03ad6853df9c0015afd8e7d471",
   "size": 605419,
-  "notes": "터치 옵션 통합 팝업 · 가사 [✕ 가사 끄기] 수정",
+  "notes": "터치 옵션 단추 클릭 시 3×3 팝업 · 홈 선택 칩 가독성 수정",
   "updated": "2026-12-19",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.115.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.116.apk"
 }
