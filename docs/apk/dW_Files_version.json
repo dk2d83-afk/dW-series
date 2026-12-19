@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkName": "dW_Files_v1.0.28.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.28.apk",
-  "md5": "10cbcce2175cd3233e88ba6be4c41f6e",
-  "sha256": "0d08e3cbdaaf72c97e2f0c2e74266a279333f0ce8a8ef2a6fd801f22622a9ce1",
-  "size": 686692,
-  "notes": "용량 줄이기 프리셋·촬영 정보 유지·백그라운드 처리, 카테고리 폴더 줄이기·압축, ADB 차량 앱 목록·삭제",
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkName": "dW_Files_v1.0.29.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.29.apk",
+  "md5": "3d26910eaa7c4dd2f1a63e10fec396d6",
+  "sha256": "5833bb4bcc7624349dd3ab02a010daa5bcb844252f860285d6ef3f8c280f3de4",
+  "size": 698980,
+  "notes": "ADB 차량 파일 복사(폴더 탐색·다중 선택 넣기/받기·폴더째 재귀·진행률/취소·같은 이름 처리), 경로·목록 불일치와 연결 끊김 자동 재연결 수정",
   "maker": "도희아빠",
   "updated": "2026-12-19"
 }
