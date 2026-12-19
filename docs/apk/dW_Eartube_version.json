@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 128,
-  "versionName": "1.1.117",
-  "apkFileId": "1-yMfPIM-1JdBh8rtDh-n2jqP5LuitJ3g",
-  "apkName": "dW_Eartube_v1.1.117.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1-yMfPIM-1JdBh8rtDh-n2jqP5LuitJ3g&export=download&confirm=t",
-  "md5": "dcc312d3b3699cbfee2cf3ffb0ff30cf",
+  "versionCode": 129,
+  "versionName": "1.1.118",
+  "apkFileId": "1rLa9jI_aJzo-bziM7wSOD97TukboLyMt",
+  "apkName": "dW_Eartube_v1.1.118.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1rLa9jI_aJzo-bziM7wSOD97TukboLyMt&export=download&confirm=t",
+  "md5": "0d20b977c5a4c137c88a8a5a19cc6fd0",
   "size": 609515,
-  "notes": "쇼츠 댓글 열림 · [터치 옵션] 왼쪽 상단 이동",
+  "notes": "가사 1:1 줄별 번역 · 가사 창 [번역] 단추",
   "updated": "2026-12-19",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.117.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.118.apk"
 }
