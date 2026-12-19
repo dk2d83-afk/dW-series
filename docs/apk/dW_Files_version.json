@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 28,
-  "versionName": "1.0.27",
-  "apkName": "dW_Files_v1.0.27.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.27.apk",
-  "md5": "2f9479c7a1afdc25daa3b9b8533ff157",
-  "sha256": "050bb702ec1814c2bc8608c585cc01e470afc2e7bd0f2a66ef162eeb8bd2bd8e",
-  "size": 662116,
-  "notes": "당겨서 새로고침 회전·완료 표시",
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "apkName": "dW_Files_v1.0.28.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.28.apk",
+  "md5": "10cbcce2175cd3233e88ba6be4c41f6e",
+  "sha256": "0d08e3cbdaaf72c97e2f0c2e74266a279333f0ce8a8ef2a6fd801f22622a9ce1",
+  "size": 686692,
+  "notes": "용량 줄이기 프리셋·촬영 정보 유지·백그라운드 처리, 카테고리 폴더 줄이기·압축, ADB 차량 앱 목록·삭제",
   "maker": "도희아빠",
   "updated": "2026-12-19"
 }
