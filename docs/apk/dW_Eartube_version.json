@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 123,
-  "versionName": "1.1.112",
-  "apkFileId": "1wa8Esu_fGM8J-kNaOK9GDJE3J39z-nu2",
-  "apkName": "dW_Eartube_v1.1.112.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1wa8Esu_fGM8J-kNaOK9GDJE3J39z-nu2&export=download&confirm=t",
-  "md5": "fedf63fef650386d71d303577bd3f68e",
+  "versionCode": 124,
+  "versionName": "1.1.113",
+  "apkFileId": "1C1gqEw6SDMhqR6e_CgC9t6Mc3zbvlhYs",
+  "apkName": "dW_Eartube_v1.1.113.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1C1gqEw6SDMhqR6e_CgC9t6Mc3zbvlhYs&export=download&confirm=t",
+  "md5": "cf3bc19831ccd217cef26245651ecf8f",
   "size": 588962,
-  "notes": "진행률 창 정가운데 · 4조각 병렬 다운로드 · MP3 파이프 변환",
+  "notes": "진행률 창 숨기기 · 우측 하단 미니 배지",
   "updated": "2026-12-19",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.112.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.113.apk"
 }
