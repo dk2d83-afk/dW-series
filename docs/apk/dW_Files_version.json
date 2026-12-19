@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 33,
-  "versionName": "1.0.32",
-  "apkName": "dW_Files_v1.0.32.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.32.apk",
-  "md5": "916adca0b6b86ae224aa4096e4f6fab7",
-  "sha256": "01666fbf516a2a01734f2cbcee3232a4e3fb1860544225720a2771ec0d53f083",
+  "versionCode": 34,
+  "versionName": "1.0.33",
+  "apkName": "dW_Files_v1.0.33.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.33.apk",
+  "md5": "ee2cfa8c9493679a845a864c84f44f99",
+  "sha256": "81d54fc924f5d843b871b660a0dce476979908fc1d6c350e3d84170377a75856",
   "size": 715364,
-  "notes": "꾹 눌러 끌면 쭉 체크되는 드래그 선택, 자막 다운로드 실패 수정·영상 시간과 가까운 순 정렬, 종류별 필터는 있는 유형만 표시",
+  "notes": "자막 대체 서버 자동 전환·목록 간단히, 텍스트 옛 한글 인코딩 자동 판별, 편집창 글자 확대·축소",
   "maker": "도희아빠",
   "updated": "2026-12-19"
 }
