@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 121,
-  "versionName": "1.1.110",
-  "apkFileId": "1z_RoKaJE5lRvW17057DjR-Gg9-GdEcBs",
-  "apkName": "dW_Eartube_v1.1.110.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1z_RoKaJE5lRvW17057DjR-Gg9-GdEcBs&export=download&confirm=t",
-  "md5": "7e50dff9f2d95c5e72661983a9dd8167",
-  "size": 576293,
-  "notes": "화면 다운로드 진행률(%) 표시 · M4A 썸네일 이미지 저장",
+  "versionCode": 122,
+  "versionName": "1.1.111",
+  "apkFileId": "1W2omh5shGnNLKssUnd9InPdKccu-19uO",
+  "apkName": "dW_Eartube_v1.1.111.apk",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1W2omh5shGnNLKssUnd9InPdKccu-19uO&export=download&confirm=t",
+  "md5": "5f1af6189bea5ceccffd7349fb0400f0",
+  "size": 580770,
+  "notes": "상단 알림창 미디어 컨트롤",
   "updated": "2026-12-19",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.110.apk"
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Eartube_v1.1.111.apk"
 }
