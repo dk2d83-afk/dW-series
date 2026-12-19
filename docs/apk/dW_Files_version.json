@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 23,
-  "versionName": "1.0.22",
-  "apkName": "dW_Files_v1.0.22.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.22.apk",
-  "md5": "2c39a75827dd5f5f4c910c77994a075d",
-  "sha256": "cf5b0a53f7c563d34731100d3c831a2213c1f914e25982badacb1e59177a064b",
-  "size": 645648,
-  "notes": "설정에 업데이트 내역 추가",
+  "versionCode": 24,
+  "versionName": "1.0.23",
+  "apkName": "dW_Files_v1.0.23.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.23.apk",
+  "md5": "086cf62c0c60fd51b03890dcbf591b9b",
+  "sha256": "7f110a4dbb6f68abf2ab717d435514e9c23b4a5818439ae7b75355392e623aa4",
+  "size": 649744,
+  "notes": "목록 최상단에서 당겨 새로고침 (새로고침 아이콘 한 바퀴 회전)",
   "maker": "도희아빠",
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
