@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 74,
-  "versionName": "1.0.73",
-  "apkName": "dW_Files_v1.0.73.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.73.apk",
-  "md5": "2bf1e8a53e4fd3180928d3caf68a48a1",
-  "sha256": "944c4355df471a0252ef506280c4e67c9f5f4a2119f40f3097bca969cd3eb255",
-  "size": 891579,
-  "notes": "홈 빠른 접근 접기·펼치기 버튼을 위·아래 화살표(▲/▼)로 변경",
+  "versionCode": 75,
+  "versionName": "1.0.74",
+  "apkName": "dW_Files_v1.0.74.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.74.apk",
+  "md5": "2ccf1ad2cf7f94b62952aaa899be5d20",
+  "sha256": "413f51bb48072d74ca0c25472ce0970801066540e4d1a77247b65f1088a57e77",
+  "size": 895675,
+  "notes": "여러 파일 받을 때 전체 %·누적 개수(5개 중 2개) 표시, 최소화 배지 묶음 통합 요약·통째로 드래그 이동·위치 기억",
   "maker": "도희아빠",
   "updated": "2026-12-22"
 }
