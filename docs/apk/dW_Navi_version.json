@@ -1,0 +1,13 @@
+{
+  "app": "dW_Navi",
+  "versionCode": 7,
+  "versionName": "1.0.6",
+  "apkName": "dW_Navi_v1.0.6.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Navi_v1.0.6.apk",
+  "md5": "5d2e3272c078260510a6e1f2a6b3d282",
+  "sha256": "1ffe929ebc99bb6791bca691f46727c2c523575166b254c03478719c9f42beb4",
+  "size": 427822,
+  "notes": "서명 키파일 통일 및 버전 갱신",
+  "maker": "도희아빠",
+  "updated": "2026-12-14"
+}

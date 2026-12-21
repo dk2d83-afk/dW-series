@@ -1,0 +1,10 @@
+# dW 시리즈 공식 홈페이지 — 도희아빠
+# 공개 소개·다운로드 페이지는 검색에 노출하고, 지인용 VIP 페이지와 설치 파일 목록은 제외합니다.
+
+User-agent: *
+Allow: /
+Disallow: /dW-series/vip/
+Disallow: /dW-series/apk/
+Disallow: /dW-series/exe/
+
+Sitemap: https://dk2d83-afk.github.io/dW-series/sitemap.xml

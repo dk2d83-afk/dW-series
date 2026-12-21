@@ -1,0 +1,14 @@
+{
+  "app": "dW_users",
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkName": "dW_users_v1.0.4.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_users_v1.0.4.apk",
+  "apk": "https://dk2d83-afk.github.io/dW-series/apk/dW_users_v1.0.4.apk",
+  "md5": "26bc84903f0808685be3974f3cec0025",
+  "sha256": "124b80faa4537281989e65afd212045e6d338b2d53d0381b0837c13fc0ddf476",
+  "size": 157405,
+  "notes": "앱 안에서 바로 업데이트 다운로드·설치, 이름 표기 통일(dW_Trans · dW_Viewer)",
+  "maker": "도희아빠",
+  "updated": "2026-12-21"
+}

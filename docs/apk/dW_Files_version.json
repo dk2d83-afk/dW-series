@@ -1,0 +1,13 @@
+{
+  "app": "dW_Files",
+  "versionCode": 72,
+  "versionName": "1.0.71",
+  "apkName": "dW_Files_v1.0.71.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.71.apk",
+  "md5": "b7d4103e7012b5cc785a24735e9d9442",
+  "sha256": "f59462be0ce65a8698950e31765d9120995096d0ca16ebddaf16ee51b0c07549",
+  "size": 891579,
+  "notes": "보안폴더 안에서 파일 가져오기",
+  "maker": "도희아빠",
+  "updated": "2026-12-21"
+}

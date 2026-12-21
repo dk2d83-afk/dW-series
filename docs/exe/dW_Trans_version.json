@@ -1,0 +1,16 @@
+{
+  "app": "dW_Trans",
+  "platform": "pc",
+  "version": "1.20.7",
+  "exeName": "dW_Trans_v1.20.7.exe",
+  "zipName": "dW_Trans_v1.20.7.zip",
+  "url": "https://dk2d83-afk.github.io/dW-series/exe/dW_Trans_v1.20.7.exe",
+  "zipUrl": "https://dk2d83-afk.github.io/dW-series/exe/dW_Trans_v1.20.7.zip",
+  "md5": "816ab704fb20bdf316b1fbf16f091a69",
+  "size": 292864,
+  "zipMd5": "d844d5aebe2ccdd92ef27583627a13b0",
+  "zipSize": 331263,
+  "notes": "번역 창을 고정한 채 프로그램을 껐다 켜도 다음 번에도 고정된 채로 열림",
+  "maker": "도희아빠",
+  "updated": "2026-12-17"
+}
