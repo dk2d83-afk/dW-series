@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 73,
-  "versionName": "1.0.72",
-  "apkName": "dW_Files_v1.0.72.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.72.apk",
-  "md5": "c5a987b9af116b52b1728c03117804b1",
-  "sha256": "be303e0c183101506fdbca03cd6955858fa469a4fce315d3be522e1368353f13",
+  "versionCode": 74,
+  "versionName": "1.0.73",
+  "apkName": "dW_Files_v1.0.73.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.73.apk",
+  "md5": "2bf1e8a53e4fd3180928d3caf68a48a1",
+  "sha256": "944c4355df471a0252ef506280c4e67c9f5f4a2119f40f3097bca969cd3eb255",
   "size": 891579,
-  "notes": "홈 빠른 접근 옆 큼직한 접기·펼치기 버튼 추가",
+  "notes": "홈 빠른 접근 접기·펼치기 버튼을 위·아래 화살표(▲/▼)로 변경",
   "maker": "도희아빠",
   "updated": "2026-12-22"
 }
