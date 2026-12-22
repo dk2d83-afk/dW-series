@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 75,
-  "versionName": "1.0.74",
-  "apkName": "dW_Files_v1.0.74.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.74.apk",
-  "md5": "2ccf1ad2cf7f94b62952aaa899be5d20",
-  "sha256": "413f51bb48072d74ca0c25472ce0970801066540e4d1a77247b65f1088a57e77",
+  "versionCode": 76,
+  "versionName": "1.0.75",
+  "apkName": "dW_Files_v1.0.75.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.75.apk",
+  "md5": "e37be3b685e52904a3accacae0d6d940",
+  "sha256": "f80e8617eb70367195a17e85908163361b74b8eef3e296c2b45ab794989e9a8d",
   "size": 895675,
-  "notes": "여러 파일 받을 때 전체 %·누적 개수(5개 중 2개) 표시, 최소화 배지 묶음 통합 요약·통째로 드래그 이동·위치 기억",
+  "notes": "영상 위로 스와이프 전체화면 바로 지원, 가로·태블릿 화면에서 자막·옵션 창 가운데 배치",
   "maker": "도희아빠",
   "updated": "2026-12-22"
 }
