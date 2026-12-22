@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.147",
-  "versionCode": 158,
-  "apkName": "dW_Eartube_v1.1.147.apk",
-  "apkFileId": "1ayRRXOIroEMoVDG21--4LefjUscjnDh3",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1ayRRXOIroEMoVDG21--4LefjUscjnDh3&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1ayRRXOIroEMoVDG21--4LefjUscjnDh3&export=download&confirm=t",
+  "versionName": "1.1.148",
+  "versionCode": 159,
+  "apkName": "dW_Eartube_v1.1.148.apk",
+  "apkFileId": "1fBUVEGvuG0ndfqflAJRrsehoY9XyONuq",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1fBUVEGvuG0ndfqflAJRrsehoY9XyONuq&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1fBUVEGvuG0ndfqflAJRrsehoY9XyONuq&export=download&confirm=t",
   "size": 638187,
-  "md5": "f51acb87af7cc5a802d38d9d4a2e6ec7",
+  "md5": "f2b14536e0f76f45fb9c80fed5e71722",
   "notes": "댓글창 열기 수정",
   "updated": "2026-12-23"
 }
