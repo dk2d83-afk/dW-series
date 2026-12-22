@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.152",
-  "versionCode": 163,
-  "apkName": "dW_Eartube_v1.1.152.apk",
-  "apkFileId": "1wgcYuCZEvkJS18jY9YGBcqanrXt8XU4x",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1wgcYuCZEvkJS18jY9YGBcqanrXt8XU4x&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1wgcYuCZEvkJS18jY9YGBcqanrXt8XU4x&export=download&confirm=t",
+  "versionName": "1.1.153",
+  "versionCode": 164,
+  "apkName": "dW_Eartube_v1.1.153.apk",
+  "apkFileId": "1oEcwTrDZfOMNJSqF8aqHXcL08-1q_AuN",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1oEcwTrDZfOMNJSqF8aqHXcL08-1q_AuN&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1oEcwTrDZfOMNJSqF8aqHXcL08-1q_AuN&export=download&confirm=t",
   "size": 634091,
-  "md5": "4a01d4cb182e4528630a94e0de30ea61",
-  "notes": "v1.1.142 내용으로 롤백",
+  "md5": "8a400212c364c71f07dbeb852b0e69fb",
+  "notes": "태블릿 일반 화면 터치 옵션 댓글 열기 수정 · 예비 업데이트 주소 보강",
   "updated": "2026-12-23"
 }
