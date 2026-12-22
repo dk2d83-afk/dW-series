@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.153",
-  "versionCode": 164,
-  "apkName": "dW_Eartube_v1.1.153.apk",
-  "apkFileId": "1oEcwTrDZfOMNJSqF8aqHXcL08-1q_AuN",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1oEcwTrDZfOMNJSqF8aqHXcL08-1q_AuN&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1oEcwTrDZfOMNJSqF8aqHXcL08-1q_AuN&export=download&confirm=t",
-  "size": 634091,
-  "md5": "8a400212c364c71f07dbeb852b0e69fb",
-  "notes": "태블릿 일반 화면 터치 옵션 댓글 열기 수정 · 예비 업데이트 주소 보강",
+  "versionName": "1.1.154",
+  "versionCode": 165,
+  "apkName": "dW_Eartube_v1.1.154.apk",
+  "apkFileId": "1T9PtlW23BBBHesUzd3YoNXIkm38Olp2W",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1T9PtlW23BBBHesUzd3YoNXIkm38Olp2W&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1T9PtlW23BBBHesUzd3YoNXIkm38Olp2W&export=download&confirm=t",
+  "size": 642283,
+  "md5": "8b9b72f23f25a97f0f9e1007f61a2fa8",
+  "notes": "일반 화면 터치 옵션 [댓글] 정확히 열기 · 600ms 안전망 · 오류 로그 보기",
   "updated": "2026-12-23"
 }
