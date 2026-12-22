@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionCode": 157,
-  "versionName": "1.1.146",
-  "apkFileId": "1tKRq5aYP5CA3BLJbAOLt3dNJB0MCpbvH",
-  "apkName": "dW_Eartube_v1.1.146.apk",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1tKRq5aYP5CA3BLJbAOLt3dNJB0MCpbvH&export=download&confirm=t",
-  "md5": "a5e4015f2ec29e338d0eca4ded62354c",
+  "versionName": "1.1.147",
+  "versionCode": 158,
+  "apkName": "dW_Eartube_v1.1.147.apk",
+  "apkFileId": "1ayRRXOIroEMoVDG21--4LefjUscjnDh3",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1ayRRXOIroEMoVDG21--4LefjUscjnDh3&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1ayRRXOIroEMoVDG21--4LefjUscjnDh3&export=download&confirm=t",
   "size": 638187,
-  "notes": "댓글보기 터치옵션 · 가로 쇼츠 댓글창 버튼 가림 수정",
-  "updated": "2026-12-23",
-  "url": "https://drive.usercontent.google.com/download?id=1tKRq5aYP5CA3BLJbAOLt3dNJB0MCpbvH&export=download&confirm=t"
+  "md5": "f51acb87af7cc5a802d38d9d4a2e6ec7",
+  "notes": "댓글창 열기 수정",
+  "updated": "2026-12-23"
 }
