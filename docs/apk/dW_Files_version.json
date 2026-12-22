@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 76,
-  "versionName": "1.0.75",
-  "apkName": "dW_Files_v1.0.75.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.75.apk",
-  "md5": "6d44308ff6d029bfe920b71bdd27df9d",
-  "sha256": "f544a10384ae20b13c050ab817c4d59f03ce7db8702a633d31a244c9ea3c9665",
+  "versionCode": 77,
+  "versionName": "1.0.76",
+  "apkName": "dW_Files_v1.0.76.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.76.apk",
+  "md5": "39653e31a153fc17f07ed77463320a74",
+  "sha256": "a7d6fbba586d19dc92a0daf4e3b8948698c3486e5a1d5a9dca26a12741190c7a",
   "size": 895675,
-  "notes": "영상 위로 스와이프 전체화면 지원, 가로·태블릿 창 가운데 배치, 원격 저장소 선택 체크 동그라미·진한 파란 배경",
+  "notes": "매번 실행 시 다른 화면 복귀마다 즉시 업데이트 확인",
   "maker": "도희아빠",
   "updated": "2026-12-22"
 }
