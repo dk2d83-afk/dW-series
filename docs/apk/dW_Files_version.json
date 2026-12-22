@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 77,
-  "versionName": "1.0.76",
-  "apkName": "dW_Files_v1.0.76.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.76.apk",
-  "md5": "39653e31a153fc17f07ed77463320a74",
-  "sha256": "a7d6fbba586d19dc92a0daf4e3b8948698c3486e5a1d5a9dca26a12741190c7a",
+  "versionCode": 78,
+  "versionName": "1.0.77",
+  "apkName": "dW_Files_v1.0.77.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.77.apk",
+  "md5": "b0cd01608277b7e52006dc2e336bce2f",
+  "sha256": "7d24f9a7436208cd429c24cea975e653dcadd329e3542c45e751f0ec3300fdd5",
   "size": 895675,
-  "notes": "매번 실행 시 다른 화면 복귀마다 즉시 업데이트 확인",
+  "notes": "설정에 원격 저장소(FTP · WebDAV) 주소·시작 폴더 편집 추가 · 앱 삭제 후 목록 자동 새로고침",
   "maker": "도희아빠",
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
