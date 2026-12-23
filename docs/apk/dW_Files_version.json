@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 78,
-  "versionName": "1.0.77",
-  "apkName": "dW_Files_v1.0.77.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.77.apk",
-  "md5": "b0cd01608277b7e52006dc2e336bce2f",
-  "sha256": "7d24f9a7436208cd429c24cea975e653dcadd329e3542c45e751f0ec3300fdd5",
-  "size": 895675,
-  "notes": "설정에 원격 저장소(FTP · WebDAV) 주소·시작 폴더 편집 추가 · 앱 삭제 후 목록 자동 새로고침",
+  "versionCode": 79,
+  "versionName": "1.0.78",
+  "apkName": "dW_Files_v1.0.78.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.78.apk",
+  "md5": "baf7fb6977f1ae0be0ef44395b417882",
+  "sha256": "3420e8b676979860795166ab4fd08bf2b14035011a2f64925b9ab164e8532cfe",
+  "size": 912059,
+  "notes": "압축하기에 압축 강도·암호·분할·원본 삭제 옵션 추가 · 분할·암호 ZIP 풀기·열기 지원 · 앱 화면 상단 잘림 수정",
   "maker": "도희아빠",
   "updated": "2026-12-23"
 }
