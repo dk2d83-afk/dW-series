@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.157",
-  "versionCode": 168,
-  "apkName": "dW_Eartube_v1.1.157.apk",
-  "apkFileId": "12T_mbd0zuE2BZn68clzEVJBGgjWZAvXG",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=12T_mbd0zuE2BZn68clzEVJBGgjWZAvXG&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=12T_mbd0zuE2BZn68clzEVJBGgjWZAvXG&export=download&confirm=t",
-  "size": 646379,
-  "md5": "9827711309787128bc503fe636031f73",
-  "notes": "오류 로그 [💾 저장] — 원하는 폴더에 로그_YYYYMMDD_HHmmss.txt 저장",
+  "versionName": "1.1.158",
+  "versionCode": 169,
+  "apkName": "dW_Eartube_v1.1.158.apk",
+  "apkFileId": "1O5WM1Gf_jzvhDTVrcLwpJUCxDqfXUgiy",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1O5WM1Gf_jzvhDTVrcLwpJUCxDqfXUgiy&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1O5WM1Gf_jzvhDTVrcLwpJUCxDqfXUgiy&export=download&confirm=t",
+  "size": 650475,
+  "md5": "c768d0b7745e817d5ad4cb08fb1a6edf",
+  "notes": "⤢ 버튼 ↻ 왼쪽 겹침 수정 · 일반 화면 [댓글] 순정 패널·전체화면 강제 해제",
   "updated": "2026-12-24"
 }
