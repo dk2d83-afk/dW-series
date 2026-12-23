@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.155",
-  "versionCode": 166,
-  "apkName": "dW_Eartube_v1.1.155.apk",
-  "apkFileId": "1TMtQgEv5tko_Y7DeTOVQDHO76fUMXAi-",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TMtQgEv5tko_Y7DeTOVQDHO76fUMXAi-&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1TMtQgEv5tko_Y7DeTOVQDHO76fUMXAi-&export=download&confirm=t",
+  "versionName": "1.1.156",
+  "versionCode": 167,
+  "apkName": "dW_Eartube_v1.1.156.apk",
+  "apkFileId": "1rlSwUWUL1zRPZ-4L64AIvxdqjsHl3WPj",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1rlSwUWUL1zRPZ-4L64AIvxdqjsHl3WPj&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1rlSwUWUL1zRPZ-4L64AIvxdqjsHl3WPj&export=download&confirm=t",
   "size": 646379,
-  "md5": "29085377d17f8e53cb673f336260074f",
-  "notes": "댓글 창 정렬(인기·최신·공감) · 내 댓글 모아보기 · 댓글 크게보기 버튼 축소",
+  "md5": "ffd62761aa1f9105409fe641b53557d7",
+  "notes": "댓글 크게보기 버튼 크기·간격 조정 · 일반 화면 [댓글] 진입점·내장 댓글 창 수정",
   "updated": "2026-12-24"
 }
