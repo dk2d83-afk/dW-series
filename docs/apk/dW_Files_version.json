@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 79,
-  "versionName": "1.0.78",
-  "apkName": "dW_Files_v1.0.78.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.78.apk",
-  "md5": "baf7fb6977f1ae0be0ef44395b417882",
-  "sha256": "3420e8b676979860795166ab4fd08bf2b14035011a2f64925b9ab164e8532cfe",
-  "size": 912059,
-  "notes": "압축하기에 압축 강도·암호·분할·원본 삭제 옵션 추가 · 분할·암호 ZIP 풀기·열기 지원 · 앱 화면 상단 잘림 수정",
+  "versionCode": 80,
+  "versionName": "1.0.79",
+  "apkName": "dW_Files_v1.0.79.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.79.apk",
+  "md5": "2befac514a7e867d6181ab561a52b38c",
+  "sha256": "4e9a9f761fd4668885326428d7ca8b5816d8f8b34bc505593d6af99104e1b0e8",
+  "size": 920251,
+  "notes": "원격 저장소에 [🔍 FTP 찾기] — 같은 와이파이의 FTP 서버(21·2121) 자동으로 찾아 주소·포트 채우기 · 내장 FTP 서버를 켜면 기기 이름으로 같은 와이파이에서 바로 찾기",
   "maker": "도희아빠",
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
