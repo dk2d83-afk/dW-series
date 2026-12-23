@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 81,
-  "versionName": "1.0.80",
-  "apkName": "dW_Files_v1.0.80.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.80.apk",
-  "md5": "644eb46ed63e53ad1bbbd1c84aadf66c",
-  "sha256": "2998531dd7831882aabde5f12b9a0c30ccbe36f70fee381536bdad3b6e8a9361",
-  "size": 932539,
-  "notes": "마이박스를 일반 폴더처럼 — 경로 칩·정렬·보기·검색·당겨서 새로고침·파일 바로 열기 · 길게 눌러 다중 선택 복사·이동·붙여넣기·내려받기·삭제·이름 변경 — 내 폰↔마이박스 자유 왕래 · [🔍 FTP 찾기]에서 고른 서버 익명으로 바로 접속 · 거절되면 로그인 창 · 상단 [☆ 저장] · 오류 기록 창 [💾 저장] — 로그_YYYYMMDD_HHmmss.txt",
+  "versionCode": 82,
+  "versionName": "1.0.81",
+  "apkName": "dW_Files_v1.0.81.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.81.apk",
+  "md5": "e42153bcf94d3f012c931774fe0f7ded",
+  "sha256": "fc2deda123aefc7e7ff1da15c42ffd92ff64dbe21c8d04de05914df56aec2aff",
+  "size": 936635,
+  "notes": "클라우드 첫 화면 「연결된 클라우드」·「클라우드 추가」 섹션 제목 줄(▾/▸)을 눌러 접고 펼치기 — 연결된 계정이 있으면 「클라우드 추가」는 처음에 접힘",
   "maker": "도희아빠",
   "updated": "2026-12-24"
 }
