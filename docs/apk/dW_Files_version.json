@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 80,
-  "versionName": "1.0.79",
-  "apkName": "dW_Files_v1.0.79.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.79.apk",
-  "md5": "2befac514a7e867d6181ab561a52b38c",
-  "sha256": "4e9a9f761fd4668885326428d7ca8b5816d8f8b34bc505593d6af99104e1b0e8",
-  "size": 920251,
-  "notes": "원격 저장소에 [🔍 FTP 찾기] — 같은 와이파이의 FTP 서버(21·2121) 자동으로 찾아 주소·포트 채우기 · 내장 FTP 서버를 켜면 기기 이름으로 같은 와이파이에서 바로 찾기",
+  "versionCode": 81,
+  "versionName": "1.0.80",
+  "apkName": "dW_Files_v1.0.80.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.80.apk",
+  "md5": "644eb46ed63e53ad1bbbd1c84aadf66c",
+  "sha256": "2998531dd7831882aabde5f12b9a0c30ccbe36f70fee381536bdad3b6e8a9361",
+  "size": 932539,
+  "notes": "마이박스를 일반 폴더처럼 — 경로 칩·정렬·보기·검색·당겨서 새로고침·파일 바로 열기 · 길게 눌러 다중 선택 복사·이동·붙여넣기·내려받기·삭제·이름 변경 — 내 폰↔마이박스 자유 왕래 · [🔍 FTP 찾기]에서 고른 서버 익명으로 바로 접속 · 거절되면 로그인 창 · 상단 [☆ 저장] · 오류 기록 창 [💾 저장] — 로그_YYYYMMDD_HHmmss.txt",
   "maker": "도희아빠",
   "updated": "2026-12-24"
 }
