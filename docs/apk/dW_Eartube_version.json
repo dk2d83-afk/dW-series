@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.156",
-  "versionCode": 167,
-  "apkName": "dW_Eartube_v1.1.156.apk",
-  "apkFileId": "1rlSwUWUL1zRPZ-4L64AIvxdqjsHl3WPj",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1rlSwUWUL1zRPZ-4L64AIvxdqjsHl3WPj&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1rlSwUWUL1zRPZ-4L64AIvxdqjsHl3WPj&export=download&confirm=t",
+  "versionName": "1.1.157",
+  "versionCode": 168,
+  "apkName": "dW_Eartube_v1.1.157.apk",
+  "apkFileId": "12T_mbd0zuE2BZn68clzEVJBGgjWZAvXG",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=12T_mbd0zuE2BZn68clzEVJBGgjWZAvXG&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=12T_mbd0zuE2BZn68clzEVJBGgjWZAvXG&export=download&confirm=t",
   "size": 646379,
-  "md5": "ffd62761aa1f9105409fe641b53557d7",
-  "notes": "댓글 크게보기 버튼 크기·간격 조정 · 일반 화면 [댓글] 진입점·내장 댓글 창 수정",
+  "md5": "9827711309787128bc503fe636031f73",
+  "notes": "오류 로그 [💾 저장] — 원하는 폴더에 로그_YYYYMMDD_HHmmss.txt 저장",
   "updated": "2026-12-24"
 }
