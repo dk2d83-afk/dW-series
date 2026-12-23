@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.154",
-  "versionCode": 165,
-  "apkName": "dW_Eartube_v1.1.154.apk",
-  "apkFileId": "1T9PtlW23BBBHesUzd3YoNXIkm38Olp2W",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1T9PtlW23BBBHesUzd3YoNXIkm38Olp2W&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1T9PtlW23BBBHesUzd3YoNXIkm38Olp2W&export=download&confirm=t",
-  "size": 642283,
-  "md5": "8b9b72f23f25a97f0f9e1007f61a2fa8",
-  "notes": "일반 화면 터치 옵션 [댓글] 정확히 열기 · 600ms 안전망 · 오류 로그 보기",
-  "updated": "2026-12-23"
+  "versionName": "1.1.155",
+  "versionCode": 166,
+  "apkName": "dW_Eartube_v1.1.155.apk",
+  "apkFileId": "1TMtQgEv5tko_Y7DeTOVQDHO76fUMXAi-",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TMtQgEv5tko_Y7DeTOVQDHO76fUMXAi-&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1TMtQgEv5tko_Y7DeTOVQDHO76fUMXAi-&export=download&confirm=t",
+  "size": 646379,
+  "md5": "29085377d17f8e53cb673f336260074f",
+  "notes": "댓글 창 정렬(인기·최신·공감) · 내 댓글 모아보기 · 댓글 크게보기 버튼 축소",
+  "updated": "2026-12-24"
 }
