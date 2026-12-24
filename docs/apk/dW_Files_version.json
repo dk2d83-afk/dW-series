@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 84,
-  "versionName": "1.0.83",
-  "apkName": "dW_Files_v1.0.83.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.83.apk",
-  "md5": "62268a14117da20c1f0854feea647614",
-  "sha256": "cf1a73c3a2aebeb885ef0e8031250cc23130584f4f1d7b8c2bf97661b013c994",
-  "size": 936635,
-  "notes": "클라우드 로그인 창이 저절로 브라우저를 열지 않음 — [브라우저 열기]를 눌러야 열림 · 로그인 후 돌아오면 안내 창 자동 닫힘",
+  "versionCode": 85,
+  "versionName": "1.0.84",
+  "apkName": "dW_Files_v1.0.84.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.84.apk",
+  "md5": "ce354f34b07bc1f34b2a4949c4a50d48",
+  "sha256": "3a57eca57d0c83db811ebcde5e9cd126f69bc2d94b136b002248ca5d9cc14d03",
+  "size": 940731,
+  "notes": "영상 재생 속도 단추 → 배속 목록에서 바로 선택 · 재생 옵션에 꾹 누르기 배속 설정 · 보안 폴더 가져오기 MediaStore 보완·[권한 켜기]",
   "maker": "도희아빠",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
