@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 83,
-  "versionName": "1.0.82",
-  "apkName": "dW_Files_v1.0.82.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.82.apk",
-  "md5": "818ce91bc458aacf879689bee18492bf",
-  "sha256": "a1f46b53d8eaf7205a920893cd35beaaf0f2fafd06491ba5707353b51994dd5d",
+  "versionCode": 84,
+  "versionName": "1.0.83",
+  "apkName": "dW_Files_v1.0.83.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.83.apk",
+  "md5": "62268a14117da20c1f0854feea647614",
+  "sha256": "cf1a73c3a2aebeb885ef0e8031250cc23130584f4f1d7b8c2bf97661b013c994",
   "size": 936635,
-  "notes": "파일 목록 위 도구 줄에 [☑ 전체] 버튼 추가 — 누르면 지금 목록의 모든 항목을 골라 선택 모드로 바로 들어감",
+  "notes": "클라우드 로그인 창이 저절로 브라우저를 열지 않음 — [브라우저 열기]를 눌러야 열림 · 로그인 후 돌아오면 안내 창 자동 닫힘",
   "maker": "도희아빠",
   "updated": "2026-12-24"
 }
