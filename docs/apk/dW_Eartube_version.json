@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.161",
-  "versionCode": 172,
-  "apkName": "dW_Eartube_v1.1.161.apk",
-  "apkFileId": "1IRiaH6R8LY19z-bpufJyPCEnLzemS9fb",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1IRiaH6R8LY19z-bpufJyPCEnLzemS9fb&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1IRiaH6R8LY19z-bpufJyPCEnLzemS9fb&export=download&confirm=t",
+  "versionName": "1.1.162",
+  "versionCode": 173,
+  "apkName": "dW_Eartube_v1.1.162.apk",
+  "apkFileId": "1ha3TOOb8sY35TwyqEZPIkcEM58pfnlSK",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1ha3TOOb8sY35TwyqEZPIkcEM58pfnlSK&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1ha3TOOb8sY35TwyqEZPIkcEM58pfnlSK&export=download&confirm=t",
   "size": 654571,
-  "md5": "94666b01723746308d644b6883e512c5",
-  "notes": "속도 최적화 — 댓글 번역기 DOM 전체 스캔 제거, 부가 스크립트 지연 초기화, WebView 우선순위·HUD 반응 개선",
+  "md5": "0133c27fb5514ba615b5737bad9cf409",
+  "notes": "2차 속도 최적화 — 화면별 타이머 분기, DOM 전체 스캔 제거, 스크립트 이중 주입 방지, getComputedStyle·MutationObserver 완화",
   "updated": "2026-12-24"
 }
