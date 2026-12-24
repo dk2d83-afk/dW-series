@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 82,
-  "versionName": "1.0.81",
-  "apkName": "dW_Files_v1.0.81.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.81.apk",
-  "md5": "e42153bcf94d3f012c931774fe0f7ded",
-  "sha256": "fc2deda123aefc7e7ff1da15c42ffd92ff64dbe21c8d04de05914df56aec2aff",
+  "versionCode": 83,
+  "versionName": "1.0.82",
+  "apkName": "dW_Files_v1.0.82.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.82.apk",
+  "md5": "818ce91bc458aacf879689bee18492bf",
+  "sha256": "a1f46b53d8eaf7205a920893cd35beaaf0f2fafd06491ba5707353b51994dd5d",
   "size": 936635,
-  "notes": "클라우드 첫 화면 「연결된 클라우드」·「클라우드 추가」 섹션 제목 줄(▾/▸)을 눌러 접고 펼치기 — 연결된 계정이 있으면 「클라우드 추가」는 처음에 접힘",
+  "notes": "파일 목록 위 도구 줄에 [☑ 전체] 버튼 추가 — 누르면 지금 목록의 모든 항목을 골라 선택 모드로 바로 들어감",
   "maker": "도희아빠",
   "updated": "2026-12-24"
 }
