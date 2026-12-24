@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.165",
-  "versionCode": 176,
-  "apkName": "dW_Eartube_v1.1.165.apk",
-  "apkFileId": "1_DU8AqID3dPIbxTFH-A-jHaiWpGJG8EK",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1_DU8AqID3dPIbxTFH-A-jHaiWpGJG8EK&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1_DU8AqID3dPIbxTFH-A-jHaiWpGJG8EK&export=download&confirm=t",
+  "versionName": "1.1.166",
+  "versionCode": 177,
+  "apkName": "dW_Eartube_v1.1.166.apk",
+  "apkFileId": "1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_&export=download&confirm=t",
   "size": 662763,
-  "md5": "6d3b06879e2b2698d1aca6edebad8f9b",
-  "notes": "순정 댓글 패널 제목줄 [👍 공감순]·좋아요 수 보강 · 댓글 스크롤 잠금 · 태블릿 2단 영상 높이 수정",
+  "md5": "d3e814145d0c483ec1f0f8d03d1fe752",
+  "notes": "태블릿 영상 오른쪽 밀림·잘림 완전 수정 — 컨테이너 폭 유지 · object-fit:contain 가운데 정렬",
   "updated": "2026-12-25"
 }
