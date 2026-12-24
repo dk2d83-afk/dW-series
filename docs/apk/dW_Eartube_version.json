@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.159",
-  "versionCode": 170,
-  "apkName": "dW_Eartube_v1.1.159.apk",
-  "apkFileId": "13Kp1nomCYdWEA_d-F0xjOypw8OepY69g",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=13Kp1nomCYdWEA_d-F0xjOypw8OepY69g&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=13Kp1nomCYdWEA_d-F0xjOypw8OepY69g&export=download&confirm=t",
+  "versionName": "1.1.160",
+  "versionCode": 171,
+  "apkName": "dW_Eartube_v1.1.160.apk",
+  "apkFileId": "1QEPjBDUaKXgm4fUzilSXr4H4bO6YDLj5",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1QEPjBDUaKXgm4fUzilSXr4H4bO6YDLj5&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1QEPjBDUaKXgm4fUzilSXr4H4bO6YDLj5&export=download&confirm=t",
   "size": 654571,
-  "md5": "7036502dae635482a2bd38f8a7650779",
-  "notes": "오류 로그 [💾 저장] — 폴더 선택 창이 없는 기기도 앱 자체 폴더 탐색 창에서 저장 위치 선택",
+  "md5": "3f5928716c36b5135294a84ddcc7b89f",
+  "notes": "오류·진단 로그 항상 기록 — [설정] '오류 로그 기록' 스위치 없앰(설정과 무관하게 최근 150줄 자동 기록)",
   "updated": "2026-12-24"
 }
