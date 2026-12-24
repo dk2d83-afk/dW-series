@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.163",
-  "versionCode": 174,
-  "apkName": "dW_Eartube_v1.1.163.apk",
-  "apkFileId": "1iH6HL6Kl6INls7sOrLVXU9jFoX3axf0Y",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1iH6HL6Kl6INls7sOrLVXU9jFoX3axf0Y&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1iH6HL6Kl6INls7sOrLVXU9jFoX3axf0Y&export=download&confirm=t",
+  "versionName": "1.1.164",
+  "versionCode": 175,
+  "apkName": "dW_Eartube_v1.1.164.apk",
+  "apkFileId": "1_GNtM3t7LuyMAm7G-eDe8aJfLuX11nOA",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1_GNtM3t7LuyMAm7G-eDe8aJfLuX11nOA&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1_GNtM3t7LuyMAm7G-eDe8aJfLuX11nOA&export=download&confirm=t",
   "size": 658667,
-  "md5": "119aba7503c1883a2d13a690910ee027",
-  "notes": "3차 속도 최적화 — 음표 33ms 타이머 rAF 전환·완전 정지, 주기 타이머 절전, 부가 모듈 80ms 지연 초기화",
-  "updated": "2026-12-24"
+  "md5": "d1c513efb77a47f07588c0c017046deb",
+  "notes": "일반 화면 영상 높이 자동 조절 · 내장·순정 댓글 공감순 기본 · AI Ask 오클릭 차단",
+  "updated": "2026-12-25"
 }
