@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.160",
-  "versionCode": 171,
-  "apkName": "dW_Eartube_v1.1.160.apk",
-  "apkFileId": "1QEPjBDUaKXgm4fUzilSXr4H4bO6YDLj5",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1QEPjBDUaKXgm4fUzilSXr4H4bO6YDLj5&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1QEPjBDUaKXgm4fUzilSXr4H4bO6YDLj5&export=download&confirm=t",
+  "versionName": "1.1.161",
+  "versionCode": 172,
+  "apkName": "dW_Eartube_v1.1.161.apk",
+  "apkFileId": "1IRiaH6R8LY19z-bpufJyPCEnLzemS9fb",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1IRiaH6R8LY19z-bpufJyPCEnLzemS9fb&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1IRiaH6R8LY19z-bpufJyPCEnLzemS9fb&export=download&confirm=t",
   "size": 654571,
-  "md5": "3f5928716c36b5135294a84ddcc7b89f",
-  "notes": "오류·진단 로그 항상 기록 — [설정] '오류 로그 기록' 스위치 없앰(설정과 무관하게 최근 150줄 자동 기록)",
+  "md5": "94666b01723746308d644b6883e512c5",
+  "notes": "속도 최적화 — 댓글 번역기 DOM 전체 스캔 제거, 부가 스크립트 지연 초기화, WebView 우선순위·HUD 반응 개선",
   "updated": "2026-12-24"
 }
