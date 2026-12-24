@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.158",
-  "versionCode": 169,
-  "apkName": "dW_Eartube_v1.1.158.apk",
-  "apkFileId": "1O5WM1Gf_jzvhDTVrcLwpJUCxDqfXUgiy",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1O5WM1Gf_jzvhDTVrcLwpJUCxDqfXUgiy&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1O5WM1Gf_jzvhDTVrcLwpJUCxDqfXUgiy&export=download&confirm=t",
-  "size": 650475,
-  "md5": "c768d0b7745e817d5ad4cb08fb1a6edf",
-  "notes": "⤢ 버튼 ↻ 왼쪽 겹침 수정 · 일반 화면 [댓글] 순정 패널·전체화면 강제 해제",
+  "versionName": "1.1.159",
+  "versionCode": 170,
+  "apkName": "dW_Eartube_v1.1.159.apk",
+  "apkFileId": "13Kp1nomCYdWEA_d-F0xjOypw8OepY69g",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=13Kp1nomCYdWEA_d-F0xjOypw8OepY69g&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=13Kp1nomCYdWEA_d-F0xjOypw8OepY69g&export=download&confirm=t",
+  "size": 654571,
+  "md5": "7036502dae635482a2bd38f8a7650779",
+  "notes": "오류 로그 [💾 저장] — 폴더 선택 창이 없는 기기도 앱 자체 폴더 탐색 창에서 저장 위치 선택",
   "updated": "2026-12-24"
 }
