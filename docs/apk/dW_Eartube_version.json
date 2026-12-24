@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.162",
-  "versionCode": 173,
-  "apkName": "dW_Eartube_v1.1.162.apk",
-  "apkFileId": "1ha3TOOb8sY35TwyqEZPIkcEM58pfnlSK",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1ha3TOOb8sY35TwyqEZPIkcEM58pfnlSK&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1ha3TOOb8sY35TwyqEZPIkcEM58pfnlSK&export=download&confirm=t",
-  "size": 654571,
-  "md5": "0133c27fb5514ba615b5737bad9cf409",
-  "notes": "2차 속도 최적화 — 화면별 타이머 분기, DOM 전체 스캔 제거, 스크립트 이중 주입 방지, getComputedStyle·MutationObserver 완화",
+  "versionName": "1.1.163",
+  "versionCode": 174,
+  "apkName": "dW_Eartube_v1.1.163.apk",
+  "apkFileId": "1iH6HL6Kl6INls7sOrLVXU9jFoX3axf0Y",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1iH6HL6Kl6INls7sOrLVXU9jFoX3axf0Y&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1iH6HL6Kl6INls7sOrLVXU9jFoX3axf0Y&export=download&confirm=t",
+  "size": 658667,
+  "md5": "119aba7503c1883a2d13a690910ee027",
+  "notes": "3차 속도 최적화 — 음표 33ms 타이머 rAF 전환·완전 정지, 주기 타이머 절전, 부가 모듈 80ms 지연 초기화",
   "updated": "2026-12-24"
 }
