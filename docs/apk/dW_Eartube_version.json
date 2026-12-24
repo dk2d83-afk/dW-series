@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.164",
-  "versionCode": 175,
-  "apkName": "dW_Eartube_v1.1.164.apk",
-  "apkFileId": "1_GNtM3t7LuyMAm7G-eDe8aJfLuX11nOA",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1_GNtM3t7LuyMAm7G-eDe8aJfLuX11nOA&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1_GNtM3t7LuyMAm7G-eDe8aJfLuX11nOA&export=download&confirm=t",
-  "size": 658667,
-  "md5": "d1c513efb77a47f07588c0c017046deb",
-  "notes": "일반 화면 영상 높이 자동 조절 · 내장·순정 댓글 공감순 기본 · AI Ask 오클릭 차단",
+  "versionName": "1.1.165",
+  "versionCode": 176,
+  "apkName": "dW_Eartube_v1.1.165.apk",
+  "apkFileId": "1_DU8AqID3dPIbxTFH-A-jHaiWpGJG8EK",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1_DU8AqID3dPIbxTFH-A-jHaiWpGJG8EK&export=download&confirm=t",
+  "url": "https://drive.usercontent.google.com/download?id=1_DU8AqID3dPIbxTFH-A-jHaiWpGJG8EK&export=download&confirm=t",
+  "size": 662763,
+  "md5": "6d3b06879e2b2698d1aca6edebad8f9b",
+  "notes": "순정 댓글 패널 제목줄 [👍 공감순]·좋아요 수 보강 · 댓글 스크롤 잠금 · 태블릿 2단 영상 높이 수정",
   "updated": "2026-12-25"
 }
