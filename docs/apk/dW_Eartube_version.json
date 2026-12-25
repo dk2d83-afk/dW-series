@@ -1,13 +1,13 @@
 {
   "apkFileId": "1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_",
-  "apkName": "dW_Eartube_v1.1.174.apk",
+  "apkName": "dW_Eartube_v1.1.175.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_&export=download&confirm=t",
-  "md5": "ba2b1380f2874c9742398e544f085783",
-  "notes": "하단 바 표시 조건 수정",
+  "md5": "2ed86e563212511f91c575c207d785f2",
+  "notes": "메뉴 표시 수정",
   "size": 691435,
   "updated": "2026-12-25",
   "url": "https://drive.usercontent.google.com/download?id=1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_&export=download&confirm=t",
-  "versionCode": 185,
-  "versionName": "1.1.174"
+  "versionCode": 186,
+  "versionName": "1.1.175"
 }
