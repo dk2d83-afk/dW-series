@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 89,
-  "versionName": "1.0.88",
-  "apkName": "dW_Files_v1.0.88.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.88.apk",
-  "md5": "fd484ba2502a53c58d636b19ef337b93",
-  "sha256": "412e3ac0f25e4013f5d5303657f6b81740efd46ab9aca299f6237c1a24766fc4",
-  "size": 953019,
-  "notes": "[공유]에 연결된 클라우드에 올리기 추가 — 다른 앱으로 공유 / 클라우드 계정·올릴 폴더를 골라 파일·폴더 올리기",
+  "versionCode": 90,
+  "versionName": "1.0.89",
+  "apkName": "dW_Files_v1.0.89.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.89.apk",
+  "md5": "65b2b1622388d34d4f02107025e16a69",
+  "sha256": "84a1ba02425ed53ba0383974e9711a1b6e642ca73f3e8ba35bfeac7083664ed6",
+  "size": 957115,
+  "notes": "FTP·클라우드 전송 상단 알림 진행률 보강 — 알림 권한 요청·채널 DEFAULT(무음)·진행률 바·한 줄 요약·[중단], 클라우드 전송도 상단 알림 연결",
   "maker": "도희아빠",
   "updated": "2026-12-25"
 }
