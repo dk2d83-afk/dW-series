@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 92,
-  "versionName": "1.0.91",
-  "apkName": "dW_Files_v1.0.91.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.91.apk",
-  "md5": "71c11879b7774ee1b6cb2a6ed1b061bd",
-  "sha256": "7be7c5bcfe66aac546f55c0d1b8f26905f978c7e4ae7b66b948b5f05e0528eba",
+  "versionCode": 93,
+  "versionName": "1.0.92",
+  "apkName": "dW_Files_v1.0.92.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.92.apk",
+  "md5": "722c1c9e6b2f98fe6a61e235f6f94ce7",
+  "sha256": "98baf3c23b4a81d168f0e22d7c1c9a34b88a8c5d57ceb49fdde23ebf1258dfca",
   "size": 961211,
-  "notes": "블루투스로 보내기 추가",
+  "notes": "Drive 경고 파일 확인 후 받기",
   "maker": "도희아빠",
   "updated": "2026-12-25"
 }
