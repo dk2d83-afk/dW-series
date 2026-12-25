@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 91,
-  "versionName": "1.0.90",
-  "apkName": "dW_Files_v1.0.90.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.90.apk",
-  "md5": "eeaed036fe0ec42b98df237052220442",
-  "sha256": "b9647e5c49def9d96f61777a748cfe93261b917284e93186b64f0e4fc7e9e92f",
+  "versionCode": 92,
+  "versionName": "1.0.91",
+  "apkName": "dW_Files_v1.0.91.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.91.apk",
+  "md5": "71c11879b7774ee1b6cb2a6ed1b061bd",
+  "sha256": "7be7c5bcfe66aac546f55c0d1b8f26905f978c7e4ae7b66b948b5f05e0528eba",
   "size": 961211,
-  "notes": "FTP 서버 전송 상황 표시",
+  "notes": "블루투스로 보내기 추가",
   "maker": "도희아빠",
   "updated": "2026-12-25"
 }
