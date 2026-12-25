@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 85,
-  "versionName": "1.0.84",
-  "apkName": "dW_Files_v1.0.84.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.84.apk",
-  "md5": "ce354f34b07bc1f34b2a4949c4a50d48",
-  "sha256": "3a57eca57d0c83db811ebcde5e9cd126f69bc2d94b136b002248ca5d9cc14d03",
-  "size": 940731,
-  "notes": "영상 재생 속도 단추 → 배속 목록에서 바로 선택 · 재생 옵션에 꾹 누르기 배속 설정 · 보안 폴더 가져오기 MediaStore 보완·[권한 켜기]",
+  "versionCode": 86,
+  "versionName": "1.0.85",
+  "apkName": "dW_Files_v1.0.85.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.85.apk",
+  "md5": "8ec94a6af9a1f5625aecc8fe94497ab5",
+  "sha256": "0cde3054f35be3163880511a2f1e45e4c566300b5ae6f768e7eeba4fce06f2bd",
+  "size": 944827,
+  "notes": "용량 줄이기 [취소] 즉시 중단 · [숨기기] 아래쪽 알약 배지(눌러 진행 창 다시 열기) · MP4 비트레이트 역산·원본 70% 상한 · 실패 사유 표시",
   "maker": "도희아빠",
   "updated": "2026-12-25"
 }
