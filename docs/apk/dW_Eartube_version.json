@@ -1,13 +1,13 @@
 {
   "app": "dW_Eartube",
-  "versionName": "1.1.166",
-  "versionCode": 177,
-  "apkName": "dW_Eartube_v1.1.166.apk",
+  "versionCode": 178,
+  "versionName": "1.1.167",
   "apkFileId": "1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_",
+  "apkName": "dW_Eartube_v1.1.167.apk",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_&export=download&confirm=t",
-  "url": "https://drive.usercontent.google.com/download?id=1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_&export=download&confirm=t",
-  "size": 662763,
-  "md5": "d3e814145d0c483ec1f0f8d03d1fe752",
-  "notes": "태블릿 영상 오른쪽 밀림·잘림 완전 수정 — 컨테이너 폭 유지 · object-fit:contain 가운데 정렬",
-  "updated": "2026-12-25"
+  "md5": "bd271c3ea0735d642e183d5ff2116f39",
+  "size": 666859,
+  "notes": "하단 재생 띠, 큰 화면 재생목록 추가",
+  "updated": "2026-12-25",
+  "url": "https://drive.usercontent.google.com/download?id=1sxTLVRMN06adulHRxQ4D4VmMhnFxdCD_&export=download&confirm=t"
 }
