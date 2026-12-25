@@ -1,14 +1,14 @@
 {
   "app": "dW_Mirror",
-  "versionCode": 44,
-  "versionName": "1.1.19",
+  "versionCode": 45,
+  "versionName": "1.1.20",
   "apkFileId": "",
-  "apkName": "dW_Mirror_v1.1.19.apk",
-  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.19.apk",
-  "md5": "c83a6819c6215e34696ce4d43c1eaf9b",
-  "size": 305393,
-  "notes": "중계 서버 비밀키 칸 추가 — 암호를 건 서버에 연결",
+  "apkName": "dW_Mirror_v1.1.20.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.20.apk",
+  "md5": "08e89db5478de98edc3e697363e543d7",
+  "size": 309489,
+  "notes": "보안 화면(비밀번호·인증)이 가려지면 조종하는 쪽에 안내 띠 표시",
   "pc": "dW_Mirror_v1.1.9.exe",
   "maker": "도희아빠",
-  "updated": "2026-12-11"
+  "updated": "2026-12-25"
 }
