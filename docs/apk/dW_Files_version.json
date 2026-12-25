@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 88,
-  "versionName": "1.0.87",
-  "apkName": "dW_Files_v1.0.87.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.87.apk",
-  "md5": "75455b27e41b2d71d04f4add9ea4dac9",
-  "sha256": "5112f71b4c6093299b52190dea828f1bbf8d5640f90fa72928f0a58bdb719b14",
-  "size": 948923,
-  "notes": "영상 압축 0% 멈춤 보완(소리 먼저·상대 PTS·단계 안내) · [FTP 찾기] 튕김 보완 · 클라우드 내려받기 저장 위치 선택 · 보안 폴더 [⋮] 메뉴 · 펼침 도구 줄 오른쪽 정렬",
+  "versionCode": 89,
+  "versionName": "1.0.88",
+  "apkName": "dW_Files_v1.0.88.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.88.apk",
+  "md5": "fd484ba2502a53c58d636b19ef337b93",
+  "sha256": "412e3ac0f25e4013f5d5303657f6b81740efd46ab9aca299f6237c1a24766fc4",
+  "size": 953019,
+  "notes": "[공유]에 연결된 클라우드에 올리기 추가 — 다른 앱으로 공유 / 클라우드 계정·올릴 폴더를 골라 파일·폴더 올리기",
   "maker": "도희아빠",
   "updated": "2026-12-25"
 }
