@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 94,
-  "versionName": "1.0.93",
-  "apkName": "dW_Files_v1.0.93.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.93.apk",
-  "md5": "5c98b4354070d2b44e47334712c03681",
-  "sha256": "911fbed45be6cb884c585e7bb2d665f4dea7236bf58791ed9e5dea1a9245cdef",
+  "versionCode": 95,
+  "versionName": "1.0.94",
+  "apkName": "dW_Files_v1.0.94.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.94.apk",
+  "md5": "3544acb13a1822eb6d1d77079fc605fb",
+  "sha256": "a44a9356df02dbc350b75c7b0cee7a062300ca55f9808b00a9307da84053b537",
   "size": 969403,
-  "notes": "클라우드 바로 열기 설정, 클라우드 폴더 즐겨찾기",
+  "notes": "상단 패널 한 줄로 축소",
   "maker": "도희아빠",
   "updated": "2026-12-25"
 }
