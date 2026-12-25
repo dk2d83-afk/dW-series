@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 93,
-  "versionName": "1.0.92",
-  "apkName": "dW_Files_v1.0.92.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.92.apk",
-  "md5": "722c1c9e6b2f98fe6a61e235f6f94ce7",
-  "sha256": "98baf3c23b4a81d168f0e22d7c1c9a34b88a8c5d57ceb49fdde23ebf1258dfca",
-  "size": 961211,
-  "notes": "Drive 경고 파일 확인 후 받기",
+  "versionCode": 94,
+  "versionName": "1.0.93",
+  "apkName": "dW_Files_v1.0.93.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.93.apk",
+  "md5": "5c98b4354070d2b44e47334712c03681",
+  "sha256": "911fbed45be6cb884c585e7bb2d665f4dea7236bf58791ed9e5dea1a9245cdef",
+  "size": 969403,
+  "notes": "클라우드 바로 열기 설정, 클라우드 폴더 즐겨찾기",
   "maker": "도희아빠",
   "updated": "2026-12-25"
 }
