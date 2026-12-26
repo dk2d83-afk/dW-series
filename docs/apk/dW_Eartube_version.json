@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1yoal4bP9PQWPwfExXFlZxDlYMUBTBe06",
-  "apkName": "dW_Eartube_v1.1.197.apk",
+  "apkFileId": "1qaVa-qVWlit5d1XHpq3gTkOsltOMbU-F",
+  "apkName": "dW_Eartube_v1.1.198.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1yoal4bP9PQWPwfExXFlZxDlYMUBTBe06&export=download&confirm=t",
-  "md5": "1066f940c19f075a5986cc242cdc806c",
-  "notes": "메뉴·터치 옵션 버튼 크기 조절 추가 · 태블릿 ⋮ 메뉴를 화면 가운데로",
-  "size": 748928,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1qaVa-qVWlit5d1XHpq3gTkOsltOMbU-F&export=download&confirm=t",
+  "md5": "b982f8965db1296a06e04c304f73269b",
+  "notes": "바둑판 목록 겹침 수정 · 상단 아이콘 크기 통일 · 태블릿 재생목록 화면에서 영상 크게",
+  "size": 753024,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1yoal4bP9PQWPwfExXFlZxDlYMUBTBe06&export=download&confirm=t",
-  "versionCode": 208,
-  "versionName": "1.1.197"
+  "url": "https://drive.usercontent.google.com/download?id=1qaVa-qVWlit5d1XHpq3gTkOsltOMbU-F&export=download&confirm=t",
+  "versionCode": 209,
+  "versionName": "1.1.198"
 }
