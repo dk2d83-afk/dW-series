@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 110,
-  "versionName": "1.0.109",
-  "apkName": "dW_Files_v1.0.109.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.109.apk",
-  "md5": "f9e1ab791a1c38f82c1105903c1f87cd",
-  "sha256": "79b2bfb7747bbc0683197c57dc52bcf66422b11f54093a8fec66151918947038",
-  "size": 1030843,
-  "notes": "이름 변경 [고급] 상태(탭·형식·번호 자릿수·기준 날짜·시간·미리보기 접기·펼치기) 기억 · 이름 변경 뒤 보던 스크롤 위치 유지",
+  "versionCode": 111,
+  "versionName": "1.0.110",
+  "apkName": "dW_Files_v1.0.110.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.110.apk",
+  "md5": "a770a1b5789e8615f7ec2af7f5d0917a",
+  "sha256": "83f688107e07326517d162d1f7e5b5bef193d99ecc2ed22c59b3b96b295603d0",
+  "size": 1067707,
+  "notes": "사진 보기 [더 보기]에 내려받기·복사·이동·이름 변경 추가",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
