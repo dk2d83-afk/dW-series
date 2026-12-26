@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1IDWt-LVK9BWMykpzK5uAQDx2zgm2OEd1",
-  "apkName": "dW_Eartube_v1.1.208.apk",
+  "apkFileId": "1S4n5Tv6Wf3BGxoQsz4BTZdk5FLKZ7J3W",
+  "apkName": "dW_Eartube_v1.1.209.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1IDWt-LVK9BWMykpzK5uAQDx2zgm2OEd1&export=download&confirm=t",
-  "md5": "e97181ec3f48f5a263a4100963602c12",
-  "notes": "대기열에 같은 영상이 두 번 들어가지 않게 · 같은 노래는 추가 전에 확인",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1S4n5Tv6Wf3BGxoQsz4BTZdk5FLKZ7J3W&export=download&confirm=t",
+  "md5": "20314608cd7dbb1e3ee8446c9197631f",
+  "notes": "재생 중이 아닐 때 대기목록을 열면 마지막에 쓰던 목록 표시",
   "size": 773504,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1IDWt-LVK9BWMykpzK5uAQDx2zgm2OEd1&export=download&confirm=t",
-  "versionCode": 219,
-  "versionName": "1.1.208"
+  "url": "https://drive.usercontent.google.com/download?id=1S4n5Tv6Wf3BGxoQsz4BTZdk5FLKZ7J3W&export=download&confirm=t",
+  "versionCode": 220,
+  "versionName": "1.1.209"
 }
