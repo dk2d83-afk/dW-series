@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1vBBwJRBGdK-7Ujn_Xf9YEYcqQRHN7wOi",
-  "apkName": "dW_Eartube_v1.1.206.apk",
+  "apkFileId": "1TIE0stLyCnQsrx7wwOH0PK_QngTAqUEp",
+  "apkName": "dW_Eartube_v1.1.207.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1vBBwJRBGdK-7Ujn_Xf9YEYcqQRHN7wOi&export=download&confirm=t",
-  "md5": "bf09a1c166dae21d89291813b88b1c89",
-  "notes": "터치 메뉴 버튼 구성에 가사·대기목록·재생속도·목록 보기·댓글 추가",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TIE0stLyCnQsrx7wwOH0PK_QngTAqUEp&export=download&confirm=t",
+  "md5": "ddd9f248590e76e2f8a0dd70bd62583d",
+  "notes": "꾹 눌렀을 때 고른 배속을 일반 화면·쇼츠에도 적용(설정에서 최대 10배속)",
   "size": 773504,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1vBBwJRBGdK-7Ujn_Xf9YEYcqQRHN7wOi&export=download&confirm=t",
-  "versionCode": 217,
-  "versionName": "1.1.206"
+  "url": "https://drive.usercontent.google.com/download?id=1TIE0stLyCnQsrx7wwOH0PK_QngTAqUEp&export=download&confirm=t",
+  "versionCode": 218,
+  "versionName": "1.1.207"
 }
