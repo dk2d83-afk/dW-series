@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1KfXQO7VlgwUH_xAPEk6bXhCOe1CE3N8p",
-  "apkName": "dW_Eartube_v1.1.217.apk",
+  "apkFileId": "165BEcLANvGcXlN-knXyTcPBguJo2V3lJ",
+  "apkName": "dW_Eartube_v1.1.218.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1KfXQO7VlgwUH_xAPEk6bXhCOe1CE3N8p&export=download&confirm=t",
-  "md5": "e91e902e100e5b8376cbccc2540a0577",
-  "notes": "하단 바 접힘·펼침 기억 · '이 곡만 듣고 완료'에서는 쇼츠·영상을 보다 나와도 저절로 재생 안 함",
-  "size": 769432,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=165BEcLANvGcXlN-knXyTcPBguJo2V3lJ&export=download&confirm=t",
+  "md5": "57615608053a3c67f96425790e0fc69a",
+  "notes": "다운로드 뒤 쇼츠 소리와 끌어내려 닫기가 멈추던 문제 보완",
+  "size": 773528,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1KfXQO7VlgwUH_xAPEk6bXhCOe1CE3N8p&export=download&confirm=t",
-  "versionCode": 228,
-  "versionName": "1.1.217"
+  "url": "https://drive.usercontent.google.com/download?id=165BEcLANvGcXlN-knXyTcPBguJo2V3lJ&export=download&confirm=t",
+  "versionCode": 229,
+  "versionName": "1.1.218"
 }
