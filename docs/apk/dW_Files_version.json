@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 102,
-  "versionName": "1.0.101",
-  "apkName": "dW_Files_v1.0.101.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.101.apk",
-  "md5": "b8b6d3500fdb26ad97780d31573864dd",
-  "sha256": "f6dbc3d5f2855b5997f42e19666059164159b6e90d4a1a98b06f86580a3f03b2",
-  "size": 993979,
-  "notes": "용량 줄이기 저장 이름 옵션(기본·원본 그대로·자주 쓰는 형식·직접 입력·촬영 일시 기준) · 이름 변경 [고급] 탭({번호}·촬영 일시 일괄) · 연결된 클라우드 ≡ 끌어 순서 바꾸기",
+  "versionCode": 103,
+  "versionName": "1.0.102",
+  "apkName": "dW_Files_v1.0.102.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.102.apk",
+  "md5": "1650ba0994625c619e10b7de97a6162c",
+  "sha256": "4bb989d7d202969478e87dfcaf5058fc81d8f0225e85e8bac2f61c70d5cb56aa",
+  "size": 1002171,
+  "notes": "클라우드·원격(FTP) 여러 파일 이름 변경([고급] 탭·파일명 날짜·수정일 기준·진행률·충돌 회피) · 이름 변경·용량 줄이기 버튼 크기 균일화·미리보기 2줄",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
