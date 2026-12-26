@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 103,
-  "versionName": "1.0.102",
-  "apkName": "dW_Files_v1.0.102.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.102.apk",
-  "md5": "1650ba0994625c619e10b7de97a6162c",
-  "sha256": "4bb989d7d202969478e87dfcaf5058fc81d8f0225e85e8bac2f61c70d5cb56aa",
+  "versionCode": 104,
+  "versionName": "1.0.103",
+  "apkName": "dW_Files_v1.0.103.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.103.apk",
+  "md5": "c165fea429de2b28fdad9a3a9ed53bd0",
+  "sha256": "ff8593b8a083345b7bd83a56898da79f60e849464d753a6c7242a834ba71a86b",
   "size": 1002171,
-  "notes": "클라우드·원격(FTP) 여러 파일 이름 변경([고급] 탭·파일명 날짜·수정일 기준·진행률·충돌 회피) · 이름 변경·용량 줄이기 버튼 크기 균일화·미리보기 2줄",
+  "notes": "이름 변경 [고급] 기본 형식 {날짜}_{시간} · 번호 자릿수 1~4자리(1·01·001·0001) · 겹칠 때만 _01 번호",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
