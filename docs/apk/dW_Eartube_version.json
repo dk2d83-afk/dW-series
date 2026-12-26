@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1-jZtqbTVnv3JnQL1rJvcrNCKrwFkQAGL",
-  "apkName": "dW_Eartube_v1.1.212.apk",
+  "apkFileId": "1u24_DRAtvgtE2gTXDbXZeVKnSw9ry5Wu",
+  "apkName": "dW_Eartube_v1.1.213.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1-jZtqbTVnv3JnQL1rJvcrNCKrwFkQAGL&export=download&confirm=t",
-  "md5": "04d77b6772b393052ebcd452ad777a23",
-  "notes": "다른 영상을 틀어도 대기열에 추가되지 않게",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1u24_DRAtvgtE2gTXDbXZeVKnSw9ry5Wu&export=download&confirm=t",
+  "md5": "46491e7c751dba5660ce9a20cb9a771f",
+  "notes": "재생목록 창 위쪽 여백 추가",
   "size": 761240,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1-jZtqbTVnv3JnQL1rJvcrNCKrwFkQAGL&export=download&confirm=t",
-  "versionCode": 223,
-  "versionName": "1.1.212"
+  "url": "https://drive.usercontent.google.com/download?id=1u24_DRAtvgtE2gTXDbXZeVKnSw9ry5Wu&export=download&confirm=t",
+  "versionCode": 224,
+  "versionName": "1.1.213"
 }
