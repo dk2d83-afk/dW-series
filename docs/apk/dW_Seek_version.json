@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 20,
-  "versionName": "1.0.19",
-  "apkName": "dW_Seek_v1.0.19.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.19.apk",
-  "md5": "0a4feac2b864014c72aaf950cace68d5",
-  "sha256": "6c9ea4263a121cb6b78bc81e8991cfabda8f303acca1d1fe2cb5a9e1105ea98a",
-  "size": 17688621,
-  "notes": "업데이트 방식 변경",
+  "versionCode": 21,
+  "versionName": "1.0.20",
+  "apkName": "dW_Seek_v1.0.20.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.20.apk",
+  "md5": "fd34f32b414ff08104f4fde6cd14cedb",
+  "sha256": "1aa5df81ced604ba271265cfcd3058e8b5c522a7e5cf5abc6841120b3d44e5b4",
+  "size": 11024429,
+  "notes": "번역 화면 터치 수정, 용량 축소",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
