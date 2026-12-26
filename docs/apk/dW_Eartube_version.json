@@ -1,13 +1,13 @@
 {
-  "apkFileId": "17L_ZQfuynfvWshXOVujLfnO1fAQzpkas",
-  "apkName": "dW_Eartube_v1.1.184.apk",
+  "apkFileId": "19mFVV-tAdIuZ9OFhW91-hnDRpWk2uPiT",
+  "apkName": "dW_Eartube_v1.1.185.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=17L_ZQfuynfvWshXOVujLfnO1fAQzpkas&export=download&confirm=t",
-  "md5": "6f8e30a53c8d10ccdb30a296993f0ce7",
-  "notes": "검색해도 재생 유지, 대기열 버튼 색·크기 설정",
-  "size": 711990,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=19mFVV-tAdIuZ9OFhW91-hnDRpWk2uPiT&export=download&confirm=t",
+  "md5": "1a0bf19dcf7a94bef2e10ff84d47d236",
+  "notes": "대기열 콤팩트 개편, 영상 목록 보기 3종",
+  "size": 716160,
   "updated": "2026-12-26",
-  "url": "https://drive.usercontent.google.com/download?id=17L_ZQfuynfvWshXOVujLfnO1fAQzpkas&export=download&confirm=t",
-  "versionCode": 195,
-  "versionName": "1.1.184"
+  "url": "https://drive.usercontent.google.com/download?id=19mFVV-tAdIuZ9OFhW91-hnDRpWk2uPiT&export=download&confirm=t",
+  "versionCode": 196,
+  "versionName": "1.1.185"
 }
