@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 24,
-  "versionName": "1.0.23",
-  "apkName": "dW_Seek_v1.0.23.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.23.apk",
-  "md5": "eba8f31506afacf211b4e89ff4b2572a",
-  "sha256": "b93ba329195bd11c11c4a5e91f13aa8cc672fc088aa6239ee86c570a8500606e",
+  "versionCode": 25,
+  "versionName": "1.0.24",
+  "apkName": "dW_Seek_v1.0.24.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.24.apk",
+  "md5": "ca891b17ca202364d75f5204a5b96fce",
+  "sha256": "b79d66fc6bfb514814f4a37fca156ad2947a953a75091b57a6f08075a28bedbd",
   "size": 11036717,
-  "notes": "문제 로그 추가",
+  "notes": "번역 화면 닫기 버튼 추가",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
