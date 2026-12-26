@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1VBbVxMLvw_K0L4DtfqhwIu0XWujqAcJU",
-  "apkName": "dW_Eartube_v1.1.199.apk",
+  "apkFileId": "1h_yPGZOsTeNjwtMbvHu0a7X7VSjUs6Rv",
+  "apkName": "dW_Eartube_v1.1.200.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1VBbVxMLvw_K0L4DtfqhwIu0XWujqAcJU&export=download&confirm=t",
-  "md5": "1aded934a20e87af3598d90be352bdf2",
-  "notes": "셔플이 켜져 있으면 다음 곡을 랜덤으로 재생 · 재생 종료(✕) 전에 확인",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1h_yPGZOsTeNjwtMbvHu0a7X7VSjUs6Rv&export=download&confirm=t",
+  "md5": "7bcd7792de7a5d170584a6284dca1f81",
+  "notes": "태블릿에서 메뉴·터치 옵션 버튼을 유튜브 글자와 같은 줄로",
   "size": 757120,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1VBbVxMLvw_K0L4DtfqhwIu0XWujqAcJU&export=download&confirm=t",
-  "versionCode": 210,
-  "versionName": "1.1.199"
+  "url": "https://drive.usercontent.google.com/download?id=1h_yPGZOsTeNjwtMbvHu0a7X7VSjUs6Rv&export=download&confirm=t",
+  "versionCode": 211,
+  "versionName": "1.1.200"
 }
