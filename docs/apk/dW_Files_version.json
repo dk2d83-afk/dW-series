@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 107,
-  "versionName": "1.0.106",
-  "apkName": "dW_Files_v1.0.106.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.106.apk",
-  "md5": "b86a43c779d8b3356816544924516991",
-  "sha256": "47bed5c31bdd5bcbc5834af150c1f8ec77836bf2048ef8c202c89bcd7c81760e",
-  "size": 1022651,
-  "notes": "빠른 스크롤 손잡이 3단계(보통·크게·아주 크게)와 설정 조절 · 클라우드 목록 길게 눌러 끌어 선택 끊김 수정 · 같은 클라우드 계정 안 폴더 이동 서버 바로 이동",
+  "versionCode": 108,
+  "versionName": "1.0.107",
+  "apkName": "dW_Files_v1.0.107.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.107.apk",
+  "md5": "20e097cfd91d291c8899ff164d2fddf7",
+  "sha256": "77a51e08ffad369838ae40283fc90c4c4cea5282303bbcacdbac094c8dc79996",
+  "size": 1026747,
+  "notes": "클라우드·원격 복사·이동에도 같은 이름 확인창 · 같은 폴더 새로고침 스크롤 위치 유지 · 이름 변경 전체 지우기 ✕ · 도구 줄 설정 · 빠른 스크롤 5단계·둔감화",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
