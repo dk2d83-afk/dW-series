@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1qaVa-qVWlit5d1XHpq3gTkOsltOMbU-F",
-  "apkName": "dW_Eartube_v1.1.198.apk",
+  "apkFileId": "1VBbVxMLvw_K0L4DtfqhwIu0XWujqAcJU",
+  "apkName": "dW_Eartube_v1.1.199.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1qaVa-qVWlit5d1XHpq3gTkOsltOMbU-F&export=download&confirm=t",
-  "md5": "b982f8965db1296a06e04c304f73269b",
-  "notes": "바둑판 목록 겹침 수정 · 상단 아이콘 크기 통일 · 태블릿 재생목록 화면에서 영상 크게",
-  "size": 753024,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1VBbVxMLvw_K0L4DtfqhwIu0XWujqAcJU&export=download&confirm=t",
+  "md5": "1aded934a20e87af3598d90be352bdf2",
+  "notes": "셔플이 켜져 있으면 다음 곡을 랜덤으로 재생 · 재생 종료(✕) 전에 확인",
+  "size": 757120,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1qaVa-qVWlit5d1XHpq3gTkOsltOMbU-F&export=download&confirm=t",
-  "versionCode": 209,
-  "versionName": "1.1.198"
+  "url": "https://drive.usercontent.google.com/download?id=1VBbVxMLvw_K0L4DtfqhwIu0XWujqAcJU&export=download&confirm=t",
+  "versionCode": 210,
+  "versionName": "1.1.199"
 }
