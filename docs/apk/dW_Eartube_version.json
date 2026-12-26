@@ -1,13 +1,13 @@
 {
-  "apkFileId": "19mFVV-tAdIuZ9OFhW91-hnDRpWk2uPiT",
-  "apkName": "dW_Eartube_v1.1.185.apk",
+  "apkFileId": "1zLpHHhRmD3wDDzDtrPa2C7_PizP7BxiU",
+  "apkName": "dW_Eartube_v1.1.186.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=19mFVV-tAdIuZ9OFhW91-hnDRpWk2uPiT&export=download&confirm=t",
-  "md5": "1a0bf19dcf7a94bef2e10ff84d47d236",
-  "notes": "대기열 콤팩트 개편, 영상 목록 보기 3종",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1zLpHHhRmD3wDDzDtrPa2C7_PizP7BxiU&export=download&confirm=t",
+  "md5": "b0fe2487d9a152ca64b7b1996685d51b",
+  "notes": "영상 목록 보기 2종(기본 큰 카드·바둑판), 바둑판 3열 가로형 카드 수정",
   "size": 716160,
   "updated": "2026-12-26",
-  "url": "https://drive.usercontent.google.com/download?id=19mFVV-tAdIuZ9OFhW91-hnDRpWk2uPiT&export=download&confirm=t",
-  "versionCode": 196,
-  "versionName": "1.1.185"
+  "url": "https://drive.usercontent.google.com/download?id=1zLpHHhRmD3wDDzDtrPa2C7_PizP7BxiU&export=download&confirm=t",
+  "versionCode": 197,
+  "versionName": "1.1.186"
 }
