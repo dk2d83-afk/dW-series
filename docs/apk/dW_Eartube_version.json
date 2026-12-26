@@ -1,13 +1,13 @@
 {
   "apkFileId": "1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ",
-  "apkName": "dW_Eartube_v1.1.188.apk",
+  "apkName": "dW_Eartube_v1.1.189.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ&export=download&confirm=t",
-  "md5": "80201dde5881e0679336c8a8f59afa3d",
-  "notes": "전체화면 시작·하단 여유·대기열 유지·바둑판 4열·메뉴 크기 통일",
-  "size": 724352,
+  "md5": "a289365ab239bd6f13094e3f3d40405e",
+  "notes": "화면 넘김·재생 중 버벅임 개선",
+  "size": 740736,
   "updated": "2026-12-26",
   "url": "https://drive.usercontent.google.com/download?id=1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ&export=download&confirm=t",
-  "versionCode": 199,
-  "versionName": "1.1.188"
+  "versionCode": 200,
+  "versionName": "1.1.189"
 }
