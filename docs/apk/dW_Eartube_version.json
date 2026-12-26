@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1VGemeGlxP9s3XUm17cTHndPOG4PnQELx",
-  "apkName": "dW_Eartube_v1.1.195.apk",
+  "apkFileId": "1EveVrNxaeKpgnH4-hmPb2vNk5sccnPBL",
+  "apkName": "dW_Eartube_v1.1.196.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1VGemeGlxP9s3XUm17cTHndPOG4PnQELx&export=download&confirm=t",
-  "md5": "d61691e2fd4d713c850aceea05e87595",
-  "notes": "쇼츠 댓글창 맨 위 가로줄이 안 보이던 문제 수정",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1EveVrNxaeKpgnH4-hmPb2vNk5sccnPBL&export=download&confirm=t",
+  "md5": "6a65d61e4e1c4374cdad490061a2451a",
+  "notes": "일반 영상 댓글창에도 가로줄 추가 (잡고 내려서 닫기)",
   "size": 748928,
   "updated": "2026-12-26",
-  "url": "https://drive.usercontent.google.com/download?id=1VGemeGlxP9s3XUm17cTHndPOG4PnQELx&export=download&confirm=t",
-  "versionCode": 206,
-  "versionName": "1.1.195"
+  "url": "https://drive.usercontent.google.com/download?id=1EveVrNxaeKpgnH4-hmPb2vNk5sccnPBL&export=download&confirm=t",
+  "versionCode": 207,
+  "versionName": "1.1.196"
 }
