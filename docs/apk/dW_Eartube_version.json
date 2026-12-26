@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1S4n5Tv6Wf3BGxoQsz4BTZdk5FLKZ7J3W",
-  "apkName": "dW_Eartube_v1.1.209.apk",
+  "apkFileId": "1lDDigu7wAd3fjjhD02huZuiotIvOlcoj",
+  "apkName": "dW_Eartube_v1.1.210.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1S4n5Tv6Wf3BGxoQsz4BTZdk5FLKZ7J3W&export=download&confirm=t",
-  "md5": "20314608cd7dbb1e3ee8446c9197631f",
-  "notes": "재생 중이 아닐 때 대기목록을 열면 마지막에 쓰던 목록 표시",
-  "size": 773504,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1lDDigu7wAd3fjjhD02huZuiotIvOlcoj&export=download&confirm=t",
+  "md5": "37ceea531a0066b47d193767d41f0f75",
+  "notes": "재생목록 크게 보기 버튼 · 꾸밈 글자 제목도 같은 노래로 확인",
+  "size": 777600,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1S4n5Tv6Wf3BGxoQsz4BTZdk5FLKZ7J3W&export=download&confirm=t",
-  "versionCode": 220,
-  "versionName": "1.1.209"
+  "url": "https://drive.usercontent.google.com/download?id=1lDDigu7wAd3fjjhD02huZuiotIvOlcoj&export=download&confirm=t",
+  "versionCode": 221,
+  "versionName": "1.1.210"
 }
