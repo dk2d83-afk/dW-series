@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1n25oUSohD7jCT-0vDGTdlyMHoStCc0wP",
-  "apkName": "dW_Eartube_v1.1.215.apk",
+  "apkFileId": "1eUL104aOMnzTxP3zS0A-c4LUzPaGWCLi",
+  "apkName": "dW_Eartube_v1.1.216.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1n25oUSohD7jCT-0vDGTdlyMHoStCc0wP&export=download&confirm=t",
-  "md5": "7d00367dde5724105967d674cc3ffc16",
-  "notes": "반복 버튼 하나로 (전체·한 곡·목록 한 번·이 곡만) · 가로 화면 댓글 연 채 버튼 누르기 · 곡 빼기 전 확인",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1eUL104aOMnzTxP3zS0A-c4LUzPaGWCLi&export=download&confirm=t",
+  "md5": "81c8f5f267b726d7f900afc412dd8200",
+  "notes": "재생목록 창을 열어 두면 계속 열리고 접으면 계속 접혀 있게 (껐다 켜도 기억)",
   "size": 769432,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1n25oUSohD7jCT-0vDGTdlyMHoStCc0wP&export=download&confirm=t",
-  "versionCode": 226,
-  "versionName": "1.1.215"
+  "url": "https://drive.usercontent.google.com/download?id=1eUL104aOMnzTxP3zS0A-c4LUzPaGWCLi&export=download&confirm=t",
+  "versionCode": 227,
+  "versionName": "1.1.216"
 }
