@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1EveVrNxaeKpgnH4-hmPb2vNk5sccnPBL",
-  "apkName": "dW_Eartube_v1.1.196.apk",
+  "apkFileId": "1yoal4bP9PQWPwfExXFlZxDlYMUBTBe06",
+  "apkName": "dW_Eartube_v1.1.197.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1EveVrNxaeKpgnH4-hmPb2vNk5sccnPBL&export=download&confirm=t",
-  "md5": "6a65d61e4e1c4374cdad490061a2451a",
-  "notes": "일반 영상 댓글창에도 가로줄 추가 (잡고 내려서 닫기)",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1yoal4bP9PQWPwfExXFlZxDlYMUBTBe06&export=download&confirm=t",
+  "md5": "1066f940c19f075a5986cc242cdc806c",
+  "notes": "메뉴·터치 옵션 버튼 크기 조절 추가 · 태블릿 ⋮ 메뉴를 화면 가운데로",
   "size": 748928,
-  "updated": "2026-12-26",
-  "url": "https://drive.usercontent.google.com/download?id=1EveVrNxaeKpgnH4-hmPb2vNk5sccnPBL&export=download&confirm=t",
-  "versionCode": 207,
-  "versionName": "1.1.196"
+  "updated": "2026-12-27",
+  "url": "https://drive.usercontent.google.com/download?id=1yoal4bP9PQWPwfExXFlZxDlYMUBTBe06&export=download&confirm=t",
+  "versionCode": 208,
+  "versionName": "1.1.197"
 }
