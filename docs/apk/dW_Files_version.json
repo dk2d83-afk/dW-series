@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 109,
-  "versionName": "1.0.108",
-  "apkName": "dW_Files_v1.0.108.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.108.apk",
-  "md5": "da6b4b4bb619d22d29c256c066d203e7",
-  "sha256": "c3604ad79f79bd6474f3cf48c50a8a2e2059b016d5e90fcf9062b3217ead3435",
+  "versionCode": 110,
+  "versionName": "1.0.109",
+  "apkName": "dW_Files_v1.0.109.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.109.apk",
+  "md5": "f9e1ab791a1c38f82c1105903c1f87cd",
+  "sha256": "79b2bfb7747bbc0683197c57dc52bcf66422b11f54093a8fec66151918947038",
   "size": 1030843,
-  "notes": "이름 변경 미리보기 접기·펼치기 — [접기 ▲]/[펼치기 ▼] 버튼 · 내 폰·클라우드·원격 이름 변경과 용량 줄이기 직접 입력 창",
+  "notes": "이름 변경 [고급] 상태(탭·형식·번호 자릿수·기준 날짜·시간·미리보기 접기·펼치기) 기억 · 이름 변경 뒤 보던 스크롤 위치 유지",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
