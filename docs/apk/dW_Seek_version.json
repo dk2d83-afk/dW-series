@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 28,
-  "versionName": "1.0.27",
-  "apkName": "dW_Seek_v1.0.27.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.27.apk",
-  "md5": "29914c382b29f495dda27a762d291fff",
-  "sha256": "39c7d90665e40cafecfab12b8c8ae38485fbd862f80588350123827c79191efb",
-  "size": 1128266,
-  "notes": "앱 용량 대폭 감소 (11.0MB → 1.1MB)\n글자 인식(OCR)은 Google Play 서비스에서 모델을 받아 사용합니다",
+  "versionCode": 29,
+  "versionName": "1.0.28",
+  "apkName": "dW_Seek_v1.0.28.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.28.apk",
+  "md5": "24ba4df5527daa05baad5188a593acab",
+  "sha256": "45e6a5f9a6ef7c7711a1f2237c6124a2c1ea1a88999886bba601e3d42ebbe6a8",
+  "size": 1246543,
+  "notes": "띠가 뜨면 화면에 그려서 구글에서 찾기\n검색할 때 하단 띠가 내려가던 문제 수정",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
