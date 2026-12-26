@@ -1,13 +1,13 @@
 {
   "apkFileId": "1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ",
-  "apkName": "dW_Eartube_v1.1.187.apk",
+  "apkName": "dW_Eartube_v1.1.188.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ&export=download&confirm=t",
-  "md5": "da11c34f9efb34c2cd562194f2928d88",
-  "notes": "바둑판 썸네일 150×84 확대·제목 3줄 말줄임·⋮ 우측 고정, 음악만 바둑판, 하단 여유 공간, 반투명 실시간 조절 창",
-  "size": 720256,
+  "md5": "80201dde5881e0679336c8a8f59afa3d",
+  "notes": "전체화면 시작·하단 여유·대기열 유지·바둑판 4열·메뉴 크기 통일",
+  "size": 724352,
   "updated": "2026-12-26",
   "url": "https://drive.usercontent.google.com/download?id=1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ&export=download&confirm=t",
-  "versionCode": 198,
-  "versionName": "1.1.187"
+  "versionCode": 199,
+  "versionName": "1.1.188"
 }
