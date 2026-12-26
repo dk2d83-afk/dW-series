@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1oejNU9hSmqNzhNTpgP-L3-kc7aPcMX0F",
-  "apkName": "dW_Eartube_v1.1.201.apk",
+  "apkFileId": "1JRosQxvBplHWAQTeiZI0hXY2HspW7UnH",
+  "apkName": "dW_Eartube_v1.1.202.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1oejNU9hSmqNzhNTpgP-L3-kc7aPcMX0F&export=download&confirm=t",
-  "md5": "2d991ae1262d9e788c10bcdff2f37f06",
-  "notes": "저장한 대기열 이름을 재생목록 위에 표시 · 저장을 누르면 같은 목록에 바로 저장",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1JRosQxvBplHWAQTeiZI0hXY2HspW7UnH&export=download&confirm=t",
+  "md5": "c982d78304d57badb610f80cdb4ec5d2",
+  "notes": "목록에서도 터치 옵션 표시 · 목록을 불러와도 듣던 곡 유지 · 하단 바 진행 줄 제거 · 점 세 개 메뉴 수정",
   "size": 757120,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1oejNU9hSmqNzhNTpgP-L3-kc7aPcMX0F&export=download&confirm=t",
-  "versionCode": 212,
-  "versionName": "1.1.201"
+  "url": "https://drive.usercontent.google.com/download?id=1JRosQxvBplHWAQTeiZI0hXY2HspW7UnH&export=download&confirm=t",
+  "versionCode": 213,
+  "versionName": "1.1.202"
 }
