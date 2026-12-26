@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1zLpHHhRmD3wDDzDtrPa2C7_PizP7BxiU",
-  "apkName": "dW_Eartube_v1.1.186.apk",
+  "apkFileId": "1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ",
+  "apkName": "dW_Eartube_v1.1.187.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1zLpHHhRmD3wDDzDtrPa2C7_PizP7BxiU&export=download&confirm=t",
-  "md5": "b0fe2487d9a152ca64b7b1996685d51b",
-  "notes": "영상 목록 보기 2종(기본 큰 카드·바둑판), 바둑판 3열 가로형 카드 수정",
-  "size": 716160,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ&export=download&confirm=t",
+  "md5": "da11c34f9efb34c2cd562194f2928d88",
+  "notes": "바둑판 썸네일 150×84 확대·제목 3줄 말줄임·⋮ 우측 고정, 음악만 바둑판, 하단 여유 공간, 반투명 실시간 조절 창",
+  "size": 720256,
   "updated": "2026-12-26",
-  "url": "https://drive.usercontent.google.com/download?id=1zLpHHhRmD3wDDzDtrPa2C7_PizP7BxiU&export=download&confirm=t",
-  "versionCode": 197,
-  "versionName": "1.1.186"
+  "url": "https://drive.usercontent.google.com/download?id=1Zwooqf5KfZlo5jKRNg8e32Adn3gEvgAQ&export=download&confirm=t",
+  "versionCode": 198,
+  "versionName": "1.1.187"
 }
