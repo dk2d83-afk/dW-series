@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1h_yPGZOsTeNjwtMbvHu0a7X7VSjUs6Rv",
-  "apkName": "dW_Eartube_v1.1.200.apk",
+  "apkFileId": "1oejNU9hSmqNzhNTpgP-L3-kc7aPcMX0F",
+  "apkName": "dW_Eartube_v1.1.201.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1h_yPGZOsTeNjwtMbvHu0a7X7VSjUs6Rv&export=download&confirm=t",
-  "md5": "7bcd7792de7a5d170584a6284dca1f81",
-  "notes": "태블릿에서 메뉴·터치 옵션 버튼을 유튜브 글자와 같은 줄로",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1oejNU9hSmqNzhNTpgP-L3-kc7aPcMX0F&export=download&confirm=t",
+  "md5": "2d991ae1262d9e788c10bcdff2f37f06",
+  "notes": "저장한 대기열 이름을 재생목록 위에 표시 · 저장을 누르면 같은 목록에 바로 저장",
   "size": 757120,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1h_yPGZOsTeNjwtMbvHu0a7X7VSjUs6Rv&export=download&confirm=t",
-  "versionCode": 211,
-  "versionName": "1.1.200"
+  "url": "https://drive.usercontent.google.com/download?id=1oejNU9hSmqNzhNTpgP-L3-kc7aPcMX0F&export=download&confirm=t",
+  "versionCode": 212,
+  "versionName": "1.1.201"
 }
