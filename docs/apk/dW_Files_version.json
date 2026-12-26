@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 108,
-  "versionName": "1.0.107",
-  "apkName": "dW_Files_v1.0.107.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.107.apk",
-  "md5": "20e097cfd91d291c8899ff164d2fddf7",
-  "sha256": "77a51e08ffad369838ae40283fc90c4c4cea5282303bbcacdbac094c8dc79996",
-  "size": 1026747,
-  "notes": "클라우드·원격 복사·이동에도 같은 이름 확인창 · 같은 폴더 새로고침 스크롤 위치 유지 · 이름 변경 전체 지우기 ✕ · 도구 줄 설정 · 빠른 스크롤 5단계·둔감화",
+  "versionCode": 109,
+  "versionName": "1.0.108",
+  "apkName": "dW_Files_v1.0.108.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.108.apk",
+  "md5": "da6b4b4bb619d22d29c256c066d203e7",
+  "sha256": "c3604ad79f79bd6474f3cf48c50a8a2e2059b016d5e90fcf9062b3217ead3435",
+  "size": 1030843,
+  "notes": "이름 변경 미리보기 접기·펼치기 — [접기 ▲]/[펼치기 ▼] 버튼 · 내 폰·클라우드·원격 이름 변경과 용량 줄이기 직접 입력 창",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
