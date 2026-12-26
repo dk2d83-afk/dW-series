@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 106,
-  "versionName": "1.0.105",
-  "apkName": "dW_Files_v1.0.105.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.105.apk",
-  "md5": "21ce9bbd3991861fc3f714b9e6bdc977",
-  "sha256": "78c96bcb0ade0027ac14c8df9daee21faf74823a491e834bac27daa8d77f8899",
-  "size": 1018555,
-  "notes": "이미지 뷰어 ◀ 이전 / 다음 ▶ 버튼(기기·보안 폴더·클라우드) · 클라우드 사진은 폴더·검색의 전체 사진을 이어 보기(앞뒤 미리 받기·위치 표시) · 빠른 스크롤 손잡이 보완 · 클라우드 목록 끌어 연속 선택",
+  "versionCode": 107,
+  "versionName": "1.0.106",
+  "apkName": "dW_Files_v1.0.106.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.106.apk",
+  "md5": "b86a43c779d8b3356816544924516991",
+  "sha256": "47bed5c31bdd5bcbc5834af150c1f8ec77836bf2048ef8c202c89bcd7c81760e",
+  "size": 1022651,
+  "notes": "빠른 스크롤 손잡이 3단계(보통·크게·아주 크게)와 설정 조절 · 클라우드 목록 길게 눌러 끌어 선택 끊김 수정 · 같은 클라우드 계정 안 폴더 이동 서버 바로 이동",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
