@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1JRosQxvBplHWAQTeiZI0hXY2HspW7UnH",
-  "apkName": "dW_Eartube_v1.1.202.apk",
+  "apkFileId": "1oA-hnYUCJVtzblsnyIFfuuSxJjyOol2j",
+  "apkName": "dW_Eartube_v1.1.203.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1JRosQxvBplHWAQTeiZI0hXY2HspW7UnH&export=download&confirm=t",
-  "md5": "c982d78304d57badb610f80cdb4ec5d2",
-  "notes": "목록에서도 터치 옵션 표시 · 목록을 불러와도 듣던 곡 유지 · 하단 바 진행 줄 제거 · 점 세 개 메뉴 수정",
-  "size": 757120,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1oA-hnYUCJVtzblsnyIFfuuSxJjyOol2j&export=download&confirm=t",
+  "md5": "3baaa14ac30de08f608c2736759884a6",
+  "notes": "쇼츠 보고 나오면 듣던 곡 이어 재생 · 빈 대기열 열기 · 하단 바 버튼 간격·유튜브 하단 메뉴 숨기기 설정",
+  "size": 761216,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1JRosQxvBplHWAQTeiZI0hXY2HspW7UnH&export=download&confirm=t",
-  "versionCode": 213,
-  "versionName": "1.1.202"
+  "url": "https://drive.usercontent.google.com/download?id=1oA-hnYUCJVtzblsnyIFfuuSxJjyOol2j&export=download&confirm=t",
+  "versionCode": 214,
+  "versionName": "1.1.203"
 }
