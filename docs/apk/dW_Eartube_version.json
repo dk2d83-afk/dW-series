@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1TIE0stLyCnQsrx7wwOH0PK_QngTAqUEp",
-  "apkName": "dW_Eartube_v1.1.207.apk",
+  "apkFileId": "1IDWt-LVK9BWMykpzK5uAQDx2zgm2OEd1",
+  "apkName": "dW_Eartube_v1.1.208.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TIE0stLyCnQsrx7wwOH0PK_QngTAqUEp&export=download&confirm=t",
-  "md5": "ddd9f248590e76e2f8a0dd70bd62583d",
-  "notes": "꾹 눌렀을 때 고른 배속을 일반 화면·쇼츠에도 적용(설정에서 최대 10배속)",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1IDWt-LVK9BWMykpzK5uAQDx2zgm2OEd1&export=download&confirm=t",
+  "md5": "e97181ec3f48f5a263a4100963602c12",
+  "notes": "대기열에 같은 영상이 두 번 들어가지 않게 · 같은 노래는 추가 전에 확인",
   "size": 773504,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1TIE0stLyCnQsrx7wwOH0PK_QngTAqUEp&export=download&confirm=t",
-  "versionCode": 218,
-  "versionName": "1.1.207"
+  "url": "https://drive.usercontent.google.com/download?id=1IDWt-LVK9BWMykpzK5uAQDx2zgm2OEd1&export=download&confirm=t",
+  "versionCode": 219,
+  "versionName": "1.1.208"
 }
