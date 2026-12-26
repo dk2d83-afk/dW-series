@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 101,
-  "versionName": "1.0.100",
-  "apkName": "dW_Files_v1.0.100.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.100.apk",
-  "md5": "e5ba283c64fe7d0fc3ffaba6eac7ee7e",
-  "sha256": "4d4bee242036c4e1a80c92b54699b097613ca8c8fbda2c0b5cede60000fba796",
-  "size": 977595,
-  "notes": "정렬 선택 기억",
+  "versionCode": 102,
+  "versionName": "1.0.101",
+  "apkName": "dW_Files_v1.0.101.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.101.apk",
+  "md5": "b8b6d3500fdb26ad97780d31573864dd",
+  "sha256": "f6dbc3d5f2855b5997f42e19666059164159b6e90d4a1a98b06f86580a3f03b2",
+  "size": 993979,
+  "notes": "용량 줄이기 저장 이름 옵션(기본·원본 그대로·자주 쓰는 형식·직접 입력·촬영 일시 기준) · 이름 변경 [고급] 탭({번호}·촬영 일시 일괄) · 연결된 클라우드 ≡ 끌어 순서 바꾸기",
   "maker": "도희아빠",
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
