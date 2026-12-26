@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1oA-hnYUCJVtzblsnyIFfuuSxJjyOol2j",
-  "apkName": "dW_Eartube_v1.1.203.apk",
+  "apkFileId": "1P8-9iKfKQ03qoJt15ibhnY5F6Ra76HCC",
+  "apkName": "dW_Eartube_v1.1.204.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1oA-hnYUCJVtzblsnyIFfuuSxJjyOol2j&export=download&confirm=t",
-  "md5": "3baaa14ac30de08f608c2736759884a6",
-  "notes": "쇼츠 보고 나오면 듣던 곡 이어 재생 · 빈 대기열 열기 · 하단 바 버튼 간격·유튜브 하단 메뉴 숨기기 설정",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1P8-9iKfKQ03qoJt15ibhnY5F6Ra76HCC&export=download&confirm=t",
+  "md5": "bdf8464c60de3f9d1ff553f87ca4f155",
+  "notes": "가로 화면 댓글 창에도 내려서 닫는 가로줄 표시",
   "size": 761216,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1oA-hnYUCJVtzblsnyIFfuuSxJjyOol2j&export=download&confirm=t",
-  "versionCode": 214,
-  "versionName": "1.1.203"
+  "url": "https://drive.usercontent.google.com/download?id=1P8-9iKfKQ03qoJt15ibhnY5F6Ra76HCC&export=download&confirm=t",
+  "versionCode": 215,
+  "versionName": "1.1.204"
 }
