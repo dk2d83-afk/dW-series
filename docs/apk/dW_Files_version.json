@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 104,
-  "versionName": "1.0.103",
-  "apkName": "dW_Files_v1.0.103.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.103.apk",
-  "md5": "c165fea429de2b28fdad9a3a9ed53bd0",
-  "sha256": "ff8593b8a083345b7bd83a56898da79f60e849464d753a6c7242a834ba71a86b",
-  "size": 1002171,
-  "notes": "이름 변경 [고급] 기본 형식 {날짜}_{시간} · 번호 자릿수 1~4자리(1·01·001·0001) · 겹칠 때만 _01 번호",
+  "versionCode": 105,
+  "versionName": "1.0.104",
+  "apkName": "dW_Files_v1.0.104.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.104.apk",
+  "md5": "827de95f0a8a8b97d172a0225a46cb0c",
+  "sha256": "654f3675210f0359f3bef620513821eda1e265a6319fc762f2307d684519f7ba",
+  "size": 1006267,
+  "notes": "우측 빠른 스크롤 손잡이(25개 이상·스크롤 시 등장·드래그 즉시 이동·위치 말풍선) · 클라우드 폴더 2,000개·검색 500개 제한 해제·파일명 검색",
   "maker": "도희아빠",
   "updated": "2026-12-26"
 }
