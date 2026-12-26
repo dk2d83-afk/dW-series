@@ -1,14 +1,14 @@
 {
   "app": "dW_Mirror",
-  "versionCode": 47,
-  "versionName": "1.1.22",
+  "versionCode": 48,
+  "versionName": "1.1.23",
   "apkFileId": "",
-  "apkName": "dW_Mirror_v1.1.22.apk",
-  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.22.apk",
-  "md5": "7ec515cc8a1e5dfbad80d46c5d75622a",
-  "size": 317681,
-  "notes": "태블릿 화면 폭 맞춤 — 홈·공유·연결 화면을 가운데로 정렬",
+  "apkName": "dW_Mirror_v1.1.23.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.23.apk",
+  "md5": "9317cb29c5213a5756e3c7ff336dfad9",
+  "size": 329969,
+  "notes": "원격 터치 멈춤 안내 · 마지막 연결 이름·번호 유지 · 글자 잘림 수정",
   "pc": "dW_Mirror_v1.1.11.exe",
   "maker": "도희아빠",
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
