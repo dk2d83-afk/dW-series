@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1k77NmhhoAWL4fU5hMJSi3hCJp6TEG2Nq",
-  "apkName": "dW_Eartube_v1.1.220.apk",
+  "apkFileId": "1XH_p8oB4bq_Q8v7rgNCE7ApDdGhsrKnU",
+  "apkName": "dW_Eartube_v1.1.221.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1k77NmhhoAWL4fU5hMJSi3hCJp6TEG2Nq&export=download&confirm=t",
-  "md5": "22d821d79036477a3add4b494cd67899",
-  "notes": "상단 버튼을 아이콘 세 개로 (메뉴·터치 옵션·재생목록) · 재생목록이 지금 곡으로 저절로 이동",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1XH_p8oB4bq_Q8v7rgNCE7ApDdGhsrKnU&export=download&confirm=t",
+  "md5": "a8849163e131e6eba814f95f1fe6b4b3",
+  "notes": "상단 버튼 세 개가 같이 나왔다 사라지게 · 설정에 '상단 버튼 항상 표시'",
   "size": 777773,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1k77NmhhoAWL4fU5hMJSi3hCJp6TEG2Nq&export=download&confirm=t",
-  "versionCode": 231,
-  "versionName": "1.1.220"
+  "url": "https://drive.usercontent.google.com/download?id=1XH_p8oB4bq_Q8v7rgNCE7ApDdGhsrKnU&export=download&confirm=t",
+  "versionCode": 232,
+  "versionName": "1.1.221"
 }
