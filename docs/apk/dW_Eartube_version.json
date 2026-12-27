@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1egHGAYZS5x3u26NjR5Y5HETW0zq_NV4z",
-  "apkName": "dW_Eartube_v1.1.231.apk",
+  "apkFileId": "1Ud6eP2dCwtkBa1n5lzQ23AqBFT7oMuIC",
+  "apkName": "dW_Eartube_v1.1.232.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1egHGAYZS5x3u26NjR5Y5HETW0zq_NV4z&export=download&confirm=t",
-  "md5": "54821d5c98407e7a90e966a461c8b19c",
-  "notes": "설정 메뉴 6개 카드 정리 · 첫 설치 기본값 조정 · 터치 메뉴 자동숨김 제거",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1Ud6eP2dCwtkBa1n5lzQ23AqBFT7oMuIC&export=download&confirm=t",
+  "md5": "193b7e6ac5411b2ef9bce1654c869a7c",
+  "notes": "재생목록 창 하단 재생 바 버튼 — 꺼져 있어도 누르면 바로 켜고 펼침",
   "size": 741105,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1egHGAYZS5x3u26NjR5Y5HETW0zq_NV4z&export=download&confirm=t",
-  "versionCode": 242,
-  "versionName": "1.1.231"
+  "url": "https://drive.usercontent.google.com/download?id=1Ud6eP2dCwtkBa1n5lzQ23AqBFT7oMuIC&export=download&confirm=t",
+  "versionCode": 243,
+  "versionName": "1.1.232"
 }
