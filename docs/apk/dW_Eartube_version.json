@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1c87EI8E0k57pFw_Y3lxUYLXmiP30oMJV",
-  "apkName": "dW_Eartube_v1.1.224.apk",
+  "apkFileId": "11mblN5s5NR6O0M7kNDCGnMZJ0JxPoSx1",
+  "apkName": "dW_Eartube_v1.1.225.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1c87EI8E0k57pFw_Y3lxUYLXmiP30oMJV&export=download&confirm=t",
-  "md5": "87719cd42f98d60bd17198b6ac05c5b1",
-  "notes": "재생목록 버튼을 누르면 저장한 목록 그대로 불러오기 · 창에서 곡을 바꾸면 자동 저장",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=11mblN5s5NR6O0M7kNDCGnMZJ0JxPoSx1&export=download&confirm=t",
+  "md5": "63e46f5126fc697e79c4c09e7caf55b1",
+  "notes": "재생목록 동기화 확인을 30초에서 10초마다로",
   "size": 777773,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1c87EI8E0k57pFw_Y3lxUYLXmiP30oMJV&export=download&confirm=t",
-  "versionCode": 235,
-  "versionName": "1.1.224"
+  "url": "https://drive.usercontent.google.com/download?id=11mblN5s5NR6O0M7kNDCGnMZJ0JxPoSx1&export=download&confirm=t",
+  "versionCode": 236,
+  "versionName": "1.1.225"
 }
