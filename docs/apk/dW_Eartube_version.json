@@ -1,13 +1,13 @@
 {
-  "apkFileId": "11mblN5s5NR6O0M7kNDCGnMZJ0JxPoSx1",
-  "apkName": "dW_Eartube_v1.1.225.apk",
+  "apkFileId": "1TOOBoCW-7upyoV1zpWYaoJ_CbJeKSOPB",
+  "apkName": "dW_Eartube_v1.1.226.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=11mblN5s5NR6O0M7kNDCGnMZJ0JxPoSx1&export=download&confirm=t",
-  "md5": "63e46f5126fc697e79c4c09e7caf55b1",
-  "notes": "재생목록 동기화 확인을 30초에서 10초마다로",
-  "size": 777773,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TOOBoCW-7upyoV1zpWYaoJ_CbJeKSOPB&export=download&confirm=t",
+  "md5": "de177a7941931c708dbf457bc0c40ab8",
+  "notes": "목록 이름을 누르면 동기화 시간 10초·30초·1분 · 안내 글씨 가운데 크게 · 재생목록 아이콘 변경",
+  "size": 786261,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=11mblN5s5NR6O0M7kNDCGnMZJ0JxPoSx1&export=download&confirm=t",
-  "versionCode": 236,
-  "versionName": "1.1.225"
+  "url": "https://drive.usercontent.google.com/download?id=1TOOBoCW-7upyoV1zpWYaoJ_CbJeKSOPB&export=download&confirm=t",
+  "versionCode": 237,
+  "versionName": "1.1.226"
 }
