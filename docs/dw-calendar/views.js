@@ -476,6 +476,43 @@ async function saveEvent() {
 function showEvErr(msg) { const el = $('evErr'); el.textContent = msg; el.hidden = false; }
 
 /* ----------------------------- 캘린더 목록 ----------------------------- */
+/** v1.0.57: ≡ 를 끌어(마우스·터치) 캘린더 순서 바꾸기, 키보드는 위·아래 화살표 */
+function saveCalOrder(box) {
+  const ids = [...box.querySelectorAll('.calrow')].map((r) => r.dataset.cal);
+  P.calOrder = ids.concat(P.calOrder.filter((x) => !ids.includes(x)));
+  savePrefs(); sortCals(); fillCalSelect($('evCal').value);
+}
+function bindCalGrip(grip, row, box) {
+  grip.addEventListener('click', (e) => { e.preventDefault(); e.stopPropagation(); });
+  grip.addEventListener('keydown', (e) => {
+    const up = e.key === 'ArrowUp', dn = e.key === 'ArrowDown'; if (!up && !dn) return;
+    e.preventDefault();
+    const o = up ? row.previousElementSibling : row.nextElementSibling; if (!o) return;
+    if (up) o.before(row); else o.after(row);
+    grip.focus(); saveCalOrder(box);
+  });
+  grip.addEventListener('pointerdown', (e) => {
+    if (e.button) return;
+    e.preventDefault(); e.stopPropagation(); grip.focus();
+    row.classList.add('caldrag');
+    const pid = e.pointerId;
+    const move = (m) => {
+      if (m.pointerId !== pid) return;
+      m.preventDefault();
+      const others = [...box.querySelectorAll('.calrow')].filter((r) => r !== row);
+      const next = others.find((r) => { const b = r.getBoundingClientRect(); return m.clientY < b.top + b.height / 2; });
+      if (next) { if (row.nextElementSibling !== next) next.before(row); }
+      else if (box.lastElementChild !== row) box.append(row);
+    };
+    const end = (u) => {
+      if (u.pointerId !== pid) return;
+      window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', end); window.removeEventListener('pointercancel', end);
+      row.classList.remove('caldrag'); saveCalOrder(box);
+    };
+    window.addEventListener('pointermove', move); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
+  });
+}
+
 function renderCalList() {
   const box = $('calList');
   if (!S.cals.length) {
@@ -485,6 +522,7 @@ function renderCalList() {
   box.innerHTML = S.cals.map((c) => {
     const on = !P.hidden.includes(c.id);
     return `<div class="calrow" data-cal="${esc(c.id)}">`
+      + `<button type="button" class="calgrip" title="끌어서 순서 바꾸기" aria-label="${esc(c.name)} 순서 바꾸기 (위·아래 화살표)">≡</button>`
       + `<input type="checkbox" ${on ? 'checked' : ''}>`
       + `<span class="dot" style="background:${c.color}"></span>`
       + `<span class="calname">${esc(c.name)}</span>`
@@ -503,6 +541,7 @@ function renderCalList() {
       e.stopPropagation();
       editCalRow(row, id);
     });
+    bindCalGrip(row.querySelector('.calgrip'), row, box);
   });
 }
 

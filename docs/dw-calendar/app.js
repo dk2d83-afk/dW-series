@@ -1,5 +1,5 @@
 /* =========================================================================
- * dW_Calendar 웹 v1.0.56 — 제작자 도희아빠
+ * dW_Calendar 웹 v1.0.57 — 제작자 도희아빠
  * 구글 캘린더 · 할 일(Tasks) 연동 / 음력 · 공휴일 · 날씨 / 테마
  * core: 설정 · 상태 · 인증 · API · 화면 전환
  * ========================================================================= */
@@ -17,7 +17,7 @@ const SCOPES = [
   'https://www.googleapis.com/auth/drive.file',      // v1.0.16: 앱과 같은 메모 고정·색 파일
   'https://www.googleapis.com/auth/userinfo.email',
 ].join(' ');
-const VERSION = '1.0.56';
+const VERSION = '1.0.57';
 const API = 'https://www.googleapis.com';
 
 const EVENT_COLORS = {
@@ -39,6 +39,7 @@ const sess = {
 };
 
 const P = {
+  calOrder: store.get('calOrder', []),     // v1.0.57: 캘린더 목록 순서 (캘린더 id 차례)
   theme: store.get('theme', 'light'),
   font: store.get('font', 'jua'),
   lunar: store.get('lunar', true),
@@ -64,7 +65,7 @@ function applyBarStyle() {
 try { applyBarStyle(); } catch (e) {}
 
 function savePrefs() {
-  for (const k of ['theme', 'font', 'lunar', 'kr', 'jp', 'place', 'hidden', 'aliases', 'colors', 'doneColors', 'taskOrder', 'barStyle', 'refreshMin']) {
+  for (const k of ['theme', 'font', 'lunar', 'kr', 'jp', 'place', 'hidden', 'aliases', 'colors', 'doneColors', 'taskOrder', 'calOrder', 'barStyle', 'refreshMin']) {
     store.set(k, P[k]);
   }
 }
@@ -358,6 +359,7 @@ async function loadCalendars() {
     primary: !!c.primary,
     writable: c.accessRole === 'writer' || c.accessRole === 'owner',
   }));
+  sortCals();
   if (!S.cals.length) S.cals = [{ id: 'primary', name: '내 캘린더', color: '#2f6bff', primary: true, writable: true }];
   // v1.0.33: 캘린더마다 정해 둔 라벨(이름·색) — 안드로이드 앱과 같은 색 목록 (구글 REST labelProperties)
   await Promise.all(S.cals.map(async (c) => {
@@ -372,6 +374,11 @@ async function loadCalendars() {
   renderCalList(); fillCalSelect();
 }
 
+/** v1.0.57: 정해 둔 차례대로 — 처음 보는 캘린더는 맨 아래 */
+function sortCals() {
+  const at = (c) => { const i = P.calOrder.indexOf(c.id); return i < 0 ? 1e6 : i; };
+  S.cals = S.cals.map((c, i) => [c, i]).sort((a, b) => at(a[0]) - at(b[0]) || a[1] - b[1]).map((x) => x[0]);
+}
 function visibleCals() { return S.cals.filter((c) => !P.hidden.includes(c.id)); }
 /* v1.0.28: 구글 캘린더 기본색(밝은 파스텔)을 구글이 실제 일정 칸에 칠하는 짙은 짝 색으로 (안드로이드 GColor 와 같은 표) */
 const CAL_LIGHT = ['#ac725e', '#d06b64', '#f83a22', '#fa573c', '#ff7537', '#ffad46', '#42d692', '#16a765', '#7bd148', '#b3dc6c', '#fbe983', '#fad165',
