@@ -1,13 +1,13 @@
 {
-  "apkFileId": "165BEcLANvGcXlN-knXyTcPBguJo2V3lJ",
-  "apkName": "dW_Eartube_v1.1.218.apk",
+  "apkFileId": "1DtT2Z4l0-AJ-fIKRdYTE-VVZ-bq9TqIJ",
+  "apkName": "dW_Eartube_v1.1.219.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=165BEcLANvGcXlN-knXyTcPBguJo2V3lJ&export=download&confirm=t",
-  "md5": "57615608053a3c67f96425790e0fc69a",
-  "notes": "다운로드 뒤 쇼츠 소리와 끌어내려 닫기가 멈추던 문제 보완",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1DtT2Z4l0-AJ-fIKRdYTE-VVZ-bq9TqIJ&export=download&confirm=t",
+  "md5": "15cf30f62f33c347dd7a9e1dc0c45b1a",
+  "notes": "재생목록 동기화를 앱을 켜 둔 동안 30초마다 확인",
   "size": 773528,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=165BEcLANvGcXlN-knXyTcPBguJo2V3lJ&export=download&confirm=t",
-  "versionCode": 229,
-  "versionName": "1.1.218"
+  "url": "https://drive.usercontent.google.com/download?id=1DtT2Z4l0-AJ-fIKRdYTE-VVZ-bq9TqIJ&export=download&confirm=t",
+  "versionCode": 230,
+  "versionName": "1.1.219"
 }
