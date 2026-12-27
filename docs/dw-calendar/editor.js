@@ -42,10 +42,10 @@ function setupEditorExtras() {
   const scope = document.createElement('div');
   scope.id = 'evScopeBox';
   scope.className = 'scopeBox';
-  scope.innerHTML = '<div class="scopeNote">🔁 반복 일정입니다. 어디에 적용할까요?</div>'
+  scope.innerHTML = '<div class="scopeNote">🔁 저장 범위 — [저장]할 때 어디에 적용할까요?</div>'
     + '<label class="check"><input type="radio" name="evScope" value="one" checked> 이 회차만</label>'
     + '<label class="check"><input type="radio" name="evScope" value="all"> 모든 반복 일정</label>'
-    + '<button type="button" id="evUnrepeat" class="pill small">반복 풀기</button>';
+    + '<div class="scopeOff"><span>반복을 그만두려면</span><button type="button" id="evUnrepeat" class="pill small">반복 풀기</button></div>';
   rep.closest('.field').before(scope);
   scope.querySelectorAll('input[name="evScope"]').forEach((r) => r.addEventListener('change', () => {
     ED.scope = r.value; syncRepeatEnabled();
@@ -297,20 +297,24 @@ async function saveLunar(calId, body, ev, sd, ed) {
 }
 function setSaveText(t) { $('evSave').textContent = t; }
 
-/** 반복 풀기: 지금 보고 있는 이 회차만 남고 나머지 반복은 지워진다 */
+/** 반복 풀기 (v1.0.56): 이 일정만 빼기 / 이후 반복 지우기 — 지난 일정은 언제나 그대로 */
 async function unrepeatEditing() {
   const ev = S.editing;
-  if (!ev || !ev.recurring) return;
-  if (!(await confirmBox('반복 풀기', '반복을 풀까요?\n지금 보고 있는 이 회차만 남고 나머지 반복은 지워집니다.', '반복 풀기'))) return;
+  if (!ev || !ev.recurring || ev.detaching) return;
+  if (typeof ED2 !== 'undefined' && ED2.snap && snapState() !== ED2.snap) { showEvErr('고친 내용이 있습니다. 먼저 저장한 뒤 반복을 풀어 주세요'); return; }
+  const how = await askChoice('반복 풀기', [['one', '이 일정만 빼기'], ['future', '이후 반복 지우기']],
+    '반복을 어떻게 풀까요?\n\n· 이 일정만 빼기 — 다른 날짜의 반복은 그대로 둡니다\n· 이후 반복 지우기 — 이 일정과 지난 일정은 남깁니다');
+  if (!how) return;
+  ev.detaching = true;
   try {
-    const masterId = ev.raw.recurringEventId || ev.id;
-    await api(evUrl(ev.calId, masterId), { method: 'PATCH', body: { recurrence: [], start: ev.raw.start, end: ev.raw.end } });
-    toast('반복을 풀었습니다');
+    const made = await detachSeries(ev, null, how === 'one');
+    if (P.doneColors[ev.id] !== undefined) { P.doneColors[made.id] = P.doneColors[ev.id]; savePrefs(); }
+    toast(how === 'one' ? '이 일정만 반복에서 뺐습니다' : '이후 반복을 지웠습니다');
     closeEventEditor();
     await loadEvents();
   } catch (err) {
     if (err instanceof AuthError) needLogin(); else showEvErr('바꾸지 못했습니다: ' + err.message);
-  }
+  } finally { ev.detaching = false; }
 }
 
 /* ---------- 삭제 (반복이면 범위를 묻는다) ---------- */
@@ -376,7 +380,7 @@ async function deleteEvent(ev) {
 
 /** v1.0.55 반복 해제: 이 회차를 반복 없는 단일 일정으로 만들고, 이후 반복은 지운다 (지난 회차는 그대로)
  *  단일 일정을 먼저 만들고 반복을 자른다 — 자르기가 실패하면 만든 것을 지워 원래대로 둔다 */
-async function detachSeries(ev, change) {
+async function detachSeries(ev, change, onlyThis) {
   const raw = ev.raw || {};
   const masterId = raw.recurringEventId || ev.id;
   const body = {};
@@ -388,6 +392,7 @@ async function detachSeries(ev, change) {
   const base = `/calendar/v3/calendars/${encodeURIComponent(ev.calId)}/events`;
   const made = await api(base + (body.conferenceData ? '?conferenceDataVersion=1' : ''), { method: 'POST', body });
   try {
+    if (onlyThis) { await api(evUrl(ev.calId, ev.id), { method: 'DELETE' }); return made; }   // 이 회차만 빼고 반복은 그대로
     const o = raw.originalStartTime;      // 옮긴 회차라도 원래 자리에서 자른다
     const at = o ? new Date(o.date ? o.date + 'T00:00:00' : o.dateTime) : ev.start;
     await cutFuture(Object.assign({}, ev, { start: at }), masterId);
