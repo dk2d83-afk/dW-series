@@ -1,14 +1,14 @@
 {
   "app": "dW_Mirror",
-  "versionCode": 52,
-  "versionName": "1.1.27",
+  "versionCode": 53,
+  "versionName": "1.1.28",
   "apkFileId": "",
-  "apkName": "dW_Mirror_v1.1.27.apk",
-  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.27.apk",
-  "md5": "d8d0538e4920f9a684a22711ef8e2483",
-  "size": 325873,
-  "notes": "화면 공유 중 발열·배터리 사용 줄임 · 같은 와이파이 연결 보안 강화",
+  "apkName": "dW_Mirror_v1.1.28.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.28.apk",
+  "md5": "e546e3390ee935cb9673814778226460",
+  "size": 342257,
+  "notes": "원격 터치(접근성)가 꺼지면 바로 알려 주고 켜기",
   "pc": "dW_Mirror_v1.1.12.exe",
   "maker": "도희아빠",
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
