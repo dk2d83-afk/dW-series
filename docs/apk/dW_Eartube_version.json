@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1SSEn7ta6EN5ltnDW21Fpukaqb4De7M-X",
-  "apkName": "dW_Eartube_v1.1.229.apk",
+  "apkFileId": "19e1f9mWMC1jWdLauxXwABBMB17i35HMJ",
+  "apkName": "dW_Eartube_v1.1.230.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1SSEn7ta6EN5ltnDW21Fpukaqb4De7M-X&export=download&confirm=t",
-  "md5": "c2e6e6d7a928abaeb6f20f48b4a71130",
-  "notes": "재생목록 창 위쪽 여백 넓게",
-  "size": 741205,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=19e1f9mWMC1jWdLauxXwABBMB17i35HMJ&export=download&confirm=t",
+  "md5": "eff07f5867281c9711aa9998179b7422",
+  "notes": "코드 최적화·잠재 오류 수정·미사용 코드·리소스 정리",
+  "size": 741105,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1SSEn7ta6EN5ltnDW21Fpukaqb4De7M-X&export=download&confirm=t",
-  "versionCode": 240,
-  "versionName": "1.1.229"
+  "url": "https://drive.usercontent.google.com/download?id=19e1f9mWMC1jWdLauxXwABBMB17i35HMJ&export=download&confirm=t",
+  "versionCode": 241,
+  "versionName": "1.1.230"
 }
