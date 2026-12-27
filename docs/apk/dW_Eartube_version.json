@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1K1DiZpWXydobmBAUJHhU3cPN5PYuxHHd",
-  "apkName": "dW_Eartube_v1.1.222.apk",
+  "apkFileId": "1fBTrnAhyLq4y-ThZJvnRXe7sDZ4ECG9X",
+  "apkName": "dW_Eartube_v1.1.223.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1K1DiZpWXydobmBAUJHhU3cPN5PYuxHHd&export=download&confirm=t",
-  "md5": "efabdfbfa62fd28ae52acfb358792eab",
-  "notes": "재생목록 창에 하단 재생 바 버튼 추가 · 하단 바 접기(▾)와 녹색 ▲ 버튼 삭제",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1fBTrnAhyLq4y-ThZJvnRXe7sDZ4ECG9X&export=download&confirm=t",
+  "md5": "eff151a8201c5c171adf593abd85d43e",
+  "notes": "재생목록 버튼을 누르면 바로 동기화 · 다른 기기에서 바꾼 곡이 열린 창에도 반영",
   "size": 777773,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1K1DiZpWXydobmBAUJHhU3cPN5PYuxHHd&export=download&confirm=t",
-  "versionCode": 233,
-  "versionName": "1.1.222"
+  "url": "https://drive.usercontent.google.com/download?id=1fBTrnAhyLq4y-ThZJvnRXe7sDZ4ECG9X&export=download&confirm=t",
+  "versionCode": 234,
+  "versionName": "1.1.223"
 }
