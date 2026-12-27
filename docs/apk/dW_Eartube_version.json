@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1XH_p8oB4bq_Q8v7rgNCE7ApDdGhsrKnU",
-  "apkName": "dW_Eartube_v1.1.221.apk",
+  "apkFileId": "1K1DiZpWXydobmBAUJHhU3cPN5PYuxHHd",
+  "apkName": "dW_Eartube_v1.1.222.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1XH_p8oB4bq_Q8v7rgNCE7ApDdGhsrKnU&export=download&confirm=t",
-  "md5": "a8849163e131e6eba814f95f1fe6b4b3",
-  "notes": "상단 버튼 세 개가 같이 나왔다 사라지게 · 설정에 '상단 버튼 항상 표시'",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1K1DiZpWXydobmBAUJHhU3cPN5PYuxHHd&export=download&confirm=t",
+  "md5": "efabdfbfa62fd28ae52acfb358792eab",
+  "notes": "재생목록 창에 하단 재생 바 버튼 추가 · 하단 바 접기(▾)와 녹색 ▲ 버튼 삭제",
   "size": 777773,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1XH_p8oB4bq_Q8v7rgNCE7ApDdGhsrKnU&export=download&confirm=t",
-  "versionCode": 232,
-  "versionName": "1.1.221"
+  "url": "https://drive.usercontent.google.com/download?id=1K1DiZpWXydobmBAUJHhU3cPN5PYuxHHd&export=download&confirm=t",
+  "versionCode": 233,
+  "versionName": "1.1.222"
 }
