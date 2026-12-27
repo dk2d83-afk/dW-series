@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 113,
-  "versionName": "1.0.112",
-  "apkName": "dW_Files_v1.0.112.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.112.apk",
-  "md5": "706dc5a57c804416a0817ba7a4b4fefa",
-  "sha256": "efdcecedb19939cd39a89f2087dfad2da3c46925cfd2ced2f482945a8d05bf0b",
+  "versionCode": 114,
+  "versionName": "1.0.113",
+  "apkName": "dW_Files_v1.0.113.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.113.apk",
+  "md5": "64bf76dd4c7aa9338647ccceaaef0cfd",
+  "sha256": "7e08bcdc04c1648e1aa6221d18bb3b6d7a6cb17d37b2af266d4fd433fc3c19ff",
   "size": 1055443,
-  "notes": "FTP 서버 접속 암호를 기본으로 끔 — 「네트워크에서 액세스」에서 켤 수 있음",
+  "notes": "클리너에서 안전으로 올린 항목을 누르면 전부 체크된 채로 열림",
   "maker": "도희아빠",
   "updated": "2026-12-27"
 }
