@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 29,
-  "versionName": "1.0.28",
-  "apkName": "dW_Seek_v1.0.28.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.28.apk",
-  "md5": "24ba4df5527daa05baad5188a593acab",
-  "sha256": "45e6a5f9a6ef7c7711a1f2237c6124a2c1ea1a88999886bba601e3d42ebbe6a8",
-  "size": 1246543,
-  "notes": "띠가 뜨면 화면에 그려서 구글에서 찾기\n검색할 때 하단 띠가 내려가던 문제 수정",
+  "versionCode": 30,
+  "versionName": "1.0.29",
+  "apkName": "dW_Seek_v1.0.29.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.29.apk",
+  "md5": "b89a2b828024255488672c87456d88aa",
+  "sha256": "d508ac689435099fe1d40dad0d6cc282ac182fc6fac95ea04bf0419184599c48",
+  "size": 1586208,
+  "notes": "화면 번역이 더 빨라짐\n번역 중에 앱이 꺼질 수 있던 문제 수정\n마이크·알림 접근 권한 삭제",
   "maker": "도희아빠",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
