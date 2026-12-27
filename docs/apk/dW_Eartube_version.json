@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1RvZNh3mOsl2ppGumZGX8MTXtyvMiv0KN",
-  "apkName": "dW_Eartube_v1.1.233.apk",
+  "apkFileId": "1rSYGuWiJN7q5YE77Ac1vhEiik-HMcV99",
+  "apkName": "dW_Eartube_v1.1.234.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1RvZNh3mOsl2ppGumZGX8MTXtyvMiv0KN&export=download&confirm=t",
-  "md5": "e97a9cdb4d00b3416dc39e7ad5108080",
-  "notes": "대기열 저장·불러오기 창에 '재생목록 동기화' 메뉴 추가",
-  "size": 741105,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1rSYGuWiJN7q5YE77Ac1vhEiik-HMcV99&export=download&confirm=t",
+  "md5": "7ace92439bb7968f466ac5f631ab5953",
+  "notes": "하단 재생 띠 버튼 4개 세트 꾹 눌러 자유 이동 · 버튼 간격 범위 확대",
+  "size": 745201,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1RvZNh3mOsl2ppGumZGX8MTXtyvMiv0KN&export=download&confirm=t",
-  "versionCode": 244,
-  "versionName": "1.1.233"
+  "url": "https://drive.usercontent.google.com/download?id=1rSYGuWiJN7q5YE77Ac1vhEiik-HMcV99&export=download&confirm=t",
+  "versionCode": 245,
+  "versionName": "1.1.234"
 }
