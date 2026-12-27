@@ -119,6 +119,8 @@ body[data-theme="light"] #bg{opacity:.9}
 .logo .w{color:#e3a92c}
 .bname{font-size:21px;opacity:.9}
 .ver{font-size:14px;color:var(--muted);background:var(--chip);border-radius:8px;padding:2px 8px}
+.verbtn{font-family:inherit;line-height:inherit;border:0;cursor:pointer}
+.verbtn:hover,.verbtn:focus-visible{color:var(--text)}
 .monthnav{display:flex;align-items:center;gap:2px;margin-left:auto;margin-right:auto}
 .mtitle{
   font:inherit;font-size:17px;background:transparent;border:0;color:var(--text);
