@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 111,
-  "versionName": "1.0.110",
-  "apkName": "dW_Files_v1.0.110.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.110.apk",
-  "md5": "a770a1b5789e8615f7ec2af7f5d0917a",
-  "sha256": "83f688107e07326517d162d1f7e5b5bef193d99ecc2ed22c59b3b96b295603d0",
-  "size": 1067707,
-  "notes": "사진 보기 [더 보기]에 내려받기·복사·이동·이름 변경 추가",
+  "versionCode": 112,
+  "versionName": "1.0.111",
+  "apkName": "dW_Files_v1.0.111.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.111.apk",
+  "md5": "eb8a78cf73db9878b8fdeb5142662956",
+  "sha256": "33acd48ff2e5baaeec0d4b359f538dd57786e1ba5f8b93ea2a2a3dc913d0c6b4",
+  "size": 1055419,
+  "notes": "폴더 열기 접속 허용 확인·FTP 서버 6자리 암호 추가 · 큰 폴더·사진·소설 여는 속도 개선",
   "maker": "도희아빠",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
