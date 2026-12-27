@@ -260,10 +260,36 @@ function renderSheet() {
   if (typeof attachSheetDrag === 'function') attachSheetDrag();
 }
 
+/** v1.0.55: 이 회차를 완료로 남기고 반복은 해제 */
+async function finishAndDetach(ev) {
+  if (S.editing === ev && typeof ED2 !== 'undefined' && ED2.snap && snapState() !== ED2.snap) {
+    toast('고친 내용이 있습니다. 먼저 저장한 뒤 완료해 주세요'); return false;
+  }
+  if (ev.detaching) return false;
+  ev.detaching = true;
+  try {
+    const made = await detachSeries(ev, { colorId: GRAY_ID });
+    P.doneColors[made.id] = ev.labelId ? 'L:' + ev.labelId : (ev.colorId || '');
+    savePrefs();
+    toast('완료로 표시하고 반복을 해제했습니다');
+    loadEvents().catch(() => {});
+    return 'detached';
+  } catch (err) {
+    if (err instanceof AuthError) needLogin(); else toast('반복 해제 실패: ' + err.message);
+    return false;
+  } finally { ev.detaching = false; }
+}
+
 async function toggleDone(ev) {
   const cal = calById(ev.calId);
   if (cal && !cal.writable) { toast('읽기 전용 캘린더입니다'); return; }
   const next = !ev.done;
+  if (next && ev.recurring) {            // v1.0.55: 반복 일정을 완료하면 반복을 풀지 먼저 묻는다
+    const how = await askChoice('반복 일정 완료', [['off', '반복 해제'], ['one', '이번만 완료']],
+      `'${ev.title}'\n반복 일정입니다. 반복을 해제할까요?\n\n· 반복 해제 — 이 일정만 완료로 남기고 이후 반복은 지웁니다 (지난 일정은 그대로)\n· 이번만 완료 — 반복은 그대로 둡니다`);
+    if (!how) return false;
+    if (how === 'off') return finishAndDetach(ev);
+  }
   const body = {};
   if (next) {
     P.doneColors[ev.id] = ev.labelId ? 'L:' + ev.labelId : (ev.colorId || '');

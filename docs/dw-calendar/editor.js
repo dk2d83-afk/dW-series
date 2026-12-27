@@ -123,6 +123,7 @@ async function toggleDoneInEditor() {
   b.disabled = true;
   let ok = false;
   try { ok = await toggleDone(ev); } finally { b.disabled = false; }
+  if (ok === 'detached') { if (S.editing === ev) { if (typeof ED2 !== 'undefined') ED2.force = true; closeEventEditor(); } return; }
   if (S.editing !== ev || !ok) return;   // v1.0.50: 실패하면 '완료를 취소했습니다' 를 띄우지 않음
   const fresh = S.events.find((e) => e.id === ev.id && e.calId === ev.calId);
   if (fresh) { fresh.raw = fresh.raw || ev.raw; S.editing = fresh; }   // 구글이 돌려준 값으로 편집 창을 맞춤
@@ -331,13 +332,13 @@ function confirmBox(title, msg, okLabel, danger) {
   });
 }
 
-function askChoice(title, choices) {
+function askChoice(title, choices, msg) {
   return new Promise((done) => {
     const m = document.createElement('div');
     m.className = 'modal';
     m.style.zIndex = 99;
     m.innerHTML = `<div class="modalBox"><div class="modalHead"><strong>${esc(title)}</strong></div>`
-      + `<div class="modalBody choiceList">${choices.map(([v, t]) => `<button class="pill${v === 'all' ? ' danger' : ''}" data-v="${v}">${esc(t)}</button>`).join('')}`
+      + `<div class="modalBody choiceList">${msg ? `<div class="cfMsg">${esc(msg).replace(/\n/g, '<br>')}</div>` : ''}${choices.map(([v, t]) => `<button class="pill${v === 'all' ? ' danger' : ''}" data-v="${v}">${esc(t)}</button>`).join('')}`
       + `<button class="pill" data-v="">취소</button></div></div>`;
     document.body.appendChild(m);
     m.addEventListener('click', (x) => {
@@ -371,6 +372,30 @@ async function deleteEvent(ev) {
     else toast('삭제하지 못했습니다: ' + err.message);
     return false;
   }
+}
+
+/** v1.0.55 반복 해제: 이 회차를 반복 없는 단일 일정으로 만들고, 이후 반복은 지운다 (지난 회차는 그대로)
+ *  단일 일정을 먼저 만들고 반복을 자른다 — 자르기가 실패하면 만든 것을 지워 원래대로 둔다 */
+async function detachSeries(ev, change) {
+  const raw = ev.raw || {};
+  const masterId = raw.recurringEventId || ev.id;
+  const body = {};
+  ['summary', 'description', 'location', 'start', 'end', 'reminders', 'extendedProperties', 'attendees',
+    'conferenceData', 'visibility', 'transparency'].forEach((k) => { if (raw[k] !== undefined) body[k] = raw[k]; });
+  if (raw.eventLabelId) body.eventLabelId = raw.eventLabelId; else if (raw.colorId) body.colorId = raw.colorId;
+  Object.assign(body, change || {});
+  if (change && change.colorId) delete body.eventLabelId;
+  const base = `/calendar/v3/calendars/${encodeURIComponent(ev.calId)}/events`;
+  const made = await api(base + (body.conferenceData ? '?conferenceDataVersion=1' : ''), { method: 'POST', body });
+  try {
+    const o = raw.originalStartTime;      // 옮긴 회차라도 원래 자리에서 자른다
+    const at = o ? new Date(o.date ? o.date + 'T00:00:00' : o.dateTime) : ev.start;
+    await cutFuture(Object.assign({}, ev, { start: at }), masterId);
+  } catch (err) {
+    try { await api(evUrl(ev.calId, made.id), { method: 'DELETE' }); } catch (e2) {}
+    throw err;
+  }
+  return made;
 }
 
 /** 이 일정 및 향후: 반복 규칙을 이 회차 바로 앞에서 끝나게 자른다 */

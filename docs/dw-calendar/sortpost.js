@@ -2,7 +2,7 @@
  * dW_Calendar 웹 — 정렬 기준 · 미루기 (안드로이드 Calendar+ v1.0.98 과 맞춤, v1.0.15)
  *  · [⇅ 정렬] 같은 날 일정 차례: 1차 → 2차 → 3차 (완료 일정은 언제나 맨 아래)
  *  · [⏭ 미루기] 어제까지 미완료 → 오늘·내일·모레·글피·직접 선택,  금일 미완료 → 내일·모레·글피·직접 선택 (v1.0.53)
- *    (반복 회차 · 디데이 · 여러 날 · 읽기 전용 · 완료 일정은 빼 둠)
+ *    (디데이 · 여러 날 · 읽기 전용 · 완료 일정은 빼 둠)
  * 제작자 도희아빠
  * ========================================================================= */
 'use strict';
@@ -73,11 +73,13 @@ function openSortDialog() {
 
 /* ---------------- 미루기 ---------------- */
 function postponable(e) {
-  if (e.done || e.recurring) return false;
+  if (e.done) return false;
   if (typeof ddayInfo === 'function' && ddayInfo(e)) return false;
   const c = calById(e.calId); if (c && !c.writable) return false;
   return true;
 }
+const seriesKey = (e) => e.calId + '|' + ((e.raw && e.raw.recurringEventId) || e.id);
+const origStart = (e) => { const o = e.raw && e.raw.originalStartTime; return o ? +new Date(o.date ? o.date + 'T00:00:00' : o.dateTime) : +e.start; };
 const day0 = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
 
 async function collectPostpone() {
@@ -98,6 +100,11 @@ async function collectPostpone() {
     else if (s0 < today && e0 >= today && !e.done) skipOver = true;           // 오늘까지 이어지는 여러 날
     else if (+s0 === +today && !e.done) skipToday = true;                       // 내일로 넘어가는 여러 날
   }
+  // v1.0.55: 지난 반복 일정은 반복마다 가장 최근 회차 하나만 (매일 반복이 수십 개 몰려 옮겨지지 않게)
+  const seen = store.get('ppSeries', {}), last = {};
+  overdue.forEach((e) => { if (e.recurring) { const k = seriesKey(e); if (!last[k] || origStart(e) > origStart(last[k])) last[k] = e; } });
+  const keep = overdue.filter((e) => !e.recurring || (last[seriesKey(e)] === e && !(origStart(e) <= (seen[seriesKey(e)] || 0))));
+  overdue.length = 0; overdue.push(...keep);
   overdue.sort((a, b) => a.start - b.start); todayList.sort(timeCmp);
   return { overdue, todayList, skipOver, skipToday };
 }
@@ -126,9 +133,9 @@ function showPostponeList(kind, r) {
     `<div class="xHint">${kind === 'over' ? `지난 미완료 일정 ${list.length}개 — 미룰 날짜를 골라 주세요` : `금일 미완료 일정 ${list.length}개 — 미룰 날짜를 골라 주세요`}</div>`
     + '<div class="ppAll"><button class="pill" data-all="1">전체 선택</button><button class="pill" data-all="0">전체 해제</button></div>'
     + '<div class="ppList">' + list.map((e, i) => `<label class="ppRow"><input type="checkbox" data-i="${i}" checked>`
-      + `<span class="sevColor" style="background:${e.baseColor}"></span><span class="xMain"><b>${esc(e.title)}</b>`
+      + `<span class="sevColor" style="background:${e.baseColor}"></span><span class="xMain"><b>${e.recurring ? '🔁 ' : ''}${esc(e.title)}</b>`
       + `<small>${e.start.getMonth() + 1}.${e.start.getDate()} ${e.allDay ? '종일' : hhmm(e.start)} · ${esc(e.calName)}</small></span></label>`).join('') + '</div>'
-    + (skip ? `<div class="xHint">${kind === 'over' ? '반복 일정·디데이 일정·오늘까지 이어지는 일정은 빼 두었습니다' : '반복 일정·디데이 일정·여러 날 일정은 빼 두었습니다'}</div>` : '')
+    + (skip ? `<div class="xHint">${kind === 'over' ? '디데이 일정·오늘까지 이어지는 일정은 빼 두었습니다' : '디데이 일정·여러 날 일정은 빼 두었습니다'}</div>` : '')
     + '<div class="xHint ppCount"></div>'
     + '<div class="ppBtns ppDays">' + days.map(([to, nm]) => `<button class="pill accent" data-to="${to}">${nm}</button>`).join('') + '</div>'
     + '<button class="ppDirect" type="button"><span class="ppDirectMain">📅 직접 선택</span><small>날짜를 눌러 고르기</small><span class="ppDirectArrow">›</span></button>'
@@ -159,6 +166,14 @@ function showPostponeList(kind, r) {
   dateIn.addEventListener('change', label);
   async function move(target, where, btn) {
     const items = picked(); if (!items.length) { toast('옮길 일정을 고르지 않았습니다'); return; }
+    const reps = items.filter((e) => e.recurring);
+    let off = false;
+    if (reps.length) {                     // v1.0.55: 반복 일정이 있으면 한 번만 묻고 모두 함께 옮긴다
+      const how = await askChoice('반복 일정 미루기', [['off', '반복 해제하고 옮기기'], ['one', '이번만 옮기기']],
+        `고른 일정에 반복 일정이 ${reps.length}개 있습니다. 반복을 해제할까요?\n\n· 반복 해제 — 이 일정만 옮기고 이후 반복은 지웁니다 (지난 일정은 그대로)\n· 이번만 옮기기 — 반복은 그대로 둡니다`);
+      if (!how) return;
+      off = how === 'off';
+    }
     m.querySelectorAll('button').forEach((x) => { x.disabled = true; }); btn.textContent = '옮기는 중…';
     let ok = 0, fail = 0;
     for (const e of items) {
@@ -173,7 +188,9 @@ function showPostponeList(kind, r) {
           body.start = { dateTime: addDays(e.start, n).toISOString(), timeZone: tz };
           body.end = { dateTime: addDays(e.end, n).toISOString(), timeZone: (raw.end && raw.end.timeZone) || tz };
         }
-        await api(`/calendar/v3/calendars/${encodeURIComponent(e.calId)}/events/${encodeURIComponent(e.id)}`, { method: 'PATCH', body });
+        if (off && e.recurring) await detachSeries(e, body);
+        else await api(`/calendar/v3/calendars/${encodeURIComponent(e.calId)}/events/${encodeURIComponent(e.id)}`, { method: 'PATCH', body });
+        if (e.recurring) { const sm = store.get('ppSeries', {}); sm[seriesKey(e)] = Math.max(sm[seriesKey(e)] || 0, origStart(e)); store.set('ppSeries', sm); }
         ok++;
       } catch (err) { if (err instanceof AuthError) { closeXModal(); needLogin(); return; } fail++; }
     }
