@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1tJx8Ok8v5m4Qi6IEddEhVlQc2renUQQI",
-  "apkName": "dW_Eartube_v1.1.227.apk",
+  "apkFileId": "12uCuTwLCULEAvtfA6OKkXd6UCpI9k3e_",
+  "apkName": "dW_Eartube_v1.1.228.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1tJx8Ok8v5m4Qi6IEddEhVlQc2renUQQI&export=download&confirm=t",
-  "md5": "b9ef602a4fa8391defbdb8adfefa5dd6",
-  "notes": "반복 버튼을 누르면 네 가지 모드를 가운데에 표시(눌러서 선택) · 재생목록 안내 글씨 크게",
-  "size": 786261,
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=12uCuTwLCULEAvtfA6OKkXd6UCpI9k3e_&export=download&confirm=t",
+  "md5": "ecf5760efe2ba101950a405cab53fa24",
+  "notes": "반복 버튼을 누르면 목록에서 고르기 · 재생목록·동기화 최적화",
+  "size": 741205,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1tJx8Ok8v5m4Qi6IEddEhVlQc2renUQQI&export=download&confirm=t",
-  "versionCode": 238,
-  "versionName": "1.1.227"
+  "url": "https://drive.usercontent.google.com/download?id=12uCuTwLCULEAvtfA6OKkXd6UCpI9k3e_&export=download&confirm=t",
+  "versionCode": 239,
+  "versionName": "1.1.228"
 }
