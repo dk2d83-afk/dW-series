@@ -1,14 +1,14 @@
 {
   "app": "dW_Mirror",
-  "versionCode": 51,
-  "versionName": "1.1.26",
+  "versionCode": 52,
+  "versionName": "1.1.27",
   "apkFileId": "",
-  "apkName": "dW_Mirror_v1.1.26.apk",
-  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.26.apk",
-  "md5": "daabf12144f0b2519fe877f8faeb6d92",
-  "size": 329993,
-  "notes": "터치가 취소될 때 버튼·목록을 대신 눌러 주는 기능 보강",
+  "apkName": "dW_Mirror_v1.1.27.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.27.apk",
+  "md5": "d8d0538e4920f9a684a22711ef8e2483",
+  "size": 325873,
+  "notes": "화면 공유 중 발열·배터리 사용 줄임 · 같은 와이파이 연결 보안 강화",
   "pc": "dW_Mirror_v1.1.11.exe",
   "maker": "도희아빠",
-  "updated": "2026-12-26"
+  "updated": "2026-12-27"
 }
