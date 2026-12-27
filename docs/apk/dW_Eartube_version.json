@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1TOOBoCW-7upyoV1zpWYaoJ_CbJeKSOPB",
-  "apkName": "dW_Eartube_v1.1.226.apk",
+  "apkFileId": "1tJx8Ok8v5m4Qi6IEddEhVlQc2renUQQI",
+  "apkName": "dW_Eartube_v1.1.227.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TOOBoCW-7upyoV1zpWYaoJ_CbJeKSOPB&export=download&confirm=t",
-  "md5": "de177a7941931c708dbf457bc0c40ab8",
-  "notes": "목록 이름을 누르면 동기화 시간 10초·30초·1분 · 안내 글씨 가운데 크게 · 재생목록 아이콘 변경",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1tJx8Ok8v5m4Qi6IEddEhVlQc2renUQQI&export=download&confirm=t",
+  "md5": "b9ef602a4fa8391defbdb8adfefa5dd6",
+  "notes": "반복 버튼을 누르면 네 가지 모드를 가운데에 표시(눌러서 선택) · 재생목록 안내 글씨 크게",
   "size": 786261,
   "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=1TOOBoCW-7upyoV1zpWYaoJ_CbJeKSOPB&export=download&confirm=t",
-  "versionCode": 237,
-  "versionName": "1.1.226"
+  "url": "https://drive.usercontent.google.com/download?id=1tJx8Ok8v5m4Qi6IEddEhVlQc2renUQQI&export=download&confirm=t",
+  "versionCode": 238,
+  "versionName": "1.1.227"
 }
