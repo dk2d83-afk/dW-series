@@ -1,13 +1,13 @@
 {
-  "apkFileId": "1TRcGHH_atZNikcCS6Uq6hgMRaXBQdlLd",
-  "apkName": "dW_Eartube_v1.1.236.apk",
+  "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
+  "apkName": "dW_Eartube_v1.1.237.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TRcGHH_atZNikcCS6Uq6hgMRaXBQdlLd&export=download&confirm=t",
-  "md5": "9f3ba53dd855d03f68e0a862399b2d68",
-  "notes": "전체화면 아래로 끌어내리기 제스처 최적화",
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
+  "md5": "194c38e4886099f39de0f40aea178c2e",
+  "notes": "댓글창 상단 버튼 크기 설정 추가 및 아래 정렬 줄 자동 밀림",
   "size": 745201,
   "updated": "2026-12-29",
-  "url": "https://drive.usercontent.google.com/download?id=1TRcGHH_atZNikcCS6Uq6hgMRaXBQdlLd&export=download&confirm=t",
-  "versionCode": 247,
-  "versionName": "1.1.236"
+  "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
+  "versionCode": 248,
+  "versionName": "1.1.237"
 }
