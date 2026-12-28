@@ -1,13 +1,13 @@
 {
-  "apkFileId": "16MYOSHWShjs4IJ7dk_LapB2AST9Q_KCT",
-  "apkName": "dW_Eartube_v1.1.235.apk",
+  "apkFileId": "1TRcGHH_atZNikcCS6Uq6hgMRaXBQdlLd",
+  "apkName": "dW_Eartube_v1.1.236.apk",
   "app": "dW_Eartube",
-  "downloadUrl": "https://drive.usercontent.google.com/download?id=16MYOSHWShjs4IJ7dk_LapB2AST9Q_KCT&export=download&confirm=t",
-  "md5": "88335ce0bf4ffe488e66b15fe4a7efdf",
-  "notes": "하단 재생 띠 버튼 세트를 띠 안에서만 이동 · 재생목록·화면 전환 체감 속도 개선",
-  "size": 741105,
-  "updated": "2026-12-27",
-  "url": "https://drive.usercontent.google.com/download?id=16MYOSHWShjs4IJ7dk_LapB2AST9Q_KCT&export=download&confirm=t",
-  "versionCode": 246,
-  "versionName": "1.1.235"
+  "downloadUrl": "https://drive.usercontent.google.com/download?id=1TRcGHH_atZNikcCS6Uq6hgMRaXBQdlLd&export=download&confirm=t",
+  "md5": "9f3ba53dd855d03f68e0a862399b2d68",
+  "notes": "전체화면 아래로 끌어내리기 제스처 최적화",
+  "size": 745201,
+  "updated": "2026-12-29",
+  "url": "https://drive.usercontent.google.com/download?id=1TRcGHH_atZNikcCS6Uq6hgMRaXBQdlLd&export=download&confirm=t",
+  "versionCode": 247,
+  "versionName": "1.1.236"
 }
