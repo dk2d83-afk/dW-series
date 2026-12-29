@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 114,
-  "versionName": "1.0.113",
-  "apkName": "dW_Files_v1.0.113.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.113.apk",
-  "md5": "64bf76dd4c7aa9338647ccceaaef0cfd",
-  "sha256": "7e08bcdc04c1648e1aa6221d18bb3b6d7a6cb17d37b2af266d4fd433fc3c19ff",
-  "size": 1055443,
-  "notes": "클리너에서 안전으로 올린 항목을 누르면 전부 체크된 채로 열림",
+  "versionCode": 115,
+  "versionName": "1.0.114",
+  "apkName": "dW_Files_v1.0.114.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.114.apk",
+  "md5": "6be336f20fb4ef07acdf0f04d79dcce5",
+  "sha256": "b94754773a5c6fab63a9f845bbd29678e4e0a52ff54fcb0523ba69c1913c18c2",
+  "size": 1059515,
+  "notes": "📄 일반 뷰어 모드 추가 — 편집 모드 모양 그대로 편집만 잠그고 읽기 (본문 한 번 탭으로 전체화면 읽기 · 뒤로 가기로 차례로 풀기)",
   "maker": "도희아빠",
-  "updated": "2026-12-27"
+  "updated": "2026-12-30"
 }
