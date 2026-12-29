@@ -1,0 +1,13 @@
+{
+  "app": "dW_Browser",
+  "versionCode": 65,
+  "versionName": "1.3.50",
+  "apkName": "dW_Browser_v1.3.50.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Browser_v1.3.50.apk",
+  "md5": "bd5e0fc4bd0ca7c64467bafdbe236b7a",
+  "sha256": "167276bd586d8a6a613f081ecbf24ee491c71fed3c844426c43806fa5d47e062",
+  "size": 456249,
+  "notes": "위아래 바를 감추는 전체화면 모드 추가 (⋮ 메뉴·하단 줄·주소줄에서 켜기 · 오른쪽 위 복귀 버튼·뒤로가기로 끝내기)",
+  "maker": "도희아빠",
+  "updated": "2026-12-30"
+}
