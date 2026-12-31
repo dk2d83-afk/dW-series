@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 32,
-  "versionName": "1.0.31",
-  "apkName": "dW_Seek_v1.0.31.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.31.apk",
-  "md5": "2f26142d08f2d9649a9d6ecd389c2912",
-  "sha256": "8eb46552b101b0e2d25c01a79ce205fe9c0a9ed7c802d32e9ac923831f98b759",
+  "versionCode": 33,
+  "versionName": "1.0.32",
+  "apkName": "dW_Seek_v1.0.32.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.32.apk",
+  "md5": "90d1d5ea7f258207ec61c1b68c1db006",
+  "sha256": "5164c569e3934adc00d9e2690448882dc669a2b41d39b50abce3ce2b8ef6eff1",
   "size": 1148746,
-  "notes": "하단 띠에 [캡처] 버튼 — 찍은 화면을 펜·형광펜·모자이크·텍스트·자르기로 편집해 공유·저장\n되돌리기/다시 실행, 편집기를 닫으면 하단 띠로 복귀",
+  "notes": "캡처 편집기가 마지막 도구·색·굵기를 기억 · 도구 4개 균등 버튼 · 편집 화면을 전체 화면으로 넓혀 더 크게",
   "maker": "도희아빠",
   "updated": "2026-12-31"
 }
