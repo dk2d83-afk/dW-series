@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 35,
-  "versionName": "1.0.34",
-  "apkName": "dW_Seek_v1.0.34.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.34.apk",
-  "md5": "12e93097a5faccda197b15262e3f8009",
-  "sha256": "f94eb44f1fb3537562fdebb7d69ba828afb9f3ac6867becf44c9c428d3c270bf",
+  "versionCode": 36,
+  "versionName": "1.0.35",
+  "apkName": "dW_Seek_v1.0.35.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.35.apk",
+  "md5": "3242a61f09b376046a31c1b317a750ab",
+  "sha256": "4995f638b85e0ee35582f8d90e3c232ee008e4b40828bcab0f38944533fedb9f",
   "size": 1119879,
-  "notes": "하단 띠 [검색] 글씨를 옆 버튼 글씨와 같은 크기로 줄이고, 번역 버튼 라벨을 '번역 구역'·'번역 전체' 두 줄로 정리",
+  "notes": "하단 띠 [검색] 입력칸을 눌렀을 때 키보드가 잘 열리지 않던 문제 수정 · 입력칸 좌우 여백 8dp 대칭",
   "maker": "도희아빠",
   "updated": "2026-12-31"
 }
