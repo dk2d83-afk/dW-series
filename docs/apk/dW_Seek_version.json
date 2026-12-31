@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 36,
-  "versionName": "1.0.35",
-  "apkName": "dW_Seek_v1.0.35.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.35.apk",
-  "md5": "3242a61f09b376046a31c1b317a750ab",
-  "sha256": "4995f638b85e0ee35582f8d90e3c232ee008e4b40828bcab0f38944533fedb9f",
+  "versionCode": 37,
+  "versionName": "1.0.36",
+  "apkName": "dW_Seek_v1.0.36.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.36.apk",
+  "md5": "ecb01ecf5fd193644e42aad1a3b2552f",
+  "sha256": "502aa672e18909416ef3532163540a6aedc620b3969d6eed7d2cc432b0d23097",
   "size": 1119879,
-  "notes": "하단 띠 [검색] 입력칸을 눌렀을 때 키보드가 잘 열리지 않던 문제 수정 · 입력칸 좌우 여백 8dp 대칭",
+  "notes": "하단 띠 [검색]을 눌러 키보드가 열린 직후 띠와 키보드가 통째로 닫히던 문제 수정 · 입력 중에는 최근 앱·홈 화면으로 나갈 때만 닫음",
   "maker": "도희아빠",
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
