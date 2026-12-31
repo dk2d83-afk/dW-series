@@ -1,13 +1,13 @@
 {
   "app": "dW_Browser",
-  "versionCode": 68,
-  "versionName": "1.3.53",
-  "apkName": "dW_Browser_v1.3.53.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Browser_v1.3.53.apk",
-  "md5": "b97e9d18f52af7919c3d34dfe19671a5",
-  "sha256": "2fe3a14e13546671fb8a0f2fcdd897ab14323a7a02dd4aae64c15332462c1686",
-  "size": 456249,
-  "notes": "다크 모드에서 inset 그림자(box-shadow)로 칠한 밝은 강조 배경 위에 밝은 글씨가 묻히던 문제 수정 · 설정 > 정보의 중복된 버전 줄 정리",
+  "versionCode": 69,
+  "versionName": "1.3.54",
+  "apkName": "dW_Browser_v1.3.54.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Browser_v1.3.54.apk",
+  "md5": "1ee3046cd4cae1b3ba92e66b087376d4",
+  "sha256": "caef9a871c3339e84e7cee40bcfbe63f55c344783382189e48c81a91a08d6af7",
+  "size": 464441,
+  "notes": "주소창 현재 페이지 카드(공유·복사·편집) · 같은 주소는 새 탭 대신 현재 탭 새로고침 · 중요 탭 잠금(🔒) · 태블릿 탭 카드 3~5열 축소",
   "maker": "도희아빠",
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
