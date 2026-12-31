@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 115,
-  "versionName": "1.0.114",
-  "apkName": "dW_Files_v1.0.114.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.114.apk",
-  "md5": "a9c743d13f1abfa0f3320c1a5418cd30",
-  "sha256": "7477542af9aae43184957a308de9e83d4cbc04e5076a2c39c3410383e9331144",
-  "size": 1059515,
-  "notes": "📄 일반 뷰어 모드 추가 — 편집 모드 모양 그대로 편집만 잠그고 읽기 (본문 한 번 탭으로 전체화면 읽기 · 뒤로 가기로 차례로 풀기)",
+  "versionCode": 116,
+  "versionName": "1.0.115",
+  "apkName": "dW_Files_v1.0.115.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.115.apk",
+  "md5": "2e1f04c236f35ef9b32706aca5985479",
+  "sha256": "764e18836b52cbc7a4518e159d9afa8d118d6acf198d73087d7165c2d34f1b01",
+  "size": 1063611,
+  "notes": "용량 줄이기 소리·영상 압축 속도 개선(코덱 버퍼 몰아 처리·소리 PCM 멈춤 수정·20초 무응답 시 원본 소리 유지) · 클리너에서 안전 항목도 내가 골라 정리로 내리기·다시 올리기",
   "maker": "도희아빠",
-  "updated": "2026-12-30"
+  "updated": "2027-01-01"
 }
