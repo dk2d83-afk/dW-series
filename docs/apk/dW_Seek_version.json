@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 34,
-  "versionName": "1.0.33",
-  "apkName": "dW_Seek_v1.0.33.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.33.apk",
-  "md5": "283cdd793f67e07ee5bb93e88d5c173a",
-  "sha256": "3da40582076e74a55e69e45cf81c6c5d92bdbf54168a0251034d7a4da44ca05d",
-  "size": 1148746,
-  "notes": "캡처 편집 창이 열리지 않던 문제 수정 · 편집 화면을 만든 뒤 전체 화면으로 전환하고, 전체 화면이 실패해도 편집기는 그대로 열림",
+  "versionCode": 35,
+  "versionName": "1.0.34",
+  "apkName": "dW_Seek_v1.0.34.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.34.apk",
+  "md5": "12e93097a5faccda197b15262e3f8009",
+  "sha256": "f94eb44f1fb3537562fdebb7d69ba828afb9f3ac6867becf44c9c428d3c270bf",
+  "size": 1119879,
+  "notes": "하단 띠 [검색] 글씨를 옆 버튼 글씨와 같은 크기로 줄이고, 번역 버튼 라벨을 '번역 구역'·'번역 전체' 두 줄로 정리",
   "maker": "도희아빠",
   "updated": "2026-12-31"
 }
