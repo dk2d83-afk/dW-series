@@ -1,14 +1,14 @@
 {
   "app": "dW_Mirror",
-  "versionCode": 53,
-  "versionName": "1.1.28",
+  "versionCode": 54,
+  "versionName": "1.1.29",
   "apkFileId": "",
-  "apkName": "dW_Mirror_v1.1.28.apk",
-  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.28.apk",
-  "md5": "e546e3390ee935cb9673814778226460",
-  "size": 342257,
-  "notes": "원격 터치(접근성)가 꺼지면 바로 알려 주고 켜기",
+  "apkName": "dW_Mirror_v1.1.29.apk",
+  "downloadUrl": "https://dk2d83-afk.github.io/dW-series/apk/dW_Mirror_v1.1.29.apk",
+  "md5": "3575cfb01a6e8f1ea522c52a98f0b0fb",
+  "size": 329969,
+  "notes": "보안 번호를 누르면 직접 입력 · 랜덤 버튼으로 새 번호",
   "pc": "dW_Mirror_v1.1.12.exe",
   "maker": "도희아빠",
-  "updated": "2026-12-28"
+  "updated": "2027-01-01"
 }
