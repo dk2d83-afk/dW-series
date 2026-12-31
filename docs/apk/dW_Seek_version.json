@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 37,
-  "versionName": "1.0.36",
-  "apkName": "dW_Seek_v1.0.36.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.36.apk",
-  "md5": "ecb01ecf5fd193644e42aad1a3b2552f",
-  "sha256": "502aa672e18909416ef3532163540a6aedc620b3969d6eed7d2cc432b0d23097",
-  "size": 1119879,
-  "notes": "하단 띠 [검색]을 눌러 키보드가 열린 직후 띠와 키보드가 통째로 닫히던 문제 수정 · 입력 중에는 최근 앱·홈 화면으로 나갈 때만 닫음",
+  "versionCode": 38,
+  "versionName": "1.0.37",
+  "apkName": "dW_Seek_v1.0.37.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.37.apk",
+  "md5": "ec2daf69cdf802511d9deb4469db68b1",
+  "sha256": "b7376982e1a41f39852002683f5943711c554c1a6b5868127d8b4933079cd380",
+  "size": 1128071,
+  "notes": "하단 [캡처]를 길게 누르면 스크롤 캡처(최대 10장 이어 붙여 편집기에서 편집) · 설정 > 화면에서 캡처 편집 전체 화면(몰입 모드) 켜고 끄기(기본 꺼짐)",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
