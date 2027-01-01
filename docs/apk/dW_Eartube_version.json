@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.275.apk",
+  "apkName": "dW_Eartube_v1.1.276.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "d3425bef0acd70c25b405314c7d4dc68",
-  "notes": "일반 동영상 재생목록·하단 바 자동 표시 안 함",
+  "md5": "eb93cf315374fd362bd331682ea1160e",
+  "notes": "일반 동영상 축소·모드 전환 시 재생목록·하단 바 끄기",
   "size": 806646,
   "updated": "2027-01-02",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 286,
-  "versionName": "1.1.275"
+  "versionCode": 287,
+  "versionName": "1.1.276"
 }
