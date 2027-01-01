@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 123,
-  "versionName": "1.0.122",
-  "apkName": "dW_Files_v1.0.122.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.122.apk",
-  "md5": "972617758d44ef1cd4052dd23b76db65",
-  "sha256": "e7713c8741696ab4dbd0e1d25ebae63d1b141bfe4121d04f41462735aaf207b4",
+  "versionCode": 124,
+  "versionName": "1.0.123",
+  "apkName": "dW_Files_v1.0.123.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.123.apk",
+  "md5": "1a3a1514b1ee0f99f46c1e391ecc5e5b",
+  "sha256": "277eb516568502cbffbc6013f087cde279758f32e2398eb4271ef26ceaad8cef",
   "size": 1071803,
-  "notes": "정리 선택지 수정",
+  "notes": "정리 폴더 목록으로 내리기",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
