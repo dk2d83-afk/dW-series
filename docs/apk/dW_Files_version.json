@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 119,
-  "versionName": "1.0.118",
-  "apkName": "dW_Files_v1.0.118.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.118.apk",
-  "md5": "26f74da7a71b2c74a83d1681baa367ee",
-  "sha256": "7df69a58be5d70958274b767c6e7ea81217e523413e738a20f0fd374f1dd7847",
-  "size": 1063611,
-  "notes": "차량 넣기 선택·설치 수정",
+  "versionCode": 120,
+  "versionName": "1.0.119",
+  "apkName": "dW_Files_v1.0.119.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.119.apk",
+  "md5": "aa77c7b40e6ff146adcb1ee87fbc75c7",
+  "sha256": "14ef59952fc4f6e4d0b1dc5e27eec5fa6a7569e823195038767bbf162b846f11",
+  "size": 1067707,
+  "notes": "클리너 정리 폴더 추가",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
