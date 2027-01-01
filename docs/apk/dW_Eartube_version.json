@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.237.apk",
+  "apkName": "dW_Eartube_v1.1.238.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "194c38e4886099f39de0f40aea178c2e",
-  "notes": "댓글창 상단 버튼 크기 설정 추가 및 아래 정렬 줄 자동 밀림",
-  "size": 745201,
-  "updated": "2026-12-29",
+  "md5": "adc84d9f8be1c653208752ecc92de728",
+  "notes": "쇼츠 댓글 열린 채 아래로 내리면 종료까지 한 번에",
+  "size": 782065,
+  "updated": "2027-01-01",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 248,
-  "versionName": "1.1.237"
+  "versionCode": 249,
+  "versionName": "1.1.238"
 }
