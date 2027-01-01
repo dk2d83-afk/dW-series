@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 118,
-  "versionName": "1.0.117",
-  "apkName": "dW_Files_v1.0.117.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.117.apk",
-  "md5": "e718535c1c857fa0b44f7f9cb015912a",
-  "sha256": "9903b21a20c3a7dadf779ab21371a4b20fc8f1733964c68343e1cbfcfe443c12",
+  "versionCode": 119,
+  "versionName": "1.0.118",
+  "apkName": "dW_Files_v1.0.118.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.118.apk",
+  "md5": "26f74da7a71b2c74a83d1681baa367ee",
+  "sha256": "7df69a58be5d70958274b767c6e7ea81217e523413e738a20f0fd374f1dd7847",
   "size": 1063611,
-  "notes": "덮어씌우기 후 원본 지우기 창 수정",
+  "notes": "차량 넣기 선택·설치 수정",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
