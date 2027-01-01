@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.269.apk",
+  "apkName": "dW_Eartube_v1.1.270.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "d27097d3dc4cb581add6dbe9505802bc",
-  "notes": "댓글창 닫으면 전체화면 · 내리면 댓글창으로 복귀",
+  "md5": "38337b989f416c39bb7bc7454e4ed0e8",
+  "notes": "음악 모드 댓글 복귀 · 일시정지 버튼 색 제거",
   "size": 802550,
   "updated": "2027-01-02",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 280,
-  "versionName": "1.1.269"
+  "versionCode": 281,
+  "versionName": "1.1.270"
 }
