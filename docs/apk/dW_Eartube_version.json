@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.260.apk",
+  "apkName": "dW_Eartube_v1.1.261.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "3c543d344b5009fc444d125bd00b69ae",
-  "notes": "곡 메뉴 목록 ⋮에서만 · 가사 닫으면 전체화면",
+  "md5": "5b52b1b27020f395539fac859b4f12a8",
+  "notes": "검색 결과 썸네일 목록 모양 · 큰 목록 불러오기 속도 개선",
   "size": 802622,
   "updated": "2027-01-02",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 271,
-  "versionName": "1.1.260"
+  "versionCode": 272,
+  "versionName": "1.1.261"
 }
