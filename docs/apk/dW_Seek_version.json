@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 41,
-  "versionName": "1.0.40",
-  "apkName": "dW_Seek_v1.0.40.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.40.apk",
-  "md5": "8f358f6e77f91c293712439a4a5948a5",
-  "sha256": "318a0733c7d067a533a496c9acbbcf32b9f5f219ab0834d1d0be445c5a819670",
+  "versionCode": 42,
+  "versionName": "1.0.41",
+  "apkName": "dW_Seek_v1.0.41.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.41.apk",
+  "md5": "7cb18db881e7931792722f7f378d0464",
+  "sha256": "e6b4d84a380d564ba174038bae0baaeffb1432283019f36923a047d03ae69e99",
   "size": 1574473,
-  "notes": "알림창 캡처 수정",
+  "notes": "캡처 수정",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
