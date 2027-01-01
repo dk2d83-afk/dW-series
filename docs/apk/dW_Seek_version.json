@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 38,
-  "versionName": "1.0.37",
-  "apkName": "dW_Seek_v1.0.37.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.37.apk",
-  "md5": "ec2daf69cdf802511d9deb4469db68b1",
-  "sha256": "b7376982e1a41f39852002683f5943711c554c1a6b5868127d8b4933079cd380",
+  "versionCode": 39,
+  "versionName": "1.0.38",
+  "apkName": "dW_Seek_v1.0.38.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.38.apk",
+  "md5": "c19ca3d9d5a58d5cca3ea34303f16925",
+  "sha256": "3a12dfd8784af3a20cd9c8a600fa07814dc4ae033ee9a47d3fa39d87934a1916",
   "size": 1128071,
-  "notes": "하단 [캡처]를 길게 누르면 스크롤 캡처(최대 10장 이어 붙여 편집기에서 편집) · 설정 > 화면에서 캡처 편집 전체 화면(몰입 모드) 켜고 끄기(기본 꺼짐)",
+  "notes": "알림·시스템 UI(헤드업 알림·화면 녹화 표시·볼륨 창 등)가 잠깐 떠도 하단 띠·번역 화면이 닫히지 않게 수정 · 번역 중·번역 결과 판 보호",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
