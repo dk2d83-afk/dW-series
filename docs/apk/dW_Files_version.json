@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 116,
-  "versionName": "1.0.115",
-  "apkName": "dW_Files_v1.0.115.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.115.apk",
-  "md5": "2e1f04c236f35ef9b32706aca5985479",
-  "sha256": "764e18836b52cbc7a4518e159d9afa8d118d6acf198d73087d7165c2d34f1b01",
+  "versionCode": 117,
+  "versionName": "1.0.116",
+  "apkName": "dW_Files_v1.0.116.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.116.apk",
+  "md5": "2f4a067a881790817a5f87c81d65ce78",
+  "sha256": "04b9cdb45b9e8cc12c2fbc0109b4891b83be5d8c025d174092e980f7512833c4",
   "size": 1063611,
-  "notes": "용량 줄이기 소리·영상 압축 속도 개선(코덱 버퍼 몰아 처리·소리 PCM 멈춤 수정·20초 무응답 시 원본 소리 유지) · 클리너에서 안전 항목도 내가 골라 정리로 내리기·다시 올리기",
+  "notes": "용량 줄이기 같은 이름 저장 선택",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
