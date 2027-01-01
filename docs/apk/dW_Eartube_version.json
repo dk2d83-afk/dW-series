@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.273.apk",
+  "apkName": "dW_Eartube_v1.1.274.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "3381c8033e05a1a5391032841d16b245",
-  "notes": "영상 끊김 완화 · 속도 개선",
+  "md5": "269d93fb5896192913c26a3d710981a7",
+  "notes": "업데이트 받기 수정",
   "size": 806646,
   "updated": "2027-01-02",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 284,
-  "versionName": "1.1.273"
+  "versionCode": 285,
+  "versionName": "1.1.274"
 }
