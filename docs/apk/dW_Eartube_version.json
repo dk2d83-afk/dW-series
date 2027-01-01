@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.242.apk",
+  "apkName": "dW_Eartube_v1.1.243.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "97d6e95dad58a889fb927c3f1299d0f6",
-  "notes": "바둑판 썸네일 잘림 수정",
+  "md5": "786fbb661e7f5f99fa0f14148bd25746",
+  "notes": "음악 전체화면·댓글 자동 끄기",
   "size": 786161,
   "updated": "2027-01-01",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 253,
-  "versionName": "1.1.242"
+  "versionCode": 254,
+  "versionName": "1.1.243"
 }
