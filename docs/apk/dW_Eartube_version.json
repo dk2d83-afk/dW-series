@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.251.apk",
+  "apkName": "dW_Eartube_v1.1.252.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "9696bab142bec2cb1bacd76d68fc1e27",
-  "notes": "재생목록 너비 · 음악 재생바·화면 채움 · 바둑판 정리 · 가사 있는 곡만 추천",
-  "size": 794353,
+  "md5": "2c9d53836712ff952a32aa41f62a8308",
+  "notes": "전체화면 댓글 버튼 정리 · 가사 추천 터치 옵션 · 켜진 옵션 노란색",
+  "size": 794430,
   "updated": "2027-01-01",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 262,
-  "versionName": "1.1.251"
+  "versionCode": 263,
+  "versionName": "1.1.252"
 }
