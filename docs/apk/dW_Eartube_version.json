@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.277.apk",
+  "apkName": "dW_Eartube_v1.1.278.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "8408e861ef42b733892b9371bbb600e8",
-  "notes": "전체 메뉴에서는 재생목록·하단 바 끄기",
+  "md5": "2cd5cf7954a35c3fab5c74bbb23271b3",
+  "notes": "전체 메뉴 하단 바·재생목록 숨김 확실히 · 쇼츠 댓글창 영상 터치 유지 · 속도 개선",
   "size": 806646,
   "updated": "2027-01-02",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 288,
-  "versionName": "1.1.277"
+  "versionCode": 289,
+  "versionName": "1.1.278"
 }
