@@ -1,13 +1,13 @@
 {
   "app": "dW_Files",
-  "versionCode": 121,
-  "versionName": "1.0.120",
-  "apkName": "dW_Files_v1.0.120.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.120.apk",
-  "md5": "746f9271be7e123b74ff61529db5b11c",
-  "sha256": "58109233c4bbc602c667797b41c33f37f01962e12e2954647573df7b7bc1b452",
-  "size": 1067707,
-  "notes": "내 정리 폴더 흐름 수정",
+  "versionCode": 122,
+  "versionName": "1.0.121",
+  "apkName": "dW_Files_v1.0.121.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Files_v1.0.121.apk",
+  "md5": "53544f6860805d44c7a3be1dafe2b433",
+  "sha256": "188617e294629a9934f730cc8f73b68edb7c1efb119a936fb86254ab373c8fe1",
+  "size": 1071803,
+  "notes": "클리너 정리 목록 수정",
   "maker": "도희아빠",
   "updated": "2027-01-01"
 }
