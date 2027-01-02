@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 43,
-  "versionName": "1.0.42",
-  "apkName": "dW_Seek_v1.0.42.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.42.apk",
-  "md5": "a29a5fef3da41b006b25a0a415812dc1",
-  "sha256": "eb686432cf9e93a95511b4cd50f3c814d6d2f8d6f43f6d7d4d10d0cd3f57c278",
-  "size": 1132167,
-  "notes": "스크롤 캡처 최대 10장 제한 해제(화면 끝까지 자동) + 진행 중 [정지] 버튼 · 렌즈에서 돌아오기·뒤로가기 때 오버레이 닫힘",
+  "versionCode": 44,
+  "versionName": "1.0.43",
+  "apkName": "dW_Seek_v1.0.43.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.43.apk",
+  "md5": "693e55fd7c13a9c0a28570450afa3c38",
+  "sha256": "96d644dcf20d0bc1683c3241e82d373c4e688be3be695aa67e8ce48e54d53486",
+  "size": 1132335,
+  "notes": "캡처 편집기 상단 아이콘 새로 바꿈(꽉 찬 휴지통·굵은 유턴 화살표) · 편집기에서 뒤로가기·닫기 시 하단 띠까지 완전 종료 · 스크롤 캡처 1~2장 조기 종료 수정",
   "maker": "도희아빠",
   "updated": "2027-01-02"
 }
