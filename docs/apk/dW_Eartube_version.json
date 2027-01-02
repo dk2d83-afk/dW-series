@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.281.apk",
+  "apkName": "dW_Eartube_v1.1.282.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "2a1fab9ed7bd81bde8265fcff4782803",
-  "notes": "세로 음악 모드 재생 버튼 가운데 정렬 · 음악 영상 멈춤 수정 · 전체화면 댓글 잔상 수정 · 음악 모드 진입 시 하단 바 자동 복원 제거 · 추천 기준 6종 추가",
-  "size": 773878,
+  "md5": "7b479912fc87d8d470e8579b9d978b82",
+  "notes": "재생 버튼 가운데 정렬·재생 시작 수정 · 전체 모드 내리면 정지·한 곡만 완료 · 음악 모드 내리면 하단 바 유지 · 바둑판 삭제 · 설정 정리 · 쇼츠 버튼 항목별 숨기기",
+  "size": 777974,
   "updated": "2027-01-02",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 292,
-  "versionName": "1.1.281"
+  "versionCode": 293,
+  "versionName": "1.1.282"
 }
