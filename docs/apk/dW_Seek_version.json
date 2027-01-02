@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 42,
-  "versionName": "1.0.41",
-  "apkName": "dW_Seek_v1.0.41.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.41.apk",
-  "md5": "7cb18db881e7931792722f7f378d0464",
-  "sha256": "e6b4d84a380d564ba174038bae0baaeffb1432283019f36923a047d03ae69e99",
-  "size": 1574473,
-  "notes": "캡처 수정",
+  "versionCode": 43,
+  "versionName": "1.0.42",
+  "apkName": "dW_Seek_v1.0.42.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.42.apk",
+  "md5": "a29a5fef3da41b006b25a0a415812dc1",
+  "sha256": "eb686432cf9e93a95511b4cd50f3c814d6d2f8d6f43f6d7d4d10d0cd3f57c278",
+  "size": 1132167,
+  "notes": "스크롤 캡처 최대 10장 제한 해제(화면 끝까지 자동) + 진행 중 [정지] 버튼 · 렌즈에서 돌아오기·뒤로가기 때 오버레이 닫힘",
   "maker": "도희아빠",
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
 }
