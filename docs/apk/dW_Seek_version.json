@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 44,
-  "versionName": "1.0.43",
-  "apkName": "dW_Seek_v1.0.43.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.43.apk",
-  "md5": "693e55fd7c13a9c0a28570450afa3c38",
-  "sha256": "96d644dcf20d0bc1683c3241e82d373c4e688be3be695aa67e8ce48e54d53486",
+  "versionCode": 45,
+  "versionName": "1.0.44",
+  "apkName": "dW_Seek_v1.0.44.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.44.apk",
+  "md5": "d634ce5e352180dbf889c93e50fa3ba2",
+  "sha256": "fb1a7c8277d0520ef8083bc8cfae6e2f5566ee328b46dcc15c0ee4f00291c061",
   "size": 1132335,
-  "notes": "캡처 편집기 상단 아이콘 새로 바꿈(꽉 찬 휴지통·굵은 유턴 화살표) · 편집기에서 뒤로가기·닫기 시 하단 띠까지 완전 종료 · 스크롤 캡처 1~2장 조기 종료 수정",
+  "notes": "캡처 편집기에서 공유를 누르면 공유 창을 띄우는 즉시 하단 띠·멈춘 화면까지 완전히 닫고, 공유를 마치거나 취소해 돌아오면 편집기도 저절로 닫힘",
   "maker": "도희아빠",
   "updated": "2027-01-02"
 }
