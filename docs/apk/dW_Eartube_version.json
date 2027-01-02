@@ -1,13 +1,13 @@
 {
   "apkFileId": "1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22",
-  "apkName": "dW_Eartube_v1.1.279.apk",
+  "apkName": "dW_Eartube_v1.1.280.apk",
   "app": "dW_Eartube",
   "downloadUrl": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "md5": "77e8d283af98b4a59b49d4e15ec69d86",
-  "notes": "가사 조회 속도 개선 · 전체 메뉴 전환 시 음악 일시정지 · 음악 모드 축소 시 하단 바 유지",
-  "size": 806646,
+  "md5": "ffa61948955384f2170c8c7e724b330b",
+  "notes": "재생 컨트롤 가운데 정렬 · 태블릿/핸드폰 모드 분리 · 재생목록↔하단 바 세트화 · 추천 15곡 · 목록 가사 배지 제거",
+  "size": 769782,
   "updated": "2027-01-02",
   "url": "https://drive.usercontent.google.com/download?id=1_sp_GCzrsCgGJJkx5bNrHW1HZVzXwq22&export=download&confirm=t",
-  "versionCode": 290,
-  "versionName": "1.1.279"
+  "versionCode": 291,
+  "versionName": "1.1.280"
 }
