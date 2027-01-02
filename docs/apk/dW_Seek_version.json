@@ -1,13 +1,13 @@
 {
   "app": "dW_Seek",
-  "versionCode": 45,
-  "versionName": "1.0.44",
-  "apkName": "dW_Seek_v1.0.44.apk",
-  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.44.apk",
-  "md5": "d634ce5e352180dbf889c93e50fa3ba2",
-  "sha256": "fb1a7c8277d0520ef8083bc8cfae6e2f5566ee328b46dcc15c0ee4f00291c061",
-  "size": 1132335,
-  "notes": "캡처 편집기에서 공유를 누르면 공유 창을 띄우는 즉시 하단 띠·멈춘 화면까지 완전히 닫고, 공유를 마치거나 취소해 돌아오면 편집기도 저절로 닫힘",
+  "versionCode": 46,
+  "versionName": "1.0.45",
+  "apkName": "dW_Seek_v1.0.45.apk",
+  "url": "https://dk2d83-afk.github.io/dW-series/apk/dW_Seek_v1.0.45.apk",
+  "md5": "92f872c4d8e955aca2036ab8b9dace0f",
+  "sha256": "3e61d9b856080b31908da52c46d725deeffe0a4c93675349cc4f2cc6f445e4c0",
+  "size": 1165298,
+  "notes": "카메라처럼 계속 움직이는 화면 위에서 캡처가 버벅이던 것 줄임 · 캡처 편집 창이 열리지 않으면 멈춘 화면·띠로 되돌아가 다시 시도 · 그려서 찾기 구역 상자가 굳어 남지 않게 수정",
   "maker": "도희아빠",
   "updated": "2027-01-02"
 }
